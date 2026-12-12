@@ -1,0 +1,9 @@
+script,design,reference_runs,mutant_runs,total_runs,mutant_runs_by_id
+bertopic_topics,"2 corpora (20NG, NSMC) x 3 seeds x 3 variants (REF, F1b, F9)",6,12,18,F1b 6; F9 6
+lda_topics,"3 corpora x 2 k (10, 20) x 5 seeds x 6 variants (REF, F1g, F7, F3 x 3)",30,150,180,F1g 30; F3_005 30; F3_010 30; F3_020 30; F7 30
+term_share,"3 corpora x 4 m (100, 300, 1000, 5000) x 2 variants (REF, F2)",12,12,24,F2 12
+term_count,"3 corpora x 2 variants (REF, F5); deterministic, no seed",3,3,6,F5 3
+lexicon_sentiment,"3 corpus/lexicon pairs (NSMC/KNU, IMDB/VADER, IMDB/Hu-Liu) x 4 variants (REF, F4a, F4b, F4ab); deterministic",3,9,12,F4a 3; F4ab 3; F4b 3
+perm_test,"3 corpora x 2 n_perm (100, 1000) x 5 seeds x 2 variants (REF, F6)",30,30,60,F6 30
+figure,"3 corpora x 2 variants (REF, F8); deterministic",3,3,6,F8 3
+TOTAL,,87,219,306,

@@ -1,0 +1,703 @@
+{
+ "note": "Post-hoc (review R2) analyses for RQ1. Frozen main data; detectors, sample and labels unchanged.\n  1. Detector eligibility (exploratory): applicability denominators from the same AST parse detect.py uses.\n  2. Precision sampling unit: instances per flagged notebook; inverse-inclusion-probability (Hajek) weighted notebook-level precision.\n  3. Download identifier check (collect.py + on-disk git blob SHA re-verification).\n  4. Hangul-data notebooks that also use a sentence-embedding model.\nStep 'features' re-parses the 3,130 unique notebooks and writes data/main/r2_features.jsonl (private); step 'analyze' writes\nresults/revision_R2.json and results/revision_R2.md. Usage: python revision_r2.py [features] [analyze]",
+ "redetect_match": {
+  "true": 3130
+ },
+ "eligibility": {
+  "D1": {
+   "rule": "calls `.get_topic` / `.show_topic` / `.get_topic_terms` (any arguments), or subscripts the result of `get_document_topics(...)` (the APIs D1 covers)",
+   "reliability": "Partly reliable. It covers the APIs D1 inspects. Off-by-one indexing of plain topic-word lists (e.g. `topic_words[tid - 1]`) is outside D1 and cannot be told apart from ordinary list indexing, so that part of the applicable population has no reliable denominator.",
+   "eligible_n": 357,
+   "eligible_share_of_all": 0.11405750798722045,
+   "flagged_total": 0,
+   "flagged_among_eligible": 0,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.0,
+   "wilson95": [
+    0.0,
+    0.01064583568973903
+   ],
+   "secondary": {
+    "rule": "any `get_document_topics` call counted",
+    "eligible_n": 502,
+    "flagged_among_eligible": 0,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.007594195402234639
+    ]
+   }
+  },
+  "D2": {
+   "rule": "a division (`/`, `//`, `/=`, `divide/div/truediv`) whose denominator is a sum over the output of any CountVectorizer/TfidfVectorizer, traced with the D2 data flow but without requiring `max_features`",
+   "reliability": "Approximate. A name-based flow without types; it also catches non-term sums (e.g. confusion matrices), the same reason D2 had 0/30 TP.",
+   "eligible_n": 39,
+   "eligible_share_of_all": 0.012460063897763577,
+   "flagged_total": 21,
+   "flagged_among_eligible": 21,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.5384615384615384,
+   "wilson95": [
+    0.3856944815828638,
+    0.6843311449559597
+   ],
+   "secondary": {
+    "rule": "any CountVectorizer/TfidfVectorizer call",
+    "eligible_n": 1598,
+    "flagged_among_eligible": 21,
+    "share": 0.013141426783479349,
+    "wilson95": [
+     0.008611252904375805,
+     0.020006722131250404
+    ]
+   }
+  },
+  "D3": {
+   "rule": "calls `filter_extremes` (any arguments; gensim applies `no_above=0.5` by default) or passes an explicit `max_df` to CountVectorizer/TfidfVectorizer",
+   "reliability": "Reliable (explicit calls).",
+   "eligible_n": 852,
+   "eligible_share_of_all": 0.2722044728434505,
+   "flagged_total": 88,
+   "flagged_among_eligible": 88,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.10328638497652583,
+   "wilson95": [
+    0.08460024869281875,
+    0.12553383281846234
+   ]
+  },
+  "D4": {
+   "rule": "the D4 gate (a sentiment-lexicon term such as opinion_lexicon, SentiWord, SentiLex, KNU, AFINN, \"lexicon\", positive_words in code) AND a user-written lookup: `.get(key, <number>)` or a membership test (`in` / `not in`) inside a loop or comprehension",
+   "reliability": "Approximate. The lookup test is broad (membership tests in loops are common) and relies on the D4 lexicon gate; a lexicon read from a file under a neutral name is missed.",
+   "eligible_n": 358,
+   "eligible_share_of_all": 0.11437699680511182,
+   "flagged_total": 10,
+   "flagged_among_eligible": 10,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.027932960893854747,
+   "wilson95": [
+    0.015242045335238777,
+    0.05064719509344663
+   ],
+   "secondary": {
+    "rule": "D4 gate only",
+    "eligible_n": 546,
+    "flagged_among_eligible": 10,
+    "share": 0.018315018315018316,
+    "wilson95": [
+     0.009978201123630017,
+     0.03338240491325139
+    ]
+   }
+  },
+  "D5": {
+   "rule": "a term matching or counting operation: `.count(x)` with a non-trivial argument, `.str.contains` / `.str.count`, or `x in y` (non-trivial `x`) inside a counting context (comprehension, lambda, if-inside-for, or sum/len/mean/count/value_counts/apply/map)",
+   "reliability": "Not reliable as a narrow denominator. Whether the right-hand side is raw text or a token list needs types, which the AST does not give; the broad rule includes token-list membership and is close to an upper bound.",
+   "eligible_n": 1042,
+   "eligible_share_of_all": 0.3329073482428115,
+   "flagged_total": 178,
+   "flagged_among_eligible": 178,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.1708253358925144,
+   "wilson95": [
+    0.14919297330995282,
+    0.19487586793316178
+   ],
+   "secondary": {
+    "rule": "`.count` / `.str.contains` / `.str.count` only",
+    "eligible_n": 185,
+    "flagged_among_eligible": 61,
+    "share": 0.32972972972972975,
+    "wilson95": [
+     0.2660532848284456,
+     0.4003335331234259
+    ]
+   }
+  },
+  "D6": {
+   "rule": "`permutation` / `shuffle` / `permuted` / `sample(frac=...)` called inside a loop or comprehension, AND a p-value cue (`p_val`, `pval`, `p-value`, `pvalue`) in code",
+   "reliability": "Approximate. Small n; loop-based resampling without a p-value cue or with a renamed variable is missed.",
+   "eligible_n": 2,
+   "eligible_share_of_all": 0.0006389776357827476,
+   "flagged_total": 0,
+   "flagged_among_eligible": 0,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.0,
+   "wilson95": [
+    0.0,
+    0.6576197760453506
+   ],
+   "secondary": {
+    "rule": "permutation in a loop, no p-value cue required",
+    "eligible_n": 19,
+    "flagged_among_eligible": 0,
+    "share": 0.0,
+    "wilson95": [
+     0.0,
+     0.16817922625956366
+    ]
+   }
+  },
+  "D7": {
+   "rule": "calls `print_topics` / `print_topic` / `show_topics` (except `show_topics(formatted=False)`), i.e. produces the formatted topic strings D7 looks for",
+   "reliability": "Reliable (explicit calls).",
+   "eligible_n": 610,
+   "eligible_share_of_all": 0.19488817891373802,
+   "flagged_total": 9,
+   "flagged_among_eligible": 9,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.014754098360655738,
+   "wilson95": [
+    0.007781234934042451,
+    0.027800361201711025
+   ]
+  },
+  "D8": {
+   "rule": "calls `savefig` on `plt` / `pyplot` / `matplotlib.pyplot` / `pylab` (D8 is pyplot-only)",
+   "reliability": "Reliable (explicit calls).",
+   "eligible_n": 146,
+   "eligible_share_of_all": 0.04664536741214057,
+   "flagged_total": 7,
+   "flagged_among_eligible": 7,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.04794520547945205,
+   "wilson95": [
+    0.023416024580435804,
+    0.09565288341404626
+   ],
+   "secondary": {
+    "rule": "any `.savefig`",
+    "eligible_n": 168,
+    "flagged_among_eligible": 7,
+    "share": 0.041666666666666664,
+    "wilson95": [
+     0.02032755057388673,
+     0.08349756239620541
+    ]
+   }
+  },
+  "D9": {
+   "rule": "Hangul text data (the D9 rule: ≥10 Hangul characters in code string literals plus outputs) AND use of a sentence-embedding library: imports or calls of sentence_transformers/SentenceTransformer, bertopic/BERTopic, keybert/KeyBERT, top2vec/Top2Vec, or a sentence-transformers model-name string",
+   "reliability": "Reliable for the libraries listed; embedding through other APIs (e.g. a transformers pipeline) is not counted.",
+   "eligible_n": 10,
+   "eligible_share_of_all": 0.003194888178913738,
+   "flagged_total": 1,
+   "flagged_among_eligible": 1,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.1,
+   "wilson95": [
+    0.017876212896073995,
+    0.4041500295247722
+   ]
+  },
+  "D10": {
+   "rule": "all included notebooks (any code can swallow errors). Secondary: notebooks with at least one `except` handler",
+   "reliability": "Trivial (all notebooks).",
+   "eligible_n": 3130,
+   "eligible_share_of_all": 1.0,
+   "flagged_total": 130,
+   "flagged_among_eligible": 130,
+   "flagged_outside_eligible": 0,
+   "share_among_eligible": 0.04153354632587859,
+   "wilson95": [
+    0.035087463423521564,
+    0.04910360442184444
+   ],
+   "secondary": {
+    "rule": "notebooks with any `except` handler",
+    "eligible_n": 607,
+    "flagged_among_eligible": 130,
+    "share": 0.214168039538715,
+    "wilson95": [
+     0.18338281510749851,
+     0.24854834320729416
+    ]
+   }
+  },
+  "_subrules": {
+   "D3_filter_extremes": 459,
+   "D3_max_df": 433,
+   "D2_vec_maxfeat": 780
+  }
+ },
+ "sampling_unit": {
+  "D2": {
+   "instance_pool": 35,
+   "sampled_instances": 30,
+   "flagged_notebooks": 21,
+   "instances_per_flagged_notebook": {
+    "1": 14,
+    "2": 4,
+    "4": 2,
+    "5": 1
+   },
+   "flagged_notebooks_with_>1_instance": 7,
+   "mean_instances_per_flagged_notebook": 1.6666666666666667,
+   "labelled_notebooks": 20,
+   "labelled_notebooks_by_k": {
+    "1": 13,
+    "2": 4,
+    "4": 2,
+    "5": 1
+   },
+   "inclusion_prob_range": [
+    0.8571428571428572,
+    0.99999691958895
+   ],
+   "schemes": {
+    "rater1": {
+     "tp_nb": 0,
+     "labelled_nb": 20,
+     "precision_unweighted": 0.0,
+     "precision_weighted": 0.0,
+     "kish_n_eff": 19.90942142703118,
+     "adjusted_unweighted": 0.0,
+     "adjusted_unweighted_ci": [
+      1.514705888719595e-07,
+      0.000822585146995414
+     ],
+     "adjusted_weighted": 0.0,
+     "adjusted_weighted_ci": [
+      1.5212407420381267e-07,
+      0.0008259844552756878
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 0.0
+    },
+    "rater2": {
+     "tp_nb": 0,
+     "labelled_nb": 20,
+     "precision_unweighted": 0.0,
+     "precision_weighted": 0.0,
+     "kish_n_eff": 19.90942142703118,
+     "adjusted_unweighted": 0.0,
+     "adjusted_unweighted_ci": [
+      1.514705888719595e-07,
+      0.000822585146995414
+     ],
+     "adjusted_weighted": 0.0,
+     "adjusted_weighted_ci": [
+      1.5212407420381267e-07,
+      0.0008259844552756878
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 0.0
+    },
+    "both_lower": {
+     "tp_nb": 0,
+     "labelled_nb": 20,
+     "precision_unweighted": 0.0,
+     "precision_weighted": 0.0,
+     "kish_n_eff": 19.90942142703118,
+     "adjusted_unweighted": 0.0,
+     "adjusted_unweighted_ci": [
+      1.514705888719595e-07,
+      0.000822585146995414
+     ],
+     "adjusted_weighted": 0.0,
+     "adjusted_weighted_ci": [
+      1.5212407420381267e-07,
+      0.0008259844552756878
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 0.0
+    },
+    "either_upper": {
+     "tp_nb": 0,
+     "labelled_nb": 20,
+     "precision_unweighted": 0.0,
+     "precision_weighted": 0.0,
+     "kish_n_eff": 19.90942142703118,
+     "adjusted_unweighted": 0.0,
+     "adjusted_unweighted_ci": [
+      1.514705888719595e-07,
+      0.000822585146995414
+     ],
+     "adjusted_weighted": 0.0,
+     "adjusted_weighted_ci": [
+      1.5212407420381267e-07,
+      0.0008259844552756878
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 0.0
+    }
+   }
+  },
+  "D3": {
+   "instance_pool": 93,
+   "sampled_instances": 30,
+   "flagged_notebooks": 88,
+   "instances_per_flagged_notebook": {
+    "1": 83,
+    "2": 5
+   },
+   "flagged_notebooks_with_>1_instance": 5,
+   "mean_instances_per_flagged_notebook": 1.0568181818181819,
+   "labelled_notebooks": 30,
+   "labelled_notebooks_by_k": {
+    "1": 28,
+    "2": 2
+   },
+   "inclusion_prob_range": [
+    0.32258064516129037,
+    0.5434782608695652
+   ],
+   "schemes": {
+    "rater1": {
+     "tp_nb": 29,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.9666666666666667,
+     "precision_weighted": 0.965738284703802,
+     "kish_n_eff": 29.677704501557354,
+     "adjusted_unweighted": 0.027177848775292866,
+     "adjusted_unweighted_ci": [
+      0.02127116834302546,
+      0.0330160838606068
+     ],
+     "adjusted_weighted": 0.027151747301576542,
+     "adjusted_weighted_ci": [
+      0.021233158359648674,
+      0.03298302289342756
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": -0.09283819628647105
+    },
+    "rater2": {
+     "tp_nb": 1,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.03333333333333333,
+     "precision_weighted": 0.034261715296198064,
+     "kish_n_eff": 29.677704501557354,
+     "adjusted_unweighted": 0.0009371671991480298,
+     "adjusted_unweighted_ci": [
+      9.969018030003623e-05,
+      0.004139135365803655
+     ],
+     "adjusted_weighted": 0.0009632686728643546,
+     "adjusted_weighted_ci": [
+      0.00010440981721693222,
+      0.004214801252285482
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 0.09283819628647313
+    },
+    "both_lower": {
+     "tp_nb": 1,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.03333333333333333,
+     "precision_weighted": 0.034261715296198064,
+     "kish_n_eff": 29.677704501557354,
+     "adjusted_unweighted": 0.0009371671991480298,
+     "adjusted_unweighted_ci": [
+      9.969018030003623e-05,
+      0.004139135365803655
+     ],
+     "adjusted_weighted": 0.0009632686728643546,
+     "adjusted_weighted_ci": [
+      0.00010440981721693222,
+      0.004214801252285482
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 0.09283819628647313
+    },
+    "either_upper": {
+     "tp_nb": 29,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.9666666666666667,
+     "precision_weighted": 0.965738284703802,
+     "kish_n_eff": 29.677704501557354,
+     "adjusted_unweighted": 0.027177848775292866,
+     "adjusted_unweighted_ci": [
+      0.02127116834302546,
+      0.0330160838606068
+     ],
+     "adjusted_weighted": 0.027151747301576542,
+     "adjusted_weighted_ci": [
+      0.021233158359648674,
+      0.03298302289342756
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": -0.09283819628647105
+    }
+   }
+  },
+  "D5": {
+   "instance_pool": 458,
+   "sampled_instances": 30,
+   "flagged_notebooks": 178,
+   "instances_per_flagged_notebook": {
+    "1": 87,
+    "2": 52,
+    "3": 15,
+    "4": 3,
+    "5": 3,
+    "6": 8,
+    "7": 3,
+    "8": 1,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "16": 1,
+    "17": 1,
+    "52": 1
+   },
+   "flagged_notebooks_with_>1_instance": 91,
+   "mean_instances_per_flagged_notebook": 2.5730337078651684,
+   "labelled_notebooks": 24,
+   "labelled_notebooks_by_k": {
+    "1": 2,
+    "2": 12,
+    "3": 2,
+    "6": 5,
+    "10": 1,
+    "12": 1,
+    "52": 1
+   },
+   "inclusion_prob_range": [
+    0.06550218340611358,
+    0.9763167762677444
+   ],
+   "schemes": {
+    "rater1": {
+     "tp_nb": 15,
+     "labelled_nb": 24,
+     "precision_unweighted": 0.625,
+     "precision_weighted": 0.6731187582128958,
+     "kish_n_eff": 18.319641271348733,
+     "adjusted_unweighted": 0.03554313099041534,
+     "adjusted_unweighted_ci": [
+      0.023644528895329014,
+      0.04707845399394592
+     ],
+     "adjusted_weighted": 0.038279597112426664,
+     "adjusted_weighted_ci": [
+      0.024814144922835835,
+      0.05048330128761159
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 4.811875821289579
+    },
+    "rater2": {
+     "tp_nb": 12,
+     "labelled_nb": 24,
+     "precision_unweighted": 0.5,
+     "precision_weighted": 0.49296455378785725,
+     "kish_n_eff": 18.319641271348733,
+     "adjusted_unweighted": 0.02843450479233227,
+     "adjusted_unweighted_ci": [
+      0.017325375830487145,
+      0.04054395521945947
+     ],
+     "adjusted_weighted": 0.02803440593426153,
+     "adjusted_weighted_ci": [
+      0.01564161902150755,
+      0.041521774988613494
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": -0.7035446212142749
+    },
+    "both_lower": {
+     "tp_nb": 11,
+     "labelled_nb": 24,
+     "precision_unweighted": 0.4583333333333333,
+     "precision_weighted": 0.48638668764776616,
+     "kish_n_eff": 18.319641271348733,
+     "adjusted_unweighted": 0.02606496272630458,
+     "adjusted_unweighted_ci": [
+      0.015309060717926178,
+      0.03825338868376001
+     ],
+     "adjusted_weighted": 0.02766032920169405,
+     "adjusted_weighted_ci": [
+      0.015326539277258081,
+      0.04115743953778081
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 2.805335431443284
+    },
+    "either_upper": {
+     "tp_nb": 16,
+     "labelled_nb": 24,
+     "precision_unweighted": 0.6666666666666666,
+     "precision_weighted": 0.6796966243529869,
+     "kish_n_eff": 18.319641271348733,
+     "adjusted_unweighted": 0.037912673056443025,
+     "adjusted_unweighted_ci": [
+      0.02591380976678752,
+      0.04918580674021959
+     ],
+     "adjusted_weighted": 0.038653673844994144,
+     "adjusted_weighted_ci": [
+      0.025175834169066706,
+      0.050786186889041796
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 1.3029957686320315
+    }
+   }
+  },
+  "D10": {
+   "instance_pool": 214,
+   "sampled_instances": 30,
+   "flagged_notebooks": 130,
+   "instances_per_flagged_notebook": {
+    "1": 85,
+    "2": 22,
+    "3": 15,
+    "4": 5,
+    "5": 2,
+    "10": 1
+   },
+   "flagged_notebooks_with_>1_instance": 45,
+   "mean_instances_per_flagged_notebook": 1.646153846153846,
+   "labelled_notebooks": 30,
+   "labelled_notebooks_by_k": {
+    "1": 16,
+    "2": 7,
+    "3": 3,
+    "4": 3,
+    "10": 1
+   },
+   "inclusion_prob_range": [
+    0.14018691588785048,
+    0.786864220751599
+   ],
+   "schemes": {
+    "rater1": {
+     "tp_nb": 12,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.4,
+     "precision_weighted": 0.41330836020153905,
+     "kish_n_eff": 25.798174815923964,
+     "adjusted_unweighted": 0.016613418530351438,
+     "adjusted_unweighted_ci": [
+      0.009764361089192508,
+      0.024921985484518325
+     ],
+     "adjusted_weighted": 0.017166161925303538,
+     "adjusted_weighted_ci": [
+      0.009784354739673602,
+      0.026050360977023297
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 1.3308360201539027
+    },
+    "rater2": {
+     "tp_nb": 16,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.5333333333333333,
+     "precision_weighted": 0.583335447383714,
+     "kish_n_eff": 25.798174815923964,
+     "adjusted_unweighted": 0.02215122470713525,
+     "adjusted_unweighted_ci": [
+      0.01442257872243272,
+      0.03061268311971171
+     ],
+     "adjusted_weighted": 0.0242279898274386,
+     "adjusted_weighted_ci": [
+      0.015781335133145016,
+      0.033071778801963055
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 5.000211405038069
+    },
+    "both_lower": {
+     "tp_nb": 9,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.3,
+     "precision_weighted": 0.3353886346713867,
+     "kish_n_eff": 25.798174815923964,
+     "adjusted_unweighted": 0.012460063897763577,
+     "adjusted_unweighted_ci": [
+      0.006504779797469234,
+      0.02043277421241859
+     ],
+     "adjusted_weighted": 0.01392987939529721,
+     "adjusted_weighted_ci": [
+      0.007255560958130128,
+      0.022622956259688128
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 3.53886346713867
+    },
+    "either_upper": {
+     "tp_nb": 19,
+     "labelled_nb": 30,
+     "precision_unweighted": 0.6333333333333333,
+     "precision_weighted": 0.6612551729138665,
+     "kish_n_eff": 25.798174815923964,
+     "adjusted_unweighted": 0.02630457933972311,
+     "adjusted_unweighted_ci": [
+      0.018177746627850103,
+      0.034704282086856574
+     ],
+     "adjusted_weighted": 0.027464272357444933,
+     "adjusted_weighted_ci": [
+      0.018780971822919792,
+      0.03612732162421179
+     ],
+     "weighted_point_inside_unweighted_ci": true,
+     "precision_diff_pp": 2.792183958053318
+    }
+   }
+  }
+ },
+ "download": {
+  "files": 3696,
+  "commit_ref_40hex": 3696,
+  "how_first_fetch": {
+   "raw": 2818,
+   "blob_api": 878
+  },
+  "sha_mismatch_records": 0,
+  "on_disk_blob_sha_verified_now": 3696,
+  "how_among_unique": {
+   "raw": 2373,
+   "blob_api": 757
+  },
+  "downloaded_at_range": [
+   "2026-12-12T02:06:46Z",
+   "2026-12-12T03:05:43Z"
+  ]
+ },
+ "hangul_embedding": {
+  "hangul_data_notebooks": 105,
+  "with_embedding_library": 10,
+  "by_library": {
+   "sentence_transformers": 7,
+   "bertopic": 9,
+   "keybert": 0,
+   "top2vec": 0,
+   "model_name_string": 3
+  },
+  "D9_flagged_among_hangul": 1,
+  "D9_flagged_among_eligible": 1,
+  "bertopic_constructed": 9,
+  "bertopic_all_calls_without_embedding_model_or_language": 0,
+  "bertopic_language_values": {
+   "'ko'": 1,
+   "null": 7,
+   "'multilingual'": 2
+  },
+  "bertopic_any_embedding_model_arg": 8,
+  "bertopic_nb_fit_with_precomputed_embeddings": 1,
+  "all_notebooks_with_embedding_library": 426,
+  "share_wilson": [
+   0.09523809523809523,
+   0.05255630962009351,
+   0.16649127690020316
+  ],
+  "model_name_strings_in_eligible": {
+   "KeyBERT": 1,
+   "all-MiniLM-L6-v2": 2,
+   "hun3359/klue-bert-base-sentiment": 1,
+   "jhgan/ko-sroberta-multitask": 2,
+   "multilingual": 2,
+   "paraphrase-multilingual-MiniLM-L12-v2": 1,
+   "paraphrase-multilingual-mpnet-base-v2": 1,
+   "sentence-transformers/xlm-r-100langs-bert-base-nli-stsb-mean-tokens": 2,
+   "snunlp/KR-SBERT-V40K-klueNLI-augSTS": 2,
+   "xlm-r-bert-base-nli-stsb-mean-tokens": 1
+  }
+ }
+}

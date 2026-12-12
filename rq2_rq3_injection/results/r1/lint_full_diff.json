@@ -1,0 +1,790 @@
+{
+ "versions": {
+  "pylint": "pylint 4.2.0\nastroid 4.4.1\nPython 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "ruff": "ruff 0.17.7"
+ },
+ "config_files_found_on_path": "none",
+ "notes": "pylint: default configuration (no rc file found in the code folder or its parents); ruff: --isolated (ignores all config files) with default rules, and with --select ALL.",
+ "mutants": {
+  "F1g": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 4,
+    "n_mut": 4,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F1b": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 7,
+    "n_mut": 7,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F2": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 3,
+    "n_mut": 3,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F3_005": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 4,
+    "n_mut": 4,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F3_010": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 4,
+    "n_mut": 4,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F3_020": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 4,
+    "n_mut": 4,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F4a": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 3,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 1,
+    "new_messages": []
+   }
+  },
+  "F4b": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 3,
+    "n_mut": 3,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F4ab": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 3,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 1,
+    "new_messages": []
+   }
+  },
+  "F5": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 3,
+    "n_mut": 3,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F6": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 3,
+    "n_mut": 3,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 6,
+    "n_mut": 6,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F7": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 3,
+    "n_new": 1,
+    "n_disappeared": 0,
+    "new_messages": [
+     {
+      "line": 52,
+      "code": "C0301",
+      "symbol": "line-too-long",
+      "msg": "Line too long (163/100)",
+      "classification": "unrelated (layout/style)"
+     }
+    ]
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 4,
+    "n_mut": 4,
+    "n_new": 1,
+    "n_disappeared": 1,
+    "new_messages": [
+     {
+      "line": 52,
+      "code": "E501",
+      "symbol": "E501",
+      "msg": "Line too long (163 > 88)",
+      "classification": "unrelated (layout/style)"
+     }
+    ]
+   }
+  },
+  "F8": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 4,
+    "n_mut": 4,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 3,
+    "n_mut": 3,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   }
+  },
+  "F9": {
+   "pylint": {
+    "exit_ref": 16,
+    "exit_mut": 16,
+    "n_ref": 2,
+    "n_mut": 2,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_default": {
+    "exit_ref": 0,
+    "exit_mut": 0,
+    "n_ref": 0,
+    "n_mut": 0,
+    "n_new": 0,
+    "n_disappeared": 0,
+    "new_messages": []
+   },
+   "ruff_all": {
+    "exit_ref": 1,
+    "exit_mut": 1,
+    "n_ref": 7,
+    "n_mut": 6,
+    "n_new": 0,
+    "n_disappeared": 1,
+    "new_messages": []
+   }
+  }
+ },
+ "positive_control": {
+  "pylint": {
+   "exit_ref": 16,
+   "exit_pc": 22,
+   "injected_lines": [
+    6,
+    32
+   ],
+   "new_messages": [
+    {
+     "line": 32,
+     "code": "E0602",
+     "symbol": "undefined-variable",
+     "msg": "Undefined variable 'undefined_total'"
+    },
+    {
+     "line": 6,
+     "code": "W0611",
+     "symbol": "unused-import",
+     "msg": "Unused import os"
+    }
+   ],
+   "detected_unused_import": true,
+   "detected_undefined_name": true
+  },
+  "ruff_default": {
+   "exit_ref": 0,
+   "exit_pc": 1,
+   "injected_lines": [
+    6,
+    32
+   ],
+   "new_messages": [
+    {
+     "line": 2,
+     "code": "I001",
+     "symbol": "I001",
+     "msg": "Import block is un-sorted or un-formatted"
+    },
+    {
+     "line": 6,
+     "code": "F401",
+     "symbol": "F401",
+     "msg": "`os` imported but unused"
+    },
+    {
+     "line": 32,
+     "code": "F821",
+     "symbol": "F821",
+     "msg": "Undefined name `undefined_total`"
+    }
+   ],
+   "detected_unused_import": true,
+   "detected_undefined_name": true
+  },
+  "ruff_all": {
+   "exit_ref": 1,
+   "exit_pc": 1,
+   "injected_lines": [
+    6,
+    32
+   ],
+   "new_messages": [
+    {
+     "line": 2,
+     "code": "I001",
+     "symbol": "I001",
+     "msg": "Import block is un-sorted or un-formatted"
+    },
+    {
+     "line": 6,
+     "code": "F401",
+     "symbol": "F401",
+     "msg": "`os` imported but unused"
+    },
+    {
+     "line": 32,
+     "code": "T201",
+     "symbol": "T201",
+     "msg": "`print` found"
+    },
+    {
+     "line": 32,
+     "code": "F821",
+     "symbol": "F821",
+     "msg": "Undefined name `undefined_total`"
+    }
+   ],
+   "detected_unused_import": true,
+   "detected_undefined_name": true
+  }
+ },
+ "commands": [
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/bertopic_topics.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/bertopic_topics.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/bertopic_topics.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/figure.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/figure.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/figure.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/lda_topics.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/lda_topics.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/lda_topics.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/lexicon_sentiment.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/lexicon_sentiment.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/lexicon_sentiment.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/perm_test.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/perm_test.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/perm_test.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/term_count.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/term_count.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/term_count.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/term_share.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/term_share.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/term_share.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f1g.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f1g.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f1g.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f1b.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f1b.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f1b.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f2.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f2.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f2.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f3_005.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f3_005.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f3_005.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f3_010.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f3_010.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f3_010.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f3_020.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f3_020.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f3_020.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f4a.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f4a.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f4a.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f4b.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f4b.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f4b.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f4ab.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f4ab.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f4ab.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f5.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f5.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f5.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f6.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f6.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f6.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f7.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f7.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f7.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f8.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f8.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f8.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f9.py",
+   "exit_code": 16
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f9.py",
+   "exit_code": 0
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f9.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/results/r1/positive_control/pc_term_count.py",
+   "exit_code": 22
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/results/r1/positive_control/pc_term_count.py",
+   "exit_code": 1
+  },
+  {
+   "cmd": "<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/results/r1/positive_control/pc_term_count.py",
+   "exit_code": 1
+  }
+ ]
+}

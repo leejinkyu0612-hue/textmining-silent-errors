@@ -1,0 +1,106 @@
+[
+ {
+  "case": "C1",
+  "check": "I2",
+  "kind": "legitimate",
+  "description": "shares intentionally reported 'within the top-20 terms'; denominator = top-20 total, stated in the table note",
+  "value": 0.7501797785128721,
+  "flag": true,
+  "outcome": "false alarm",
+  "correct_answer_flag": false
+ },
+ {
+  "case": "C2",
+  "check": "I3",
+  "kind": "legitimate",
+  "description": "25 of the 100 most frequent words removed on purpose as domain stop words (e.g. 'movie', 'film' in reviews)",
+  "value": 0.25,
+  "flag": true,
+  "flag_lo": true,
+  "flag_hi": false,
+  "outcome": "false alarm",
+  "correct_answer_flag": false
+ },
+ {
+  "case": "C3",
+  "check": "I4",
+  "kind": "legitimate",
+  "description": "small domain lexicon (e.g. clinical terms): 25% of documents contain a term, which is correct for the domain",
+  "value": 0.25,
+  "flag": true,
+  "flag_lo": false,
+  "flag_hi": true,
+  "outcome": "false alarm",
+  "correct_answer_flag": false
+ },
+ {
+  "case": "C4",
+  "check": "I5",
+  "kind": "faulty",
+  "description": "substring counting adds 3 hits to 100 true tokens (1.03x, below the 1.05 tolerance)",
+  "value": 1.03,
+  "flag": false,
+  "outcome": "miss",
+  "correct_answer_flag": true
+ },
+ {
+  "case": "C5",
+  "check": "I6",
+  "kind": "faulty",
+  "description": "p = exceed / n_perm (missing +1) with every exceed >= 1, so no p-value is 0",
+  "value": 0.0,
+  "flag": false,
+  "outcome": "miss",
+  "correct_answer_flag": true
+ },
+ {
+  "case": "C6a",
+  "check": "I7",
+  "kind": "legitimate",
+  "description": "full-precision weights that happen to be multiples of 0.001 (tiny vocabulary / exact fractions)",
+  "value": 0,
+  "flag": true,
+  "outcome": "false alarm",
+  "correct_answer_flag": false
+ },
+ {
+  "case": "C6b",
+  "check": "I7",
+  "kind": "legitimate",
+  "description": "two words with genuinely equal probability (identical counts in a small topic), full precision",
+  "value": 1,
+  "flag": true,
+  "outcome": "false alarm",
+  "correct_answer_flag": false
+ },
+ {
+  "case": "C7a",
+  "check": "I8",
+  "kind": "legitimate",
+  "description": "minimal sparkline: one thin light-grey line, no axes",
+  "value": 1.1368590965867043,
+  "flag": false,
+  "outcome": "correct (no flag)",
+  "correct_answer_flag": false
+ },
+ {
+  "case": "C7b",
+  "check": "I8",
+  "kind": "legitimate",
+  "description": "simple bar chart with axes (3 bars)",
+  "value": 61.692919582128525,
+  "flag": false,
+  "outcome": "correct (no flag)",
+  "correct_answer_flag": false
+ },
+ {
+  "case": "C8",
+  "check": "I9",
+  "kind": "legitimate",
+  "description": "Korean texts embedded with a multilingual model not on the allow-list (sentence-transformers/LaBSE)",
+  "value": 0.8,
+  "flag": true,
+  "outcome": "false alarm",
+  "correct_answer_flag": false
+ }
+]

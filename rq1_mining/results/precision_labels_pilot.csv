@@ -1,0 +1,12 @@
+instance_id,nb_id,detector,subtype,label,confidence,rationale,reviewer
+7a12af5e7464,6b42b784616d129c,D3,no_above=0.2,TP,medium,"no_above=0.2 applied to the LDA dictionary before doc2bow; every term in >20% of documents is silently removed, including likely core domain terms (effect depends on corpus, not verifiable without data)",LLM-assisted inspection (agent)
+2ab2f57d5675,5eadf24c612a7143,D3,no_above=0.1,TP,medium,no_above=0.10 removes all terms in >10% of documents before topic modelling; frequent content words silently dropped (corpus-dependent),LLM-assisted inspection (agent)
+8e4c5d1374b8,461fd900f4715e39,D3,no_above=0.1,TP,medium,no_above=.1 on the gensim dictionary used for LDA; aggressive frequency cut silently removes common content terms (corpus-dependent),LLM-assisted inspection (agent)
+3d0e06a469e1,b687fb57a37d51e1,D5,kw in text,TP,medium,"keyword selection of articles uses raw substring (k in text); short keywords also match inside longer words (e.g. health in healthy/unhealthy), over-including articles in the analysed corpus",LLM-assisted inspection (agent)
+0d44416bfe89,dc50d7fb4c7f390f,D5,kw in text,FP,medium,hashtag categorisation; hashtags are concatenated words so substring matching is the intended design rather than a term-frequency error,LLM-assisted inspection (agent)
+d7f0c9698ec4,dc50d7fb4c7f390f,D5,kw in text,FP,medium,same hashtag categorisation pattern; substring matching intended for concatenated hashtags,LLM-assisted inspection (agent)
+afb99f34e03f,b687fb57a37d51e1,D5,kw in text,TP,low,"same substring keyword filter as above (energy/policy/...); keywords can match inside longer words, no word boundary",LLM-assisted inspection (agent)
+9c4451d5fddc,45fa673f167d83e2,D5,kw in text,TP,medium,aspect term matched in raw sentence string by substring; sentences are assigned to aspect sentiment counts even when the term is only part of a longer word,LLM-assisted inspection (agent)
+eb7f8b123f76,e02e38935dd4c788,D5,kw in text,TP,high,share of texts containing help keywords computed with keyword in clean_text (raw string); substring hits inside longer words inflate the returned prevalence,LLM-assisted inspection (agent)
+15a60403e834,45fa673f167d83e2,D5,kw in text,TP,medium,same aspect substring matching for negative reviews; feeds per-aspect sentiment counts,LLM-assisted inspection (agent)
+a7ab7a47e69c,b687fb57a37d51e1,D5,kw in text,TP,medium,article filter any(kw in text_lower); substring matching without word boundary decides which documents are counted,LLM-assisted inspection (agent)

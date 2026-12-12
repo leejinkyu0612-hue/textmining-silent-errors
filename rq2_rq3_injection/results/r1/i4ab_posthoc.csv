@@ -1,0 +1,13 @@
+corpus,lexicon,variant,pipeline_matched_tokens,all_pos_matched_tokens,I4a_value_matched_ratio,I4a_flag,noun_share_of_matched_tokens,recount_equals_run_n_matched,unmatched_docs,unmatched_docs_with_numeric_score,I4b_flag,I4_primary_flag,I4_value_coverage
+imdb,huliu,F4a,26293,96000,0.27388541666666666,True,1.0,True,354,0,False,False,0.9292
+imdb,huliu,F4ab,26293,96000,0.27388541666666666,True,1.0,True,354,354,True,False,0.9292
+imdb,huliu,F4b,91894,96000,0.9572291666666667,False,0.28612314188086274,True,4,4,True,False,0.9992
+imdb,huliu,REF,91894,96000,0.9572291666666667,False,0.28612314188086274,True,4,0,False,False,0.9992
+imdb,vader,F4a,30789,105191,0.2926961432061678,True,1.0,True,229,0,False,False,0.9542
+imdb,vader,F4ab,30789,105191,0.2926961432061678,True,1.0,True,229,229,True,False,0.9542
+imdb,vader,F4b,98427,105191,0.935697920924794,False,0.3128105093114694,True,1,1,True,False,0.9998
+imdb,vader,REF,98427,105191,0.935697920924794,False,0.3128105093114694,True,1,0,False,False,0.9998
+nsmc,knu,F4a,2000,6817,0.29338418659234267,True,1.0,True,3469,0,False,False,0.3062
+nsmc,knu,F4ab,2000,6817,0.29338418659234267,True,1.0,True,3469,3469,True,False,0.3062
+nsmc,knu,F4b,6235,6817,0.9146252017016283,False,0.32076984763432237,True,1715,1715,True,False,0.657
+nsmc,knu,REF,6235,6817,0.9146252017016283,False,0.32076984763432237,True,1715,0,False,False,0.657

@@ -1,0 +1,1028 @@
+{
+ "requests": 251,
+ "errors": 0,
+ "incomplete_results_true": 0,
+ "groups_with_varying_total_across_pages": 22,
+ "max_relative_total_variation": 0.167192429022082,
+ "queries": {
+  "q1": {
+   "family": "q1",
+   "query": "LdaModel extension:ipynb",
+   "unsliced_total_count": 8672,
+   "sliced": true,
+   "slices": {
+    "0..4999": {
+     "total_count": 262,
+     "total_count_max_over_pages": 262,
+     "over_1000": false,
+     "retrievable": 262,
+     "retrieved": 100,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 1
+    },
+    "5000..9999": {
+     "total_count": 511,
+     "total_count_max_over_pages": 511,
+     "over_1000": false,
+     "retrievable": 511,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "10000..14999": {
+     "total_count": 455,
+     "total_count_max_over_pages": 455,
+     "over_1000": false,
+     "retrievable": 455,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "15000..19999": {
+     "total_count": 499,
+     "total_count_max_over_pages": 499,
+     "over_1000": false,
+     "retrievable": 499,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "20000..29999": {
+     "total_count": 890,
+     "total_count_max_over_pages": 890,
+     "over_1000": false,
+     "retrievable": 890,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    },
+    "30000..39999": {
+     "total_count": 543,
+     "total_count_max_over_pages": 543,
+     "over_1000": false,
+     "retrievable": 543,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "40000..59999": {
+     "total_count": 673,
+     "total_count_max_over_pages": 673,
+     "over_1000": false,
+     "retrievable": 673,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "60000..79999": {
+     "total_count": 623,
+     "total_count_max_over_pages": 623,
+     "over_1000": false,
+     "retrievable": 623,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "80000..119999": {
+     "total_count": 827,
+     "total_count_max_over_pages": 827,
+     "over_1000": false,
+     "retrievable": 827,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    },
+    "120000..159999": {
+     "total_count": 675,
+     "total_count_max_over_pages": 675,
+     "over_1000": false,
+     "retrievable": 675,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "160000..249999": {
+     "total_count": 1164,
+     "total_count_max_over_pages": 1164,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    },
+    "250000..399999": {
+     "total_count": 938,
+     "total_count_max_over_pages": 938,
+     "over_1000": false,
+     "retrievable": 938,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    }
+   },
+   "sum_reported": 8060,
+   "sum_retrievable": 7896,
+   "sum_retrieved_sliced_pages": 3500,
+   "unsliced_probe_hits": 100,
+   "slices_over_1000": 1,
+   "share_not_retrievable_cap": 0.020347394540942927
+  },
+  "q2": {
+   "family": "q2",
+   "query": "filter_extremes extension:ipynb",
+   "unsliced_total_count": 3076,
+   "sliced": true,
+   "slices": {
+    "0..4999": {
+     "total_count": 31,
+     "total_count_max_over_pages": 31,
+     "over_1000": false,
+     "retrievable": 31,
+     "retrieved": 31,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 1
+    },
+    "5000..9999": {
+     "total_count": 106,
+     "total_count_max_over_pages": 109,
+     "over_1000": false,
+     "retrievable": 106,
+     "retrieved": 109,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    },
+    "10000..14999": {
+     "total_count": 139,
+     "total_count_max_over_pages": 139,
+     "over_1000": false,
+     "retrievable": 139,
+     "retrieved": 138,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "15000..19999": {
+     "total_count": 171,
+     "total_count_max_over_pages": 175,
+     "over_1000": false,
+     "retrievable": 171,
+     "retrieved": 175,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    },
+    "20000..29999": {
+     "total_count": 276,
+     "total_count_max_over_pages": 310,
+     "over_1000": false,
+     "retrievable": 276,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 3
+    },
+    "30000..39999": {
+     "total_count": 197,
+     "total_count_max_over_pages": 236,
+     "over_1000": false,
+     "retrievable": 197,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    },
+    "40000..59999": {
+     "total_count": 259,
+     "total_count_max_over_pages": 265,
+     "over_1000": false,
+     "retrievable": 259,
+     "retrieved": 265,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 3
+    },
+    "60000..79999": {
+     "total_count": 232,
+     "total_count_max_over_pages": 244,
+     "over_1000": false,
+     "retrievable": 232,
+     "retrieved": 244,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 3
+    },
+    "80000..119999": {
+     "total_count": 267,
+     "total_count_max_over_pages": 267,
+     "over_1000": false,
+     "retrievable": 267,
+     "retrieved": 255,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "120000..159999": {
+     "total_count": 216,
+     "total_count_max_over_pages": 223,
+     "over_1000": false,
+     "retrievable": 216,
+     "retrieved": 223,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 3
+    },
+    "160000..249999": {
+     "total_count": 423,
+     "total_count_max_over_pages": 436,
+     "over_1000": false,
+     "retrievable": 423,
+     "retrieved": 436,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 5
+    },
+    "250000..399999": {
+     "total_count": 375,
+     "total_count_max_over_pages": 421,
+     "over_1000": false,
+     "retrievable": 375,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 4
+    }
+   },
+   "sum_reported": 2692,
+   "sum_retrievable": 2692,
+   "sum_retrieved_sliced_pages": 2776,
+   "unsliced_probe_hits": 100,
+   "slices_over_1000": 0,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q3": {
+   "family": "q3",
+   "query": "BERTopic extension:ipynb",
+   "unsliced_total_count": 4004,
+   "sliced": true,
+   "slices": {
+    "0..4999": {
+     "total_count": 180,
+     "total_count_max_over_pages": 180,
+     "over_1000": false,
+     "retrievable": 180,
+     "retrieved": 177,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "5000..9999": {
+     "total_count": 279,
+     "total_count_max_over_pages": 279,
+     "over_1000": false,
+     "retrievable": 279,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "10000..14999": {
+     "total_count": 306,
+     "total_count_max_over_pages": 306,
+     "over_1000": false,
+     "retrievable": 306,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "15000..19999": {
+     "total_count": 245,
+     "total_count_max_over_pages": 245,
+     "over_1000": false,
+     "retrievable": 245,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "20000..29999": {
+     "total_count": 406,
+     "total_count_max_over_pages": 406,
+     "over_1000": false,
+     "retrievable": 406,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "30000..39999": {
+     "total_count": 359,
+     "total_count_max_over_pages": 359,
+     "over_1000": false,
+     "retrievable": 359,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "40000..59999": {
+     "total_count": 582,
+     "total_count_max_over_pages": 582,
+     "over_1000": false,
+     "retrievable": 582,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    },
+    "60000..79999": {
+     "total_count": 379,
+     "total_count_max_over_pages": 379,
+     "over_1000": false,
+     "retrievable": 379,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "80000..119999": {
+     "total_count": 413,
+     "total_count_max_over_pages": 413,
+     "over_1000": false,
+     "retrievable": 413,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "120000..159999": {
+     "total_count": 362,
+     "total_count_max_over_pages": 362,
+     "over_1000": false,
+     "retrievable": 362,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "160000..249999": {
+     "total_count": 600,
+     "total_count_max_over_pages": 600,
+     "over_1000": false,
+     "retrievable": 600,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    },
+    "250000..399999": {
+     "total_count": 540,
+     "total_count_max_over_pages": 540,
+     "over_1000": false,
+     "retrievable": 540,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    }
+   },
+   "sum_reported": 4651,
+   "sum_retrievable": 4651,
+   "sum_retrieved_sliced_pages": 3477,
+   "unsliced_probe_hits": 100,
+   "slices_over_1000": 0,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q4": {
+   "family": "q4",
+   "query": "\"CountVectorizer\" \"max_features\" extension:ipynb",
+   "unsliced_total_count": 36480,
+   "sliced": true,
+   "slices": {
+    "0..4999": {
+     "total_count": 388,
+     "total_count_max_over_pages": 388,
+     "over_1000": false,
+     "retrievable": 388,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "5000..9999": {
+     "total_count": 1576,
+     "total_count_max_over_pages": 1576,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "10000..14999": {
+     "total_count": 1532,
+     "total_count_max_over_pages": 1532,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "15000..19999": {
+     "total_count": 1692,
+     "total_count_max_over_pages": 1692,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "20000..29999": {
+     "total_count": 3184,
+     "total_count_max_over_pages": 3184,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "30000..39999": {
+     "total_count": 2544,
+     "total_count_max_over_pages": 2544,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "40000..59999": {
+     "total_count": 3768,
+     "total_count_max_over_pages": 3768,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "60000..79999": {
+     "total_count": 4816,
+     "total_count_max_over_pages": 4816,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "80000..119999": {
+     "total_count": 4600,
+     "total_count_max_over_pages": 4600,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "120000..159999": {
+     "total_count": 3232,
+     "total_count_max_over_pages": 3232,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "160000..249999": {
+     "total_count": 4912,
+     "total_count_max_over_pages": 4912,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "250000..399999": {
+     "total_count": 3000,
+     "total_count_max_over_pages": 3000,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    }
+   },
+   "sum_reported": 35244,
+   "sum_retrievable": 11388,
+   "sum_retrieved_sliced_pages": 3500,
+   "unsliced_probe_hits": 100,
+   "slices_over_1000": 11,
+   "share_not_retrievable_cap": 0.6768811712631937
+  },
+  "q5": {
+   "family": "q5",
+   "query": "\"SentimentIntensityAnalyzer\" extension:ipynb",
+   "unsliced_total_count": 16608,
+   "sliced": true,
+   "slices": {
+    "0..4999": {
+     "total_count": 673,
+     "total_count_max_over_pages": 673,
+     "over_1000": false,
+     "retrievable": 673,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "5000..9999": {
+     "total_count": 1212,
+     "total_count_max_over_pages": 1212,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "10000..14999": {
+     "total_count": 988,
+     "total_count_max_over_pages": 988,
+     "over_1000": false,
+     "retrievable": 988,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "15000..19999": {
+     "total_count": 884,
+     "total_count_max_over_pages": 884,
+     "over_1000": false,
+     "retrievable": 884,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "20000..29999": {
+     "total_count": 1388,
+     "total_count_max_over_pages": 1388,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "30000..39999": {
+     "total_count": 996,
+     "total_count_max_over_pages": 996,
+     "over_1000": false,
+     "retrievable": 996,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "40000..59999": {
+     "total_count": 1454,
+     "total_count_max_over_pages": 1454,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "60000..79999": {
+     "total_count": 1022,
+     "total_count_max_over_pages": 1022,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "80000..119999": {
+     "total_count": 1660,
+     "total_count_max_over_pages": 1660,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "120000..159999": {
+     "total_count": 1248,
+     "total_count_max_over_pages": 1248,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "160000..249999": {
+     "total_count": 2288,
+     "total_count_max_over_pages": 2288,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "250000..399999": {
+     "total_count": 1588,
+     "total_count_max_over_pages": 1588,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    }
+   },
+   "sum_reported": 15401,
+   "sum_retrievable": 11541,
+   "sum_retrieved_sliced_pages": 3500,
+   "unsliced_probe_hits": 100,
+   "slices_over_1000": 8,
+   "share_not_retrievable_cap": 0.2506330757743004
+  },
+  "q6a": {
+   "family": "q6",
+   "query": "opinion_lexicon extension:ipynb",
+   "unsliced_total_count": 1930,
+   "sliced": true,
+   "slices": {
+    "0..4999": {
+     "total_count": 5,
+     "total_count_max_over_pages": 5,
+     "over_1000": false,
+     "retrievable": 5,
+     "retrieved": 5,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 1
+    },
+    "5000..9999": {
+     "total_count": 46,
+     "total_count_max_over_pages": 46,
+     "over_1000": false,
+     "retrievable": 46,
+     "retrieved": 46,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 1
+    },
+    "10000..14999": {
+     "total_count": 17,
+     "total_count_max_over_pages": 17,
+     "over_1000": false,
+     "retrievable": 17,
+     "retrieved": 17,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 1
+    },
+    "15000..19999": {
+     "total_count": 15,
+     "total_count_max_over_pages": 15,
+     "over_1000": false,
+     "retrievable": 15,
+     "retrieved": 15,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 1
+    },
+    "20000..29999": {
+     "total_count": 156,
+     "total_count_max_over_pages": 162,
+     "over_1000": false,
+     "retrievable": 156,
+     "retrieved": 162,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    },
+    "30000..39999": {
+     "total_count": 219,
+     "total_count_max_over_pages": 221,
+     "over_1000": false,
+     "retrievable": 219,
+     "retrieved": 221,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 3
+    },
+    "40000..59999": {
+     "total_count": 316,
+     "total_count_max_over_pages": 322,
+     "over_1000": false,
+     "retrievable": 316,
+     "retrieved": 322,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 4
+    },
+    "60000..79999": {
+     "total_count": 260,
+     "total_count_max_over_pages": 272,
+     "over_1000": false,
+     "retrievable": 260,
+     "retrieved": 272,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 3
+    },
+    "80000..119999": {
+     "total_count": 264,
+     "total_count_max_over_pages": 317,
+     "over_1000": false,
+     "retrievable": 264,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 3
+    },
+    "120000..159999": {
+     "total_count": 186,
+     "total_count_max_over_pages": 192,
+     "over_1000": false,
+     "retrievable": 186,
+     "retrieved": 192,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    },
+    "160000..249999": {
+     "total_count": 312,
+     "total_count_max_over_pages": 325,
+     "over_1000": false,
+     "retrievable": 312,
+     "retrieved": 325,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 4
+    },
+    "250000..399999": {
+     "total_count": 190,
+     "total_count_max_over_pages": 209,
+     "over_1000": false,
+     "retrievable": 190,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    }
+   },
+   "sum_reported": 1986,
+   "sum_retrievable": 1986,
+   "sum_retrieved_sliced_pages": 2077,
+   "unsliced_probe_hits": 100,
+   "slices_over_1000": 0,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q6b": {
+   "family": "q6",
+   "query": "SentiLex extension:ipynb",
+   "unsliced_total_count": 107,
+   "sliced": false,
+   "slices": {
+    "all": {
+     "total_count": 107,
+     "total_count_max_over_pages": 108,
+     "over_1000": false,
+     "retrievable": 107,
+     "retrieved": 108,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    }
+   },
+   "sum_reported": 107,
+   "sum_retrievable": 107,
+   "sum_retrieved_sliced_pages": 108,
+   "unsliced_probe_hits": 0,
+   "slices_over_1000": 0,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q6c": {
+   "family": "q6",
+   "query": "KNU SentiWord extension:ipynb",
+   "unsliced_total_count": 136,
+   "sliced": false,
+   "slices": {
+    "all": {
+     "total_count": 136,
+     "total_count_max_over_pages": 139,
+     "over_1000": false,
+     "retrievable": 136,
+     "retrieved": 139,
+     "retrieved_exceeds_page1_total": true,
+     "pages": 2
+    }
+   },
+   "sum_reported": 136,
+   "sum_retrievable": 136,
+   "sum_retrieved_sliced_pages": 139,
+   "unsliced_probe_hits": 0,
+   "slices_over_1000": 0,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q6d": {
+   "family": "q6",
+   "query": "감성사전 extension:ipynb",
+   "unsliced_total_count": 105,
+   "sliced": false,
+   "slices": {
+    "all": {
+     "total_count": 105,
+     "total_count_max_over_pages": 105,
+     "over_1000": false,
+     "retrievable": 105,
+     "retrieved": 105,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    }
+   },
+   "sum_reported": 105,
+   "sum_retrievable": 105,
+   "sum_retrieved_sliced_pages": 105,
+   "unsliced_probe_hits": 0,
+   "slices_over_1000": 0,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q7": {
+   "family": "q7",
+   "query": "LatentDirichletAllocation extension:ipynb",
+   "unsliced_total_count": 8064,
+   "sliced": true,
+   "slices": {
+    "0..4999": {
+     "total_count": 137,
+     "total_count_max_over_pages": 137,
+     "over_1000": false,
+     "retrievable": 137,
+     "retrieved": 100,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 1
+    },
+    "5000..9999": {
+     "total_count": 519,
+     "total_count_max_over_pages": 519,
+     "over_1000": false,
+     "retrievable": 519,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "10000..14999": {
+     "total_count": 516,
+     "total_count_max_over_pages": 516,
+     "over_1000": false,
+     "retrievable": 516,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "15000..19999": {
+     "total_count": 399,
+     "total_count_max_over_pages": 399,
+     "over_1000": false,
+     "retrievable": 399,
+     "retrieved": 200,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 2
+    },
+    "20000..29999": {
+     "total_count": 657,
+     "total_count_max_over_pages": 657,
+     "over_1000": false,
+     "retrievable": 657,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "30000..39999": {
+     "total_count": 517,
+     "total_count_max_over_pages": 517,
+     "over_1000": false,
+     "retrievable": 517,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "40000..59999": {
+     "total_count": 821,
+     "total_count_max_over_pages": 821,
+     "over_1000": false,
+     "retrievable": 821,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    },
+    "60000..79999": {
+     "total_count": 577,
+     "total_count_max_over_pages": 577,
+     "over_1000": false,
+     "retrievable": 577,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "80000..119999": {
+     "total_count": 754,
+     "total_count_max_over_pages": 754,
+     "over_1000": false,
+     "retrievable": 754,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    },
+    "120000..159999": {
+     "total_count": 591,
+     "total_count_max_over_pages": 591,
+     "over_1000": false,
+     "retrievable": 591,
+     "retrieved": 300,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 3
+    },
+    "160000..249999": {
+     "total_count": 1098,
+     "total_count_max_over_pages": 1098,
+     "over_1000": true,
+     "retrievable": 1000,
+     "retrieved": 500,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 5
+    },
+    "250000..399999": {
+     "total_count": 789,
+     "total_count_max_over_pages": 789,
+     "over_1000": false,
+     "retrievable": 789,
+     "retrieved": 400,
+     "retrieved_exceeds_page1_total": false,
+     "pages": 4
+    }
+   },
+   "sum_reported": 7375,
+   "sum_retrievable": 7277,
+   "sum_retrieved_sliced_pages": 3800,
+   "unsliced_probe_hits": 100,
+   "slices_over_1000": 1,
+   "share_not_retrievable_cap": 0.013288135593220339
+  }
+ },
+ "families": {
+  "q1": {
+   "reported": 8060,
+   "retrievable": 7896,
+   "retrieved": 3500,
+   "probe": 100,
+   "slices_over_1000": 1,
+   "cells": 12,
+   "share_not_retrievable_cap": 0.020347394540942927
+  },
+  "q2": {
+   "reported": 2692,
+   "retrievable": 2692,
+   "retrieved": 2776,
+   "probe": 100,
+   "slices_over_1000": 0,
+   "cells": 12,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q3": {
+   "reported": 4651,
+   "retrievable": 4651,
+   "retrieved": 3477,
+   "probe": 100,
+   "slices_over_1000": 0,
+   "cells": 12,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q4": {
+   "reported": 35244,
+   "retrievable": 11388,
+   "retrieved": 3500,
+   "probe": 100,
+   "slices_over_1000": 11,
+   "cells": 12,
+   "share_not_retrievable_cap": 0.6768811712631937
+  },
+  "q5": {
+   "reported": 15401,
+   "retrievable": 11541,
+   "retrieved": 3500,
+   "probe": 100,
+   "slices_over_1000": 8,
+   "cells": 12,
+   "share_not_retrievable_cap": 0.2506330757743004
+  },
+  "q6": {
+   "reported": 2334,
+   "retrievable": 2334,
+   "retrieved": 2429,
+   "probe": 100,
+   "slices_over_1000": 0,
+   "cells": 15,
+   "share_not_retrievable_cap": 0.0
+  },
+  "q7": {
+   "reported": 7375,
+   "retrievable": 7277,
+   "retrieved": 3800,
+   "probe": 100,
+   "slices_over_1000": 1,
+   "cells": 12,
+   "share_not_retrievable_cap": 0.013288135593220339
+  }
+ },
+ "total": {
+  "reported": 75757,
+  "retrievable": 47779,
+  "retrieved": 22982,
+  "probe": 700,
+  "slices_over_1000": 21,
+  "cells": 87,
+  "share_not_retrievable_cap": 0.3693124067742915,
+  "share_retrieved_of_reported": 0.31260477579629603
+ },
+ "cells_retrieved_more_than_page1_total": 19,
+ "retrieved_minus_page1_total_in_those_cells": 192,
+ "cells_over_1000_using_max_total": 21,
+ "cross_repo_reuse": {
+  "k": 1214,
+  "n": 3130,
+  "share": 0.3878594249201278,
+  "wilson95": [
+   0.3709365954935279,
+   0.40505717789582646
+  ],
+  "summary_json_value": [
+   0.3878594249201278,
+   0.3709365954935279,
+   0.40505717789582646
+  ],
+  "notebooks_with_any_nontrivial_cell": 3129,
+  "distinct_cross_repo_cell_hashes": 2298,
+  "cell_instances_shared_across_repos_share": 0.12674734336763768,
+  "n_nontrivial_cell_instances": 59662
+ }
+}

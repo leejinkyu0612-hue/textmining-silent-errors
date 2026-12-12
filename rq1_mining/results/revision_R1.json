@@ -1,0 +1,906 @@
+{
+ "rounding": {
+  "n_changed_cells": 7,
+  "removed_columns": [
+   "Adjusted share % [rough interval]"
+  ],
+  "added_columns": [
+   "Adjusted share % [MC 95% CI]",
+   "Notebook-level precision % (TP nb / labelled nb)"
+  ],
+  "raw_values_percent": {
+   "D2 precision CI upper (%)": 11.351339476145204,
+   "D7 share CI lower (%)": 0.1513514668757755,
+   "D4 precision CI upper (%)": 91.49232342638265,
+   "D4 instance-level adjusted share, old definition share x instance precision (%)": 0.2522280141247688,
+   "D4 notebook-level adjusted share, new definition (%)": 0.28753993610223644
+  }
+ },
+ "zero_counts": {
+  "D1 share 0/3130": {
+   "k": 0,
+   "n": 3130,
+   "p": 0.0,
+   "lo": 1.0842021724855044e-19,
+   "hi": 0.001225798730312064
+  },
+  "D6 share 0/3130": {
+   "k": 0,
+   "n": 3130,
+   "p": 0.0,
+   "lo": 1.0842021724855044e-19,
+   "hi": 0.001225798730312064
+  },
+  "D9 precision 2/2": {
+   "k": 2,
+   "n": 2,
+   "p": 1.0,
+   "lo": 0.3423802239546494,
+   "hi": 1.0
+  },
+  "D9 among Hangul-data notebooks": {
+   "k": 1,
+   "n": 105,
+   "p": 0.009523809523809525,
+   "lo": 0.0016831692142570374,
+   "hi": 0.0519862591573966
+  }
+ },
+ "notebook_level": {
+  "all_labelled_instances_from_unique_representatives": true,
+  "n_duplicate_copies_excluded_from_sampling_pool": 27,
+  "per_detector": {
+   "D1": {
+    "instances_labelled": 0,
+    "distinct_notebooks": 0,
+    "notebooks_with_>1_labelled_instance": 0,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 0,
+    "nb_precision": {
+     "n_notebooks_labelled": 0,
+     "n_notebooks_tp": 0,
+     "precision": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "adjusted_point": null,
+    "adjusted_ci_mc": null
+   },
+   "D2": {
+    "instances_labelled": 30,
+    "distinct_notebooks": 20,
+    "notebooks_with_>1_labelled_instance": 6,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 21,
+    "nb_precision": {
+     "n_notebooks_labelled": 20,
+     "n_notebooks_tp": 0,
+     "precision": 0.0,
+     "ci95": [
+      0.0,
+      0.16112516018512965
+     ]
+    },
+    "adjusted_point": 0.0,
+    "adjusted_ci_mc": [
+     1.514705888719595e-07,
+     0.000822585146995414
+    ]
+   },
+   "D3": {
+    "instances_labelled": 30,
+    "distinct_notebooks": 30,
+    "notebooks_with_>1_labelled_instance": 0,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 88,
+    "nb_precision": {
+     "n_notebooks_labelled": 30,
+     "n_notebooks_tp": 29,
+     "precision": 0.9666666666666667,
+     "ci95": [
+      0.8332960885388428,
+      0.9940914096838022
+     ]
+    },
+    "adjusted_point": 0.027177848775292866,
+    "adjusted_ci_mc": [
+     0.02127116834302546,
+     0.0330160838606068
+    ]
+   },
+   "D4": {
+    "instances_labelled": 19,
+    "distinct_notebooks": 10,
+    "notebooks_with_>1_labelled_instance": 4,
+    "notebooks_mixed_TP_FP": 1,
+    "flagged_notebooks": 10,
+    "nb_precision": {
+     "n_notebooks_labelled": 10,
+     "n_notebooks_tp": 9,
+     "precision": 0.9,
+     "ci95": [
+      0.5958499704752279,
+      0.982123787103926
+     ]
+    },
+    "adjusted_point": 0.002875399361022364,
+    "adjusted_ci_mc": [
+     0.0013340761803890926,
+     0.005026696397810599
+    ]
+   },
+   "D5": {
+    "instances_labelled": 30,
+    "distinct_notebooks": 24,
+    "notebooks_with_>1_labelled_instance": 3,
+    "notebooks_mixed_TP_FP": 1,
+    "flagged_notebooks": 178,
+    "nb_precision": {
+     "n_notebooks_labelled": 24,
+     "n_notebooks_tp": 15,
+     "precision": 0.625,
+     "ci95": [
+      0.4270996229526447,
+      0.7884063254095233
+     ]
+    },
+    "adjusted_point": 0.03554313099041534,
+    "adjusted_ci_mc": [
+     0.023644528895329014,
+     0.04707845399394592
+    ]
+   },
+   "D6": {
+    "instances_labelled": 0,
+    "distinct_notebooks": 0,
+    "notebooks_with_>1_labelled_instance": 0,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 0,
+    "nb_precision": {
+     "n_notebooks_labelled": 0,
+     "n_notebooks_tp": 0,
+     "precision": null,
+     "ci95": [
+      null,
+      null
+     ]
+    },
+    "adjusted_point": null,
+    "adjusted_ci_mc": null
+   },
+   "D7": {
+    "instances_labelled": 9,
+    "distinct_notebooks": 9,
+    "notebooks_with_>1_labelled_instance": 0,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 9,
+    "nb_precision": {
+     "n_notebooks_labelled": 9,
+     "n_notebooks_tp": 7,
+     "precision": 0.7777777777777778,
+     "ci95": [
+      0.4525889666922117,
+      0.9367748934594303
+     ]
+    },
+    "adjusted_point": 0.0022364217252396168,
+    "adjusted_ci_mc": [
+     0.0009322338554221005,
+     0.004210489564139871
+    ]
+   },
+   "D8": {
+    "instances_labelled": 7,
+    "distinct_notebooks": 7,
+    "notebooks_with_>1_labelled_instance": 0,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 7,
+    "nb_precision": {
+     "n_notebooks_labelled": 7,
+     "n_notebooks_tp": 6,
+     "precision": 0.8571428571428571,
+     "ci95": [
+      0.486872167860775,
+      0.9743203759421759
+     ]
+    },
+    "adjusted_point": 0.0019169329073482429,
+    "adjusted_ci_mc": [
+     0.0007303008680181346,
+     0.003748970223277206
+    ]
+   },
+   "D9": {
+    "instances_labelled": 2,
+    "distinct_notebooks": 1,
+    "notebooks_with_>1_labelled_instance": 1,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 1,
+    "nb_precision": {
+     "n_notebooks_labelled": 1,
+     "n_notebooks_tp": 1,
+     "precision": 1.0,
+     "ci95": [
+      0.2065493117918027,
+      1.0
+     ]
+    },
+    "adjusted_point": 0.0003194888178913738,
+    "adjusted_ci_mc": [
+     1.6761483770833012e-05,
+     0.0012413533909145377
+    ]
+   },
+   "D10": {
+    "instances_labelled": 30,
+    "distinct_notebooks": 30,
+    "notebooks_with_>1_labelled_instance": 0,
+    "notebooks_mixed_TP_FP": 0,
+    "flagged_notebooks": 130,
+    "nb_precision": {
+     "n_notebooks_labelled": 30,
+     "n_notebooks_tp": 12,
+     "precision": 0.4,
+     "ci95": [
+      0.24590628016444746,
+      0.576796398787843
+     ]
+    },
+    "adjusted_point": 0.016613418530351438,
+    "adjusted_ci_mc": [
+     0.009764361089192508,
+     0.024921985484518325
+    ]
+   }
+  }
+ },
+ "sampling": {
+  "rows": [
+   {
+    "family": "q1",
+    "api_hits": 3600,
+    "unique_files": 2937,
+    "eligible_excl_pilot": 2912,
+    "sampled_target": 572,
+    "sampled": 572,
+    "downloaded": 572,
+    "included": 521,
+    "unique_within_family": 517
+   },
+   {
+    "family": "q2",
+    "api_hits": 2876,
+    "unique_files": 2323,
+    "eligible_excl_pilot": 2301,
+    "sampled_target": 572,
+    "sampled": 572,
+    "downloaded": 572,
+    "included": 488,
+    "unique_within_family": 484
+   },
+   {
+    "family": "q3",
+    "api_hits": 3577,
+    "unique_files": 3253,
+    "eligible_excl_pilot": 3230,
+    "sampled_target": 572,
+    "sampled": 572,
+    "downloaded": 572,
+    "included": 451,
+    "unique_within_family": 451
+   },
+   {
+    "family": "q4",
+    "api_hits": 3600,
+    "unique_files": 2995,
+    "eligible_excl_pilot": 2966,
+    "sampled_target": 572,
+    "sampled": 572,
+    "downloaded": 572,
+    "included": 566,
+    "unique_within_family": 561
+   },
+   {
+    "family": "q5",
+    "api_hits": 3600,
+    "unique_files": 2890,
+    "eligible_excl_pilot": 2867,
+    "sampled_target": 572,
+    "sampled": 572,
+    "downloaded": 572,
+    "included": 559,
+    "unique_within_family": 552
+   },
+   {
+    "family": "q6",
+    "api_hits": 2529,
+    "unique_files": 2043,
+    "eligible_excl_pilot": 2021,
+    "sampled_target": 572,
+    "sampled": 572,
+    "downloaded": 572,
+    "included": 320,
+    "unique_within_family": 316
+   },
+   {
+    "family": "q7",
+    "api_hits": 3900,
+    "unique_files": 3242,
+    "eligible_excl_pilot": 3219,
+    "sampled_target": 572,
+    "sampled": 572,
+    "downloaded": 572,
+    "included": 551,
+    "unique_within_family": 546
+   }
+  ],
+  "family_slots": 4004,
+  "distinct_notebooks": 3696,
+  "notebooks_by_number_of_families_sampled_for": {
+   "1": 3414,
+   "2": 256,
+   "3": 26
+  },
+  "download_status_records": 4004,
+  "blobs_with_multiple_status_records": 282,
+  "download_failures": 0,
+  "q6_no_target_use": 251,
+  "q6_no_target_use_term_only_in_outputs": 232,
+  "exclusions_total": {
+   "included": 3157,
+   "no_target_use": 514,
+   "not_python": 6,
+   "invalid_json": 10,
+   "no_code": 9
+  }
+ },
+ "repository": {
+  "stats": {
+   "n_unique_repositories": 2807,
+   "notebooks": 3130,
+   "median_per_repo": 1,
+   "mean_per_repo": 1.1150694691841825,
+   "max_per_repo": 13,
+   "repos_with_>=5": 6,
+   "share_notebooks_in_repos_with_>=5": 0.013738019169329074,
+   "repos_with_1": 2572
+  },
+  "cluster_bootstrap": {
+   "any_D1_D10": {
+    "k": 411,
+    "share": 0.13130990415335464,
+    "wilson": [
+     0.11992849346103894,
+     0.1435951945484052
+    ],
+    "cluster_boot": [
+     0.1186385737439222,
+     0.1446360153256705
+    ]
+   },
+   "any_excl_D10": {
+    "k": 303,
+    "share": 0.09680511182108627,
+    "wilson": [
+     0.08693495612410634,
+     0.10766373908206223
+    ],
+    "cluster_boot": [
+     0.0860864040660737,
+     0.10774193548387097
+    ]
+   },
+   "D3": {
+    "k": 88,
+    "share": 0.028115015974440896,
+    "wilson": [
+     0.022877181581816383,
+     0.03450972239560913
+    ],
+    "cluster_boot": [
+     0.022335673261008295,
+     0.03406558420885068
+    ]
+   },
+   "D5": {
+    "k": 178,
+    "share": 0.05686900958466454,
+    "wilson": [
+     0.049285657406822815,
+     0.06553874057333235
+    ],
+    "cluster_boot": [
+     0.048525214081826834,
+     0.06572619429304265
+    ]
+   },
+   "D10": {
+    "k": 130,
+    "share": 0.04153354632587859,
+    "wilson": [
+     0.035087463423521564,
+     0.04910360442184444
+    ],
+    "cluster_boot": [
+     0.03330131284021774,
+     0.050869285254346426
+    ]
+   }
+  },
+  "collapse_identical_flagged_cells": {
+   "D1": {
+    "flagged": 0,
+    "identical_flagged_cell_groups_>1_nb": 0,
+    "of_which_span_>1_repo": 0,
+    "notebooks_dropped": 0,
+    "flagged_after_collapse": 0,
+    "share_drop_from_num_and_denom": "0",
+    "share_drop_from_num_only": "0"
+   },
+   "D2": {
+    "flagged": 21,
+    "identical_flagged_cell_groups_>1_nb": 1,
+    "of_which_span_>1_repo": 1,
+    "notebooks_dropped": 1,
+    "flagged_after_collapse": 20,
+    "share_drop_from_num_and_denom": "0.6% [0.4, 1.0]",
+    "share_drop_from_num_only": "0.6% [0.4, 1.0]"
+   },
+   "D3": {
+    "flagged": 88,
+    "identical_flagged_cell_groups_>1_nb": 8,
+    "of_which_span_>1_repo": 8,
+    "notebooks_dropped": 23,
+    "flagged_after_collapse": 65,
+    "share_drop_from_num_and_denom": "2.1% [1.6, 2.7]",
+    "share_drop_from_num_only": "2.1% [1.6, 2.6]"
+   },
+   "D4": {
+    "flagged": 10,
+    "identical_flagged_cell_groups_>1_nb": 1,
+    "of_which_span_>1_repo": 0,
+    "notebooks_dropped": 0,
+    "flagged_after_collapse": 10,
+    "share_drop_from_num_and_denom": "0.3% [0.2, 0.6]",
+    "share_drop_from_num_only": "0.3% [0.2, 0.6]"
+   },
+   "D5": {
+    "flagged": 178,
+    "identical_flagged_cell_groups_>1_nb": 5,
+    "of_which_span_>1_repo": 3,
+    "notebooks_dropped": 8,
+    "flagged_after_collapse": 170,
+    "share_drop_from_num_and_denom": "5.4% [4.7, 6.3]",
+    "share_drop_from_num_only": "5.4% [4.7, 6.3]"
+   },
+   "D6": {
+    "flagged": 0,
+    "identical_flagged_cell_groups_>1_nb": 0,
+    "of_which_span_>1_repo": 0,
+    "notebooks_dropped": 0,
+    "flagged_after_collapse": 0,
+    "share_drop_from_num_and_denom": "0",
+    "share_drop_from_num_only": "0"
+   },
+   "D7": {
+    "flagged": 9,
+    "identical_flagged_cell_groups_>1_nb": 0,
+    "of_which_span_>1_repo": 0,
+    "notebooks_dropped": 0,
+    "flagged_after_collapse": 9,
+    "share_drop_from_num_and_denom": "0.3% [0.2, 0.5]",
+    "share_drop_from_num_only": "0.3% [0.2, 0.5]"
+   },
+   "D8": {
+    "flagged": 7,
+    "identical_flagged_cell_groups_>1_nb": 0,
+    "of_which_span_>1_repo": 0,
+    "notebooks_dropped": 0,
+    "flagged_after_collapse": 7,
+    "share_drop_from_num_and_denom": "0.2% [0.1, 0.5]",
+    "share_drop_from_num_only": "0.2% [0.1, 0.5]"
+   },
+   "D9": {
+    "flagged": 1,
+    "identical_flagged_cell_groups_>1_nb": 0,
+    "of_which_span_>1_repo": 0,
+    "notebooks_dropped": 0,
+    "flagged_after_collapse": 1,
+    "share_drop_from_num_and_denom": "0.0% [0.0, 0.2]",
+    "share_drop_from_num_only": "0.0% [0.0, 0.2]"
+   },
+   "D10": {
+    "flagged": 130,
+    "identical_flagged_cell_groups_>1_nb": 12,
+    "of_which_span_>1_repo": 5,
+    "notebooks_dropped": 14,
+    "flagged_after_collapse": 116,
+    "share_drop_from_num_and_denom": "3.7% [3.1, 4.4]",
+    "share_drop_from_num_only": "3.7% [3.1, 4.4]"
+   },
+   "any_D1_D10": {
+    "flagged_after_collapse": 369,
+    "notebooks_dropped": 42,
+    "share_drop_from_num_and_denom": "11.9% [10.9, 13.1]",
+    "share_drop_from_num_only": "11.8% [10.7, 13.0]"
+   },
+   "any_excl_D10": {
+    "flagged_after_collapse": 272,
+    "notebooks_dropped": 31,
+    "share_drop_from_num_and_denom": "8.8% [7.8, 9.8]",
+    "share_drop_from_num_only": "8.7% [7.8, 9.7]"
+   }
+  }
+ },
+ "fallback": {
+  "per_cell": {
+   "n": 390,
+   "any": "17.2% [13.8, 21.2]",
+   "any_excl_D10": "12.8% [9.9, 16.5]",
+   "D1": "0 (0.0%)",
+   "D2": "2 (0.5%)",
+   "D3": "20 (5.1%)",
+   "D4": "1 (0.3%)",
+   "D5": "27 (6.9%)",
+   "D6": "0 (0.0%)",
+   "D7": "0 (0.0%)",
+   "D8": "0 (0.0%)",
+   "D9": "0 (0.0%)",
+   "D10": "22 (5.6%)"
+  },
+  "concat": {
+   "n": 2740,
+   "any": "12.6% [11.4, 13.8]",
+   "any_excl_D10": "9.2% [8.2, 10.4]",
+   "D1": "0 (0.0%)",
+   "D2": "19 (0.7%)",
+   "D3": "68 (2.5%)",
+   "D4": "9 (0.3%)",
+   "D5": "151 (5.5%)",
+   "D6": "0 (0.0%)",
+   "D7": "9 (0.3%)",
+   "D8": "7 (0.3%)",
+   "D9": "1 (0.0%)",
+   "D10": "108 (3.9%)"
+  },
+  "failed_cells_total": 927,
+  "code_cells_in_fallback_notebooks": 14372
+ },
+ "synthetic": {
+  "refs": {
+   "bertopic_topics.py": {
+    "strict": [],
+    "hangul_forced": [
+     "D9"
+    ]
+   },
+   "figure.py": {
+    "strict": [],
+    "hangul_forced": []
+   },
+   "lda_topics.py": {
+    "strict": [],
+    "hangul_forced": []
+   },
+   "lexicon_sentiment.py": {
+    "strict": [],
+    "hangul_forced": []
+   },
+   "perm_test.py": {
+    "strict": [],
+    "hangul_forced": []
+   },
+   "term_count.py": {
+    "strict": [
+     "D5"
+    ],
+    "hangul_forced": [
+     "D5"
+    ]
+   },
+   "term_share.py": {
+    "strict": [],
+    "hangul_forced": []
+   }
+  },
+  "mutants": [
+   {
+    "mutant": "F1g",
+    "script": "lda_topics.py",
+    "intended": "D1",
+    "flags_strict": [],
+    "flags_hangul_forced": [],
+    "new_vs_ref_strict": [],
+    "intended_fired_strict": false,
+    "intended_fired_hangul_forced": false
+   },
+   {
+    "mutant": "F1b",
+    "script": "bertopic_topics.py",
+    "intended": "D1",
+    "flags_strict": [
+     "D1"
+    ],
+    "flags_hangul_forced": [
+     "D1",
+     "D9"
+    ],
+    "new_vs_ref_strict": [
+     "D1"
+    ],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F2",
+    "script": "term_share.py",
+    "intended": "D2",
+    "flags_strict": [
+     "D2"
+    ],
+    "flags_hangul_forced": [
+     "D2"
+    ],
+    "new_vs_ref_strict": [
+     "D2"
+    ],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F3_005",
+    "script": "lda_topics.py",
+    "intended": "D3",
+    "flags_strict": [
+     "D3"
+    ],
+    "flags_hangul_forced": [
+     "D3"
+    ],
+    "new_vs_ref_strict": [
+     "D3"
+    ],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F3_010",
+    "script": "lda_topics.py",
+    "intended": "D3",
+    "flags_strict": [
+     "D3"
+    ],
+    "flags_hangul_forced": [
+     "D3"
+    ],
+    "new_vs_ref_strict": [
+     "D3"
+    ],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F3_020",
+    "script": "lda_topics.py",
+    "intended": "D3",
+    "flags_strict": [
+     "D3"
+    ],
+    "flags_hangul_forced": [
+     "D3"
+    ],
+    "new_vs_ref_strict": [
+     "D3"
+    ],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F4a",
+    "script": "lexicon_sentiment.py",
+    "intended": "(none)",
+    "flags_strict": [],
+    "flags_hangul_forced": [],
+    "new_vs_ref_strict": [],
+    "intended_fired_strict": null,
+    "intended_fired_hangul_forced": null
+   },
+   {
+    "mutant": "F4b",
+    "script": "lexicon_sentiment.py",
+    "intended": "D4",
+    "flags_strict": [],
+    "flags_hangul_forced": [],
+    "new_vs_ref_strict": [],
+    "intended_fired_strict": false,
+    "intended_fired_hangul_forced": false
+   },
+   {
+    "mutant": "F4ab",
+    "script": "lexicon_sentiment.py",
+    "intended": "D4",
+    "flags_strict": [],
+    "flags_hangul_forced": [],
+    "new_vs_ref_strict": [],
+    "intended_fired_strict": false,
+    "intended_fired_hangul_forced": false
+   },
+   {
+    "mutant": "F5",
+    "script": "term_count.py",
+    "intended": "D5",
+    "flags_strict": [
+     "D5"
+    ],
+    "flags_hangul_forced": [
+     "D5"
+    ],
+    "new_vs_ref_strict": [],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F6",
+    "script": "perm_test.py",
+    "intended": "D6",
+    "flags_strict": [],
+    "flags_hangul_forced": [],
+    "new_vs_ref_strict": [],
+    "intended_fired_strict": false,
+    "intended_fired_hangul_forced": false
+   },
+   {
+    "mutant": "F7",
+    "script": "lda_topics.py",
+    "intended": "D7",
+    "flags_strict": [
+     "D7"
+    ],
+    "flags_hangul_forced": [
+     "D7"
+    ],
+    "new_vs_ref_strict": [
+     "D7"
+    ],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F8",
+    "script": "figure.py",
+    "intended": "D8",
+    "flags_strict": [
+     "D8"
+    ],
+    "flags_hangul_forced": [
+     "D8"
+    ],
+    "new_vs_ref_strict": [
+     "D8"
+    ],
+    "intended_fired_strict": true,
+    "intended_fired_hangul_forced": true
+   },
+   {
+    "mutant": "F9",
+    "script": "bertopic_topics.py",
+    "intended": "D9",
+    "flags_strict": [],
+    "flags_hangul_forced": [
+     "D9"
+    ],
+    "new_vs_ref_strict": [],
+    "intended_fired_strict": false,
+    "intended_fired_hangul_forced": true
+   }
+  ],
+  "variants": [
+   {
+    "fault": "F1b",
+    "detector": "D1",
+    "variant": "original mutant",
+    "fires": true,
+    "flags": [
+     "D1"
+    ]
+   },
+   {
+    "fault": "F1b",
+    "detector": "D1",
+    "variant": "v1 rename (tid->k, topic_model->tm)",
+    "fires": true,
+    "flags": [
+     "D1"
+    ]
+   },
+   {
+    "fault": "F1b",
+    "detector": "D1",
+    "variant": "v2 intermediate variable (nxt = tid + 1; get_topic(nxt))",
+    "fires": false,
+    "flags": []
+   },
+   {
+    "fault": "F1b",
+    "detector": "D1",
+    "variant": "v3 split across two cells",
+    "fires": true,
+    "flags": [
+     "D1"
+    ]
+   },
+   {
+    "fault": "F2",
+    "detector": "D2",
+    "variant": "original mutant",
+    "fires": true,
+    "flags": [
+     "D2"
+    ]
+   },
+   {
+    "fault": "F2",
+    "detector": "D2",
+    "variant": "v1 rename (X->dtm, vectorizer->cv, denominator->total_n)",
+    "fires": true,
+    "flags": [
+     "D2"
+    ]
+   },
+   {
+    "fault": "F2",
+    "detector": "D2",
+    "variant": "v2 intermediate variable (Xc = X.tocsr(); denominator = Xc.sum())",
+    "fires": true,
+    "flags": [
+     "D2"
+    ]
+   },
+   {
+    "fault": "F2",
+    "detector": "D2",
+    "variant": "v3 split across two cells",
+    "fires": true,
+    "flags": [
+     "D2"
+    ]
+   },
+   {
+    "fault": "F5",
+    "detector": "D5",
+    "variant": "original mutant",
+    "fires": true,
+    "flags": [
+     "D5"
+    ]
+   },
+   {
+    "fault": "F5",
+    "detector": "D5",
+    "variant": "v1 rename (doc->x, raw_docs->lowered)",
+    "fires": false,
+    "flags": []
+   },
+   {
+    "fault": "F5",
+    "detector": "D5",
+    "variant": "v2 intermediate variable (loop: s = doc; total += s.count(term))",
+    "fires": true,
+    "flags": [
+     "D5"
+    ]
+   },
+   {
+    "fault": "F5",
+    "detector": "D5",
+    "variant": "v3 split across two cells",
+    "fires": true,
+    "flags": [
+     "D5"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,307 @@
+run_id,fault_id,mutant_id,script,corpus,model,seed,parameter,reference_id,execution_status,output_changed,invariant_detected_primary,invariant_detected_sensitive,checks_run,seconds
+bertopic_topics/F1b__corpus20ng_seed1,F1,F1b,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),1,,bertopic_topics/REF__corpus20ng_seed1,completed (returncode 0),True,True,True,I1+I9,51.8
+bertopic_topics/F9__corpus20ng_seed1,F9,F9,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),1,,bertopic_topics/REF__corpus20ng_seed1,completed (returncode 0),False,False,False,I1+I9,50.0
+bertopic_topics/REF__corpus20ng_seed1,REF,,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),1,,,completed (returncode 0),,False,False,I1+I9,56.8
+bertopic_topics/F1b__corpus20ng_seed2,F1,F1b,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),2,,bertopic_topics/REF__corpus20ng_seed2,completed (returncode 0),True,True,True,I1+I9,52.0
+bertopic_topics/F9__corpus20ng_seed2,F9,F9,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),2,,bertopic_topics/REF__corpus20ng_seed2,completed (returncode 0),False,False,False,I1+I9,49.6
+bertopic_topics/REF__corpus20ng_seed2,REF,,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),2,,,completed (returncode 0),,False,False,I1+I9,55.8
+bertopic_topics/F1b__corpus20ng_seed3,F1,F1b,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),3,,bertopic_topics/REF__corpus20ng_seed3,completed (returncode 0),True,True,True,I1+I9,51.6
+bertopic_topics/F9__corpus20ng_seed3,F9,F9,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),3,,bertopic_topics/REF__corpus20ng_seed3,completed (returncode 0),False,False,False,I1+I9,49.8
+bertopic_topics/REF__corpus20ng_seed3,REF,,bertopic_topics,20ng,BERTopic (all-MiniLM-L6-v2),3,,,completed (returncode 0),,False,False,I1+I9,56.2
+bertopic_topics/F1b__corpusnsmc_seed1,F1,F1b,bertopic_topics,nsmc,BERTopic (paraphrase-multilingual-MiniLM-L12-v2),1,,bertopic_topics/REF__corpusnsmc_seed1,completed (returncode 0),True,True,True,I1+I9,46.3
+bertopic_topics/F9__corpusnsmc_seed1,F9,F9,bertopic_topics,nsmc,BERTopic (all-MiniLM-L6-v2),1,,bertopic_topics/REF__corpusnsmc_seed1,completed (returncode 0),True,True,True,I1+I9,42.8
+bertopic_topics/REF__corpusnsmc_seed1,REF,,bertopic_topics,nsmc,BERTopic (paraphrase-multilingual-MiniLM-L12-v2),1,,,completed (returncode 0),,False,False,I1+I9,49.0
+bertopic_topics/F1b__corpusnsmc_seed2,F1,F1b,bertopic_topics,nsmc,BERTopic (paraphrase-multilingual-MiniLM-L12-v2),2,,bertopic_topics/REF__corpusnsmc_seed2,completed (returncode 0),True,True,True,I1+I9,46.3
+bertopic_topics/F9__corpusnsmc_seed2,F9,F9,bertopic_topics,nsmc,BERTopic (all-MiniLM-L6-v2),2,,bertopic_topics/REF__corpusnsmc_seed2,completed (returncode 0),True,True,True,I1+I9,42.7
+bertopic_topics/REF__corpusnsmc_seed2,REF,,bertopic_topics,nsmc,BERTopic (paraphrase-multilingual-MiniLM-L12-v2),2,,,completed (returncode 0),,False,False,I1+I9,49.3
+bertopic_topics/F1b__corpusnsmc_seed3,F1,F1b,bertopic_topics,nsmc,BERTopic (paraphrase-multilingual-MiniLM-L12-v2),3,,bertopic_topics/REF__corpusnsmc_seed3,completed (returncode 0),True,True,True,I1+I9,46.3
+bertopic_topics/F9__corpusnsmc_seed3,F9,F9,bertopic_topics,nsmc,BERTopic (all-MiniLM-L6-v2),3,,bertopic_topics/REF__corpusnsmc_seed3,completed (returncode 0),True,True,True,I1+I9,42.9
+bertopic_topics/REF__corpusnsmc_seed3,REF,,bertopic_topics,nsmc,BERTopic (paraphrase-multilingual-MiniLM-L12-v2),3,,,completed (returncode 0),,False,False,I1+I9,48.8
+figure/F8__corpus20ng,F8,F8,figure,20ng,bar chart (matplotlib),,,figure/REF__corpus20ng,completed (returncode 0),True,True,True,I8,8.0
+figure/REF__corpus20ng,REF,,figure,20ng,bar chart (matplotlib),,,,completed (returncode 0),,False,False,I8,9.0
+figure/F8__corpusimdb,F8,F8,figure,imdb,bar chart (matplotlib),,,figure/REF__corpusimdb,completed (returncode 0),True,True,True,I8,8.3
+figure/REF__corpusimdb,REF,,figure,imdb,bar chart (matplotlib),,,,completed (returncode 0),,False,False,I8,8.6
+figure/F8__corpusnsmc,F8,F8,figure,nsmc,bar chart (matplotlib),,,figure/REF__corpusnsmc,completed (returncode 0),True,True,True,I8,2.7
+figure/REF__corpusnsmc,REF,,figure,nsmc,bar chart (matplotlib),,,,completed (returncode 0),,False,False,I8,3.1
+lda_topics/F1g__corpus20ng_k10_seed1,F1,F1g,lda_topics,20ng,LDA (gensim),1,k=10,lda_topics/REF__corpus20ng_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,13.0
+lda_topics/F3_005__corpus20ng_k10_seed1,F3,F3_005,lda_topics,20ng,LDA (gensim),1,k=10; no_above=0.05,lda_topics/REF__corpus20ng_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,27.5
+lda_topics/F3_010__corpus20ng_k10_seed1,F3,F3_010,lda_topics,20ng,LDA (gensim),1,k=10; no_above=0.1,lda_topics/REF__corpus20ng_k10_seed1,completed (returncode 0),True,False,True,I1+I3+I7,30.2
+lda_topics/F3_020__corpus20ng_k10_seed1,F3,F3_020,lda_topics,20ng,LDA (gensim),1,k=10; no_above=0.2,lda_topics/REF__corpus20ng_k10_seed1,completed (returncode 0),True,False,False,I1+I3+I7,30.3
+lda_topics/F7__corpus20ng_k10_seed1,F7,F7,lda_topics,20ng,LDA (gensim),1,k=10,lda_topics/REF__corpus20ng_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,12.8
+lda_topics/REF__corpus20ng_k10_seed1,REF,,lda_topics,20ng,LDA (gensim),1,k=10,,completed (returncode 0),,False,False,I1+I3+I7,31.7
+lda_topics/F1g__corpus20ng_k10_seed2,F1,F1g,lda_topics,20ng,LDA (gensim),2,k=10,lda_topics/REF__corpus20ng_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,12.9
+lda_topics/F3_005__corpus20ng_k10_seed2,F3,F3_005,lda_topics,20ng,LDA (gensim),2,k=10; no_above=0.05,lda_topics/REF__corpus20ng_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,27.2
+lda_topics/F3_010__corpus20ng_k10_seed2,F3,F3_010,lda_topics,20ng,LDA (gensim),2,k=10; no_above=0.1,lda_topics/REF__corpus20ng_k10_seed2,completed (returncode 0),True,False,True,I1+I3+I7,32.3
+lda_topics/F3_020__corpus20ng_k10_seed2,F3,F3_020,lda_topics,20ng,LDA (gensim),2,k=10; no_above=0.2,lda_topics/REF__corpus20ng_k10_seed2,completed (returncode 0),True,False,False,I1+I3+I7,33.8
+lda_topics/F7__corpus20ng_k10_seed2,F7,F7,lda_topics,20ng,LDA (gensim),2,k=10,lda_topics/REF__corpus20ng_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,12.8
+lda_topics/REF__corpus20ng_k10_seed2,REF,,lda_topics,20ng,LDA (gensim),2,k=10,,completed (returncode 0),,False,False,I1+I3+I7,31.3
+lda_topics/F1g__corpus20ng_k10_seed3,F1,F1g,lda_topics,20ng,LDA (gensim),3,k=10,lda_topics/REF__corpus20ng_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,12.7
+lda_topics/F3_005__corpus20ng_k10_seed3,F3,F3_005,lda_topics,20ng,LDA (gensim),3,k=10; no_above=0.05,lda_topics/REF__corpus20ng_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,29.5
+lda_topics/F3_010__corpus20ng_k10_seed3,F3,F3_010,lda_topics,20ng,LDA (gensim),3,k=10; no_above=0.1,lda_topics/REF__corpus20ng_k10_seed3,completed (returncode 0),True,False,True,I1+I3+I7,31.1
+lda_topics/F3_020__corpus20ng_k10_seed3,F3,F3_020,lda_topics,20ng,LDA (gensim),3,k=10; no_above=0.2,lda_topics/REF__corpus20ng_k10_seed3,completed (returncode 0),True,False,False,I1+I3+I7,32.0
+lda_topics/F7__corpus20ng_k10_seed3,F7,F7,lda_topics,20ng,LDA (gensim),3,k=10,lda_topics/REF__corpus20ng_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,12.0
+lda_topics/REF__corpus20ng_k10_seed3,REF,,lda_topics,20ng,LDA (gensim),3,k=10,,completed (returncode 0),,False,False,I1+I3+I7,34.0
+lda_topics/F1g__corpus20ng_k10_seed4,F1,F1g,lda_topics,20ng,LDA (gensim),4,k=10,lda_topics/REF__corpus20ng_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,14.0
+lda_topics/F3_005__corpus20ng_k10_seed4,F3,F3_005,lda_topics,20ng,LDA (gensim),4,k=10; no_above=0.05,lda_topics/REF__corpus20ng_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,28.9
+lda_topics/F3_010__corpus20ng_k10_seed4,F3,F3_010,lda_topics,20ng,LDA (gensim),4,k=10; no_above=0.1,lda_topics/REF__corpus20ng_k10_seed4,completed (returncode 0),True,False,True,I1+I3+I7,29.9
+lda_topics/F3_020__corpus20ng_k10_seed4,F3,F3_020,lda_topics,20ng,LDA (gensim),4,k=10; no_above=0.2,lda_topics/REF__corpus20ng_k10_seed4,completed (returncode 0),True,False,False,I1+I3+I7,31.7
+lda_topics/F7__corpus20ng_k10_seed4,F7,F7,lda_topics,20ng,LDA (gensim),4,k=10,lda_topics/REF__corpus20ng_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,11.5
+lda_topics/REF__corpus20ng_k10_seed4,REF,,lda_topics,20ng,LDA (gensim),4,k=10,,completed (returncode 0),,False,False,I1+I3+I7,32.3
+lda_topics/F1g__corpus20ng_k10_seed5,F1,F1g,lda_topics,20ng,LDA (gensim),5,k=10,lda_topics/REF__corpus20ng_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,12.2
+lda_topics/F3_005__corpus20ng_k10_seed5,F3,F3_005,lda_topics,20ng,LDA (gensim),5,k=10; no_above=0.05,lda_topics/REF__corpus20ng_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,29.2
+lda_topics/F3_010__corpus20ng_k10_seed5,F3,F3_010,lda_topics,20ng,LDA (gensim),5,k=10; no_above=0.1,lda_topics/REF__corpus20ng_k10_seed5,completed (returncode 0),True,False,True,I1+I3+I7,30.9
+lda_topics/F3_020__corpus20ng_k10_seed5,F3,F3_020,lda_topics,20ng,LDA (gensim),5,k=10; no_above=0.2,lda_topics/REF__corpus20ng_k10_seed5,completed (returncode 0),True,False,False,I1+I3+I7,33.5
+lda_topics/F7__corpus20ng_k10_seed5,F7,F7,lda_topics,20ng,LDA (gensim),5,k=10,lda_topics/REF__corpus20ng_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,12.4
+lda_topics/REF__corpus20ng_k10_seed5,REF,,lda_topics,20ng,LDA (gensim),5,k=10,,completed (returncode 0),,False,False,I1+I3+I7,33.0
+lda_topics/F1g__corpus20ng_k20_seed1,F1,F1g,lda_topics,20ng,LDA (gensim),1,k=20,lda_topics/REF__corpus20ng_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,14.0
+lda_topics/F3_005__corpus20ng_k20_seed1,F3,F3_005,lda_topics,20ng,LDA (gensim),1,k=20; no_above=0.05,lda_topics/REF__corpus20ng_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,30.1
+lda_topics/F3_010__corpus20ng_k20_seed1,F3,F3_010,lda_topics,20ng,LDA (gensim),1,k=20; no_above=0.1,lda_topics/REF__corpus20ng_k20_seed1,completed (returncode 0),True,False,True,I1+I3+I7,31.5
+lda_topics/F3_020__corpus20ng_k20_seed1,F3,F3_020,lda_topics,20ng,LDA (gensim),1,k=20; no_above=0.2,lda_topics/REF__corpus20ng_k20_seed1,completed (returncode 0),True,False,False,I1+I3+I7,32.9
+lda_topics/F7__corpus20ng_k20_seed1,F7,F7,lda_topics,20ng,LDA (gensim),1,k=20,lda_topics/REF__corpus20ng_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,13.1
+lda_topics/REF__corpus20ng_k20_seed1,REF,,lda_topics,20ng,LDA (gensim),1,k=20,,completed (returncode 0),,False,False,I1+I3+I7,33.3
+lda_topics/F1g__corpus20ng_k20_seed2,F1,F1g,lda_topics,20ng,LDA (gensim),2,k=20,lda_topics/REF__corpus20ng_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,14.0
+lda_topics/F3_005__corpus20ng_k20_seed2,F3,F3_005,lda_topics,20ng,LDA (gensim),2,k=20; no_above=0.05,lda_topics/REF__corpus20ng_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,30.2
+lda_topics/F3_010__corpus20ng_k20_seed2,F3,F3_010,lda_topics,20ng,LDA (gensim),2,k=20; no_above=0.1,lda_topics/REF__corpus20ng_k20_seed2,completed (returncode 0),True,False,True,I1+I3+I7,32.5
+lda_topics/F3_020__corpus20ng_k20_seed2,F3,F3_020,lda_topics,20ng,LDA (gensim),2,k=20; no_above=0.2,lda_topics/REF__corpus20ng_k20_seed2,completed (returncode 0),True,False,False,I1+I3+I7,33.2
+lda_topics/F7__corpus20ng_k20_seed2,F7,F7,lda_topics,20ng,LDA (gensim),2,k=20,lda_topics/REF__corpus20ng_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,12.4
+lda_topics/REF__corpus20ng_k20_seed2,REF,,lda_topics,20ng,LDA (gensim),2,k=20,,completed (returncode 0),,False,False,I1+I3+I7,33.8
+lda_topics/F1g__corpus20ng_k20_seed3,F1,F1g,lda_topics,20ng,LDA (gensim),3,k=20,lda_topics/REF__corpus20ng_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,13.3
+lda_topics/F3_005__corpus20ng_k20_seed3,F3,F3_005,lda_topics,20ng,LDA (gensim),3,k=20; no_above=0.05,lda_topics/REF__corpus20ng_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,29.7
+lda_topics/F3_010__corpus20ng_k20_seed3,F3,F3_010,lda_topics,20ng,LDA (gensim),3,k=20; no_above=0.1,lda_topics/REF__corpus20ng_k20_seed3,completed (returncode 0),True,False,True,I1+I3+I7,33.7
+lda_topics/F3_020__corpus20ng_k20_seed3,F3,F3_020,lda_topics,20ng,LDA (gensim),3,k=20; no_above=0.2,lda_topics/REF__corpus20ng_k20_seed3,completed (returncode 0),True,False,False,I1+I3+I7,33.9
+lda_topics/F7__corpus20ng_k20_seed3,F7,F7,lda_topics,20ng,LDA (gensim),3,k=20,lda_topics/REF__corpus20ng_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,12.7
+lda_topics/REF__corpus20ng_k20_seed3,REF,,lda_topics,20ng,LDA (gensim),3,k=20,,completed (returncode 0),,False,False,I1+I3+I7,33.8
+lda_topics/F1g__corpus20ng_k20_seed4,F1,F1g,lda_topics,20ng,LDA (gensim),4,k=20,lda_topics/REF__corpus20ng_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,13.5
+lda_topics/F3_005__corpus20ng_k20_seed4,F3,F3_005,lda_topics,20ng,LDA (gensim),4,k=20; no_above=0.05,lda_topics/REF__corpus20ng_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,30.9
+lda_topics/F3_010__corpus20ng_k20_seed4,F3,F3_010,lda_topics,20ng,LDA (gensim),4,k=20; no_above=0.1,lda_topics/REF__corpus20ng_k20_seed4,completed (returncode 0),True,False,True,I1+I3+I7,32.3
+lda_topics/F3_020__corpus20ng_k20_seed4,F3,F3_020,lda_topics,20ng,LDA (gensim),4,k=20; no_above=0.2,lda_topics/REF__corpus20ng_k20_seed4,completed (returncode 0),True,False,False,I1+I3+I7,33.2
+lda_topics/F7__corpus20ng_k20_seed4,F7,F7,lda_topics,20ng,LDA (gensim),4,k=20,lda_topics/REF__corpus20ng_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,12.6
+lda_topics/REF__corpus20ng_k20_seed4,REF,,lda_topics,20ng,LDA (gensim),4,k=20,,completed (returncode 0),,False,False,I1+I3+I7,34.0
+lda_topics/F1g__corpus20ng_k20_seed5,F1,F1g,lda_topics,20ng,LDA (gensim),5,k=20,lda_topics/REF__corpus20ng_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,12.1
+lda_topics/F3_005__corpus20ng_k20_seed5,F3,F3_005,lda_topics,20ng,LDA (gensim),5,k=20; no_above=0.05,lda_topics/REF__corpus20ng_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,30.2
+lda_topics/F3_010__corpus20ng_k20_seed5,F3,F3_010,lda_topics,20ng,LDA (gensim),5,k=20; no_above=0.1,lda_topics/REF__corpus20ng_k20_seed5,completed (returncode 0),True,False,True,I1+I3+I7,31.8
+lda_topics/F3_020__corpus20ng_k20_seed5,F3,F3_020,lda_topics,20ng,LDA (gensim),5,k=20; no_above=0.2,lda_topics/REF__corpus20ng_k20_seed5,completed (returncode 0),True,False,False,I1+I3+I7,32.9
+lda_topics/F7__corpus20ng_k20_seed5,F7,F7,lda_topics,20ng,LDA (gensim),5,k=20,lda_topics/REF__corpus20ng_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,14.2
+lda_topics/REF__corpus20ng_k20_seed5,REF,,lda_topics,20ng,LDA (gensim),5,k=20,,completed (returncode 0),,False,False,I1+I3+I7,33.0
+lda_topics/F1g__corpusimdb_k10_seed1,F1,F1g,lda_topics,imdb,LDA (gensim),1,k=10,lda_topics/REF__corpusimdb_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,15.3
+lda_topics/F3_005__corpusimdb_k10_seed1,F3,F3_005,lda_topics,imdb,LDA (gensim),1,k=10; no_above=0.05,lda_topics/REF__corpusimdb_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,33.5
+lda_topics/F3_010__corpusimdb_k10_seed1,F3,F3_010,lda_topics,imdb,LDA (gensim),1,k=10; no_above=0.1,lda_topics/REF__corpusimdb_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,39.8
+lda_topics/F3_020__corpusimdb_k10_seed1,F3,F3_020,lda_topics,imdb,LDA (gensim),1,k=10; no_above=0.2,lda_topics/REF__corpusimdb_k10_seed1,completed (returncode 0),True,False,True,I1+I3+I7,42.0
+lda_topics/F7__corpusimdb_k10_seed1,F7,F7,lda_topics,imdb,LDA (gensim),1,k=10,lda_topics/REF__corpusimdb_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,13.5
+lda_topics/REF__corpusimdb_k10_seed1,REF,,lda_topics,imdb,LDA (gensim),1,k=10,,completed (returncode 0),,False,False,I1+I3+I7,44.9
+lda_topics/F1g__corpusimdb_k10_seed2,F1,F1g,lda_topics,imdb,LDA (gensim),2,k=10,lda_topics/REF__corpusimdb_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,14.2
+lda_topics/F3_005__corpusimdb_k10_seed2,F3,F3_005,lda_topics,imdb,LDA (gensim),2,k=10; no_above=0.05,lda_topics/REF__corpusimdb_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,34.7
+lda_topics/F3_010__corpusimdb_k10_seed2,F3,F3_010,lda_topics,imdb,LDA (gensim),2,k=10; no_above=0.1,lda_topics/REF__corpusimdb_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,38.9
+lda_topics/F3_020__corpusimdb_k10_seed2,F3,F3_020,lda_topics,imdb,LDA (gensim),2,k=10; no_above=0.2,lda_topics/REF__corpusimdb_k10_seed2,completed (returncode 0),True,False,True,I1+I3+I7,42.7
+lda_topics/F7__corpusimdb_k10_seed2,F7,F7,lda_topics,imdb,LDA (gensim),2,k=10,lda_topics/REF__corpusimdb_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,13.4
+lda_topics/REF__corpusimdb_k10_seed2,REF,,lda_topics,imdb,LDA (gensim),2,k=10,,completed (returncode 0),,False,False,I1+I3+I7,44.7
+lda_topics/F1g__corpusimdb_k10_seed3,F1,F1g,lda_topics,imdb,LDA (gensim),3,k=10,lda_topics/REF__corpusimdb_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,14.3
+lda_topics/F3_005__corpusimdb_k10_seed3,F3,F3_005,lda_topics,imdb,LDA (gensim),3,k=10; no_above=0.05,lda_topics/REF__corpusimdb_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,33.6
+lda_topics/F3_010__corpusimdb_k10_seed3,F3,F3_010,lda_topics,imdb,LDA (gensim),3,k=10; no_above=0.1,lda_topics/REF__corpusimdb_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,38.8
+lda_topics/F3_020__corpusimdb_k10_seed3,F3,F3_020,lda_topics,imdb,LDA (gensim),3,k=10; no_above=0.2,lda_topics/REF__corpusimdb_k10_seed3,completed (returncode 0),True,False,True,I1+I3+I7,41.8
+lda_topics/F7__corpusimdb_k10_seed3,F7,F7,lda_topics,imdb,LDA (gensim),3,k=10,lda_topics/REF__corpusimdb_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,13.3
+lda_topics/REF__corpusimdb_k10_seed3,REF,,lda_topics,imdb,LDA (gensim),3,k=10,,completed (returncode 0),,False,False,I1+I3+I7,41.3
+lda_topics/F1g__corpusimdb_k10_seed4,F1,F1g,lda_topics,imdb,LDA (gensim),4,k=10,lda_topics/REF__corpusimdb_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,16.1
+lda_topics/F3_005__corpusimdb_k10_seed4,F3,F3_005,lda_topics,imdb,LDA (gensim),4,k=10; no_above=0.05,lda_topics/REF__corpusimdb_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,35.3
+lda_topics/F3_010__corpusimdb_k10_seed4,F3,F3_010,lda_topics,imdb,LDA (gensim),4,k=10; no_above=0.1,lda_topics/REF__corpusimdb_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,41.6
+lda_topics/F3_020__corpusimdb_k10_seed4,F3,F3_020,lda_topics,imdb,LDA (gensim),4,k=10; no_above=0.2,lda_topics/REF__corpusimdb_k10_seed4,completed (returncode 0),True,False,True,I1+I3+I7,46.7
+lda_topics/F7__corpusimdb_k10_seed4,F7,F7,lda_topics,imdb,LDA (gensim),4,k=10,lda_topics/REF__corpusimdb_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,14.2
+lda_topics/REF__corpusimdb_k10_seed4,REF,,lda_topics,imdb,LDA (gensim),4,k=10,,completed (returncode 0),,False,False,I1+I3+I7,46.8
+lda_topics/F1g__corpusimdb_k10_seed5,F1,F1g,lda_topics,imdb,LDA (gensim),5,k=10,lda_topics/REF__corpusimdb_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,14.7
+lda_topics/F3_005__corpusimdb_k10_seed5,F3,F3_005,lda_topics,imdb,LDA (gensim),5,k=10; no_above=0.05,lda_topics/REF__corpusimdb_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,37.3
+lda_topics/F3_010__corpusimdb_k10_seed5,F3,F3_010,lda_topics,imdb,LDA (gensim),5,k=10; no_above=0.1,lda_topics/REF__corpusimdb_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,42.8
+lda_topics/F3_020__corpusimdb_k10_seed5,F3,F3_020,lda_topics,imdb,LDA (gensim),5,k=10; no_above=0.2,lda_topics/REF__corpusimdb_k10_seed5,completed (returncode 0),True,False,True,I1+I3+I7,45.9
+lda_topics/F7__corpusimdb_k10_seed5,F7,F7,lda_topics,imdb,LDA (gensim),5,k=10,lda_topics/REF__corpusimdb_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,15.3
+lda_topics/REF__corpusimdb_k10_seed5,REF,,lda_topics,imdb,LDA (gensim),5,k=10,,completed (returncode 0),,False,False,I1+I3+I7,46.9
+lda_topics/F1g__corpusimdb_k20_seed1,F1,F1g,lda_topics,imdb,LDA (gensim),1,k=20,lda_topics/REF__corpusimdb_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,16.1
+lda_topics/F3_005__corpusimdb_k20_seed1,F3,F3_005,lda_topics,imdb,LDA (gensim),1,k=20; no_above=0.05,lda_topics/REF__corpusimdb_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,38.1
+lda_topics/F3_010__corpusimdb_k20_seed1,F3,F3_010,lda_topics,imdb,LDA (gensim),1,k=20; no_above=0.1,lda_topics/REF__corpusimdb_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,43.9
+lda_topics/F3_020__corpusimdb_k20_seed1,F3,F3_020,lda_topics,imdb,LDA (gensim),1,k=20; no_above=0.2,lda_topics/REF__corpusimdb_k20_seed1,completed (returncode 0),True,False,True,I1+I3+I7,46.8
+lda_topics/F7__corpusimdb_k20_seed1,F7,F7,lda_topics,imdb,LDA (gensim),1,k=20,lda_topics/REF__corpusimdb_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,15.6
+lda_topics/REF__corpusimdb_k20_seed1,REF,,lda_topics,imdb,LDA (gensim),1,k=20,,completed (returncode 0),,False,False,I1+I3+I7,48.0
+lda_topics/F1g__corpusimdb_k20_seed2,F1,F1g,lda_topics,imdb,LDA (gensim),2,k=20,lda_topics/REF__corpusimdb_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,15.8
+lda_topics/F3_005__corpusimdb_k20_seed2,F3,F3_005,lda_topics,imdb,LDA (gensim),2,k=20; no_above=0.05,lda_topics/REF__corpusimdb_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,38.0
+lda_topics/F3_010__corpusimdb_k20_seed2,F3,F3_010,lda_topics,imdb,LDA (gensim),2,k=20; no_above=0.1,lda_topics/REF__corpusimdb_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,44.2
+lda_topics/F3_020__corpusimdb_k20_seed2,F3,F3_020,lda_topics,imdb,LDA (gensim),2,k=20; no_above=0.2,lda_topics/REF__corpusimdb_k20_seed2,completed (returncode 0),True,False,True,I1+I3+I7,47.0
+lda_topics/F7__corpusimdb_k20_seed2,F7,F7,lda_topics,imdb,LDA (gensim),2,k=20,lda_topics/REF__corpusimdb_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,14.6
+lda_topics/REF__corpusimdb_k20_seed2,REF,,lda_topics,imdb,LDA (gensim),2,k=20,,completed (returncode 0),,False,False,I1+I3+I7,49.8
+lda_topics/F1g__corpusimdb_k20_seed3,F1,F1g,lda_topics,imdb,LDA (gensim),3,k=20,lda_topics/REF__corpusimdb_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,14.4
+lda_topics/F3_005__corpusimdb_k20_seed3,F3,F3_005,lda_topics,imdb,LDA (gensim),3,k=20; no_above=0.05,lda_topics/REF__corpusimdb_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,36.9
+lda_topics/F3_010__corpusimdb_k20_seed3,F3,F3_010,lda_topics,imdb,LDA (gensim),3,k=20; no_above=0.1,lda_topics/REF__corpusimdb_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,41.9
+lda_topics/F3_020__corpusimdb_k20_seed3,F3,F3_020,lda_topics,imdb,LDA (gensim),3,k=20; no_above=0.2,lda_topics/REF__corpusimdb_k20_seed3,completed (returncode 0),True,False,True,I1+I3+I7,46.3
+lda_topics/F7__corpusimdb_k20_seed3,F7,F7,lda_topics,imdb,LDA (gensim),3,k=20,lda_topics/REF__corpusimdb_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,17.2
+lda_topics/REF__corpusimdb_k20_seed3,REF,,lda_topics,imdb,LDA (gensim),3,k=20,,completed (returncode 0),,False,False,I1+I3+I7,48.7
+lda_topics/F1g__corpusimdb_k20_seed4,F1,F1g,lda_topics,imdb,LDA (gensim),4,k=20,lda_topics/REF__corpusimdb_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,22.9
+lda_topics/F3_005__corpusimdb_k20_seed4,F3,F3_005,lda_topics,imdb,LDA (gensim),4,k=20; no_above=0.05,lda_topics/REF__corpusimdb_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,36.5
+lda_topics/F3_010__corpusimdb_k20_seed4,F3,F3_010,lda_topics,imdb,LDA (gensim),4,k=20; no_above=0.1,lda_topics/REF__corpusimdb_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,42.4
+lda_topics/F3_020__corpusimdb_k20_seed4,F3,F3_020,lda_topics,imdb,LDA (gensim),4,k=20; no_above=0.2,lda_topics/REF__corpusimdb_k20_seed4,completed (returncode 0),True,False,True,I1+I3+I7,45.0
+lda_topics/F7__corpusimdb_k20_seed4,F7,F7,lda_topics,imdb,LDA (gensim),4,k=20,lda_topics/REF__corpusimdb_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,19.2
+lda_topics/REF__corpusimdb_k20_seed4,REF,,lda_topics,imdb,LDA (gensim),4,k=20,,completed (returncode 0),,False,False,I1+I3+I7,51.4
+lda_topics/F1g__corpusimdb_k20_seed5,F1,F1g,lda_topics,imdb,LDA (gensim),5,k=20,lda_topics/REF__corpusimdb_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,21.6
+lda_topics/F3_005__corpusimdb_k20_seed5,F3,F3_005,lda_topics,imdb,LDA (gensim),5,k=20; no_above=0.05,lda_topics/REF__corpusimdb_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,37.8
+lda_topics/F3_010__corpusimdb_k20_seed5,F3,F3_010,lda_topics,imdb,LDA (gensim),5,k=20; no_above=0.1,lda_topics/REF__corpusimdb_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,46.6
+lda_topics/F3_020__corpusimdb_k20_seed5,F3,F3_020,lda_topics,imdb,LDA (gensim),5,k=20; no_above=0.2,lda_topics/REF__corpusimdb_k20_seed5,completed (returncode 0),True,False,True,I1+I3+I7,51.7
+lda_topics/F7__corpusimdb_k20_seed5,F7,F7,lda_topics,imdb,LDA (gensim),5,k=20,lda_topics/REF__corpusimdb_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,22.0
+lda_topics/REF__corpusimdb_k20_seed5,REF,,lda_topics,imdb,LDA (gensim),5,k=20,,completed (returncode 0),,False,False,I1+I3+I7,52.2
+lda_topics/F1g__corpusnsmc_k10_seed1,F1,F1g,lda_topics,nsmc,LDA (gensim),1,k=10,lda_topics/REF__corpusnsmc_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,4.4
+lda_topics/F3_005__corpusnsmc_k10_seed1,F3,F3_005,lda_topics,nsmc,LDA (gensim),1,k=10; no_above=0.05,lda_topics/REF__corpusnsmc_k10_seed1,completed (returncode 0),True,False,False,I1+I3+I7,7.8
+lda_topics/F3_010__corpusnsmc_k10_seed1,F3,F3_010,lda_topics,nsmc,LDA (gensim),1,k=10; no_above=0.1,lda_topics/REF__corpusnsmc_k10_seed1,completed (returncode 0),True,False,False,I1+I3+I7,7.6
+lda_topics/F3_020__corpusnsmc_k10_seed1,F3,F3_020,lda_topics,nsmc,LDA (gensim),1,k=10; no_above=0.2,lda_topics/REF__corpusnsmc_k10_seed1,completed (returncode 0),True,False,False,I1+I3+I7,8.0
+lda_topics/F7__corpusnsmc_k10_seed1,F7,F7,lda_topics,nsmc,LDA (gensim),1,k=10,lda_topics/REF__corpusnsmc_k10_seed1,completed (returncode 0),True,True,True,I1+I3+I7,4.1
+lda_topics/REF__corpusnsmc_k10_seed1,REF,,lda_topics,nsmc,LDA (gensim),1,k=10,,completed (returncode 0),,False,False,I1+I3+I7,8.3
+lda_topics/F1g__corpusnsmc_k10_seed2,F1,F1g,lda_topics,nsmc,LDA (gensim),2,k=10,lda_topics/REF__corpusnsmc_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,4.0
+lda_topics/F3_005__corpusnsmc_k10_seed2,F3,F3_005,lda_topics,nsmc,LDA (gensim),2,k=10; no_above=0.05,lda_topics/REF__corpusnsmc_k10_seed2,completed (returncode 0),True,False,False,I1+I3+I7,8.2
+lda_topics/F3_010__corpusnsmc_k10_seed2,F3,F3_010,lda_topics,nsmc,LDA (gensim),2,k=10; no_above=0.1,lda_topics/REF__corpusnsmc_k10_seed2,completed (returncode 0),True,False,False,I1+I3+I7,8.3
+lda_topics/F3_020__corpusnsmc_k10_seed2,F3,F3_020,lda_topics,nsmc,LDA (gensim),2,k=10; no_above=0.2,lda_topics/REF__corpusnsmc_k10_seed2,completed (returncode 0),True,False,False,I1+I3+I7,8.4
+lda_topics/F7__corpusnsmc_k10_seed2,F7,F7,lda_topics,nsmc,LDA (gensim),2,k=10,lda_topics/REF__corpusnsmc_k10_seed2,completed (returncode 0),True,True,True,I1+I3+I7,3.8
+lda_topics/REF__corpusnsmc_k10_seed2,REF,,lda_topics,nsmc,LDA (gensim),2,k=10,,completed (returncode 0),,False,False,I1+I3+I7,9.2
+lda_topics/F1g__corpusnsmc_k10_seed3,F1,F1g,lda_topics,nsmc,LDA (gensim),3,k=10,lda_topics/REF__corpusnsmc_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,4.0
+lda_topics/F3_005__corpusnsmc_k10_seed3,F3,F3_005,lda_topics,nsmc,LDA (gensim),3,k=10; no_above=0.05,lda_topics/REF__corpusnsmc_k10_seed3,completed (returncode 0),True,False,False,I1+I3+I7,7.8
+lda_topics/F3_010__corpusnsmc_k10_seed3,F3,F3_010,lda_topics,nsmc,LDA (gensim),3,k=10; no_above=0.1,lda_topics/REF__corpusnsmc_k10_seed3,completed (returncode 0),True,False,False,I1+I3+I7,7.6
+lda_topics/F3_020__corpusnsmc_k10_seed3,F3,F3_020,lda_topics,nsmc,LDA (gensim),3,k=10; no_above=0.2,lda_topics/REF__corpusnsmc_k10_seed3,completed (returncode 0),True,False,False,I1+I3+I7,7.8
+lda_topics/F7__corpusnsmc_k10_seed3,F7,F7,lda_topics,nsmc,LDA (gensim),3,k=10,lda_topics/REF__corpusnsmc_k10_seed3,completed (returncode 0),True,True,True,I1+I3+I7,4.0
+lda_topics/REF__corpusnsmc_k10_seed3,REF,,lda_topics,nsmc,LDA (gensim),3,k=10,,completed (returncode 0),,False,False,I1+I3+I7,8.4
+lda_topics/F1g__corpusnsmc_k10_seed4,F1,F1g,lda_topics,nsmc,LDA (gensim),4,k=10,lda_topics/REF__corpusnsmc_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,4.0
+lda_topics/F3_005__corpusnsmc_k10_seed4,F3,F3_005,lda_topics,nsmc,LDA (gensim),4,k=10; no_above=0.05,lda_topics/REF__corpusnsmc_k10_seed4,completed (returncode 0),True,False,False,I1+I3+I7,7.5
+lda_topics/F3_010__corpusnsmc_k10_seed4,F3,F3_010,lda_topics,nsmc,LDA (gensim),4,k=10; no_above=0.1,lda_topics/REF__corpusnsmc_k10_seed4,completed (returncode 0),True,False,False,I1+I3+I7,7.8
+lda_topics/F3_020__corpusnsmc_k10_seed4,F3,F3_020,lda_topics,nsmc,LDA (gensim),4,k=10; no_above=0.2,lda_topics/REF__corpusnsmc_k10_seed4,completed (returncode 0),True,False,False,I1+I3+I7,7.9
+lda_topics/F7__corpusnsmc_k10_seed4,F7,F7,lda_topics,nsmc,LDA (gensim),4,k=10,lda_topics/REF__corpusnsmc_k10_seed4,completed (returncode 0),True,True,True,I1+I3+I7,4.7
+lda_topics/REF__corpusnsmc_k10_seed4,REF,,lda_topics,nsmc,LDA (gensim),4,k=10,,completed (returncode 0),,False,False,I1+I3+I7,8.3
+lda_topics/F1g__corpusnsmc_k10_seed5,F1,F1g,lda_topics,nsmc,LDA (gensim),5,k=10,lda_topics/REF__corpusnsmc_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,4.7
+lda_topics/F3_005__corpusnsmc_k10_seed5,F3,F3_005,lda_topics,nsmc,LDA (gensim),5,k=10; no_above=0.05,lda_topics/REF__corpusnsmc_k10_seed5,"completed (output file present; job-log record lost, see D8)",True,False,False,I1+I3+I7,
+lda_topics/F3_010__corpusnsmc_k10_seed5,F3,F3_010,lda_topics,nsmc,LDA (gensim),5,k=10; no_above=0.1,lda_topics/REF__corpusnsmc_k10_seed5,completed (returncode 0),True,False,False,I1+I3+I7,7.8
+lda_topics/F3_020__corpusnsmc_k10_seed5,F3,F3_020,lda_topics,nsmc,LDA (gensim),5,k=10; no_above=0.2,lda_topics/REF__corpusnsmc_k10_seed5,completed (returncode 0),True,False,False,I1+I3+I7,7.9
+lda_topics/F7__corpusnsmc_k10_seed5,F7,F7,lda_topics,nsmc,LDA (gensim),5,k=10,lda_topics/REF__corpusnsmc_k10_seed5,completed (returncode 0),True,True,True,I1+I3+I7,4.4
+lda_topics/REF__corpusnsmc_k10_seed5,REF,,lda_topics,nsmc,LDA (gensim),5,k=10,,completed (returncode 0),,False,False,I1+I3+I7,8.8
+lda_topics/F1g__corpusnsmc_k20_seed1,F1,F1g,lda_topics,nsmc,LDA (gensim),1,k=20,lda_topics/REF__corpusnsmc_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,4.5
+lda_topics/F3_005__corpusnsmc_k20_seed1,F3,F3_005,lda_topics,nsmc,LDA (gensim),1,k=20; no_above=0.05,lda_topics/REF__corpusnsmc_k20_seed1,completed (returncode 0),True,False,False,I1+I3+I7,8.2
+lda_topics/F3_010__corpusnsmc_k20_seed1,F3,F3_010,lda_topics,nsmc,LDA (gensim),1,k=20; no_above=0.1,lda_topics/REF__corpusnsmc_k20_seed1,completed (returncode 0),True,False,False,I1+I3+I7,8.2
+lda_topics/F3_020__corpusnsmc_k20_seed1,F3,F3_020,lda_topics,nsmc,LDA (gensim),1,k=20; no_above=0.2,lda_topics/REF__corpusnsmc_k20_seed1,completed (returncode 0),True,False,False,I1+I3+I7,5.0
+lda_topics/F7__corpusnsmc_k20_seed1,F7,F7,lda_topics,nsmc,LDA (gensim),1,k=20,lda_topics/REF__corpusnsmc_k20_seed1,completed (returncode 0),True,True,True,I1+I3+I7,4.9
+lda_topics/REF__corpusnsmc_k20_seed1,REF,,lda_topics,nsmc,LDA (gensim),1,k=20,,completed (returncode 0),,False,False,I1+I3+I7,8.7
+lda_topics/F1g__corpusnsmc_k20_seed2,F1,F1g,lda_topics,nsmc,LDA (gensim),2,k=20,lda_topics/REF__corpusnsmc_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,4.8
+lda_topics/F3_005__corpusnsmc_k20_seed2,F3,F3_005,lda_topics,nsmc,LDA (gensim),2,k=20; no_above=0.05,lda_topics/REF__corpusnsmc_k20_seed2,completed (returncode 0),True,False,False,I1+I3+I7,8.6
+lda_topics/F3_010__corpusnsmc_k20_seed2,F3,F3_010,lda_topics,nsmc,LDA (gensim),2,k=20; no_above=0.1,lda_topics/REF__corpusnsmc_k20_seed2,completed (returncode 0),True,False,False,I1+I3+I7,8.6
+lda_topics/F3_020__corpusnsmc_k20_seed2,F3,F3_020,lda_topics,nsmc,LDA (gensim),2,k=20; no_above=0.2,lda_topics/REF__corpusnsmc_k20_seed2,completed (returncode 0),True,False,False,I1+I3+I7,8.5
+lda_topics/F7__corpusnsmc_k20_seed2,F7,F7,lda_topics,nsmc,LDA (gensim),2,k=20,lda_topics/REF__corpusnsmc_k20_seed2,completed (returncode 0),True,True,True,I1+I3+I7,4.6
+lda_topics/REF__corpusnsmc_k20_seed2,REF,,lda_topics,nsmc,LDA (gensim),2,k=20,,completed (returncode 0),,False,False,I1+I3+I7,9.3
+lda_topics/F1g__corpusnsmc_k20_seed3,F1,F1g,lda_topics,nsmc,LDA (gensim),3,k=20,lda_topics/REF__corpusnsmc_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,4.9
+lda_topics/F3_005__corpusnsmc_k20_seed3,F3,F3_005,lda_topics,nsmc,LDA (gensim),3,k=20; no_above=0.05,lda_topics/REF__corpusnsmc_k20_seed3,completed (returncode 0),True,False,False,I1+I3+I7,8.3
+lda_topics/F3_010__corpusnsmc_k20_seed3,F3,F3_010,lda_topics,nsmc,LDA (gensim),3,k=20; no_above=0.1,lda_topics/REF__corpusnsmc_k20_seed3,completed (returncode 0),True,False,False,I1+I3+I7,8.2
+lda_topics/F3_020__corpusnsmc_k20_seed3,F3,F3_020,lda_topics,nsmc,LDA (gensim),3,k=20; no_above=0.2,lda_topics/REF__corpusnsmc_k20_seed3,completed (returncode 0),True,False,False,I1+I3+I7,8.1
+lda_topics/F7__corpusnsmc_k20_seed3,F7,F7,lda_topics,nsmc,LDA (gensim),3,k=20,lda_topics/REF__corpusnsmc_k20_seed3,completed (returncode 0),True,True,True,I1+I3+I7,4.4
+lda_topics/REF__corpusnsmc_k20_seed3,REF,,lda_topics,nsmc,LDA (gensim),3,k=20,,completed (returncode 0),,False,False,I1+I3+I7,9.0
+lda_topics/F1g__corpusnsmc_k20_seed4,F1,F1g,lda_topics,nsmc,LDA (gensim),4,k=20,lda_topics/REF__corpusnsmc_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,4.7
+lda_topics/F3_005__corpusnsmc_k20_seed4,F3,F3_005,lda_topics,nsmc,LDA (gensim),4,k=20; no_above=0.05,lda_topics/REF__corpusnsmc_k20_seed4,completed (returncode 0),True,False,False,I1+I3+I7,8.4
+lda_topics/F3_010__corpusnsmc_k20_seed4,F3,F3_010,lda_topics,nsmc,LDA (gensim),4,k=20; no_above=0.1,lda_topics/REF__corpusnsmc_k20_seed4,completed (returncode 0),True,False,False,I1+I3+I7,8.7
+lda_topics/F3_020__corpusnsmc_k20_seed4,F3,F3_020,lda_topics,nsmc,LDA (gensim),4,k=20; no_above=0.2,lda_topics/REF__corpusnsmc_k20_seed4,completed (returncode 0),True,False,False,I1+I3+I7,8.5
+lda_topics/F7__corpusnsmc_k20_seed4,F7,F7,lda_topics,nsmc,LDA (gensim),4,k=20,lda_topics/REF__corpusnsmc_k20_seed4,completed (returncode 0),True,True,True,I1+I3+I7,4.9
+lda_topics/REF__corpusnsmc_k20_seed4,REF,,lda_topics,nsmc,LDA (gensim),4,k=20,,completed (returncode 0),,False,False,I1+I3+I7,9.3
+lda_topics/F1g__corpusnsmc_k20_seed5,F1,F1g,lda_topics,nsmc,LDA (gensim),5,k=20,lda_topics/REF__corpusnsmc_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,5.1
+lda_topics/F3_005__corpusnsmc_k20_seed5,F3,F3_005,lda_topics,nsmc,LDA (gensim),5,k=20; no_above=0.05,lda_topics/REF__corpusnsmc_k20_seed5,completed (returncode 0),True,False,False,I1+I3+I7,8.5
+lda_topics/F3_010__corpusnsmc_k20_seed5,F3,F3_010,lda_topics,nsmc,LDA (gensim),5,k=20; no_above=0.1,lda_topics/REF__corpusnsmc_k20_seed5,completed (returncode 0),True,False,False,I1+I3+I7,8.5
+lda_topics/F3_020__corpusnsmc_k20_seed5,F3,F3_020,lda_topics,nsmc,LDA (gensim),5,k=20; no_above=0.2,lda_topics/REF__corpusnsmc_k20_seed5,completed (returncode 0),True,False,False,I1+I3+I7,8.8
+lda_topics/F7__corpusnsmc_k20_seed5,F7,F7,lda_topics,nsmc,LDA (gensim),5,k=20,lda_topics/REF__corpusnsmc_k20_seed5,completed (returncode 0),True,True,True,I1+I3+I7,3.8
+lda_topics/REF__corpusnsmc_k20_seed5,REF,,lda_topics,nsmc,LDA (gensim),5,k=20,,completed (returncode 0),,False,False,I1+I3+I7,9.1
+lexicon_sentiment/F4a__corpusimdb_lexiconhuliu,F4,F4a,lexicon_sentiment,imdb,lexicon sentiment (huliu),,lexicon=huliu,lexicon_sentiment/REF__corpusimdb_lexiconhuliu,completed (returncode 0),True,False,False,I4,7.8
+lexicon_sentiment/F4ab__corpusimdb_lexiconhuliu,F4,F4ab,lexicon_sentiment,imdb,lexicon sentiment (huliu),,lexicon=huliu,lexicon_sentiment/REF__corpusimdb_lexiconhuliu,completed (returncode 0),True,False,False,I4,7.8
+lexicon_sentiment/F4b__corpusimdb_lexiconhuliu,F4,F4b,lexicon_sentiment,imdb,lexicon sentiment (huliu),,lexicon=huliu,lexicon_sentiment/REF__corpusimdb_lexiconhuliu,completed (returncode 0),True,False,False,I4,8.0
+lexicon_sentiment/REF__corpusimdb_lexiconhuliu,REF,,lexicon_sentiment,imdb,lexicon sentiment (huliu),,lexicon=huliu,,completed (returncode 0),,False,False,I4,8.1
+lexicon_sentiment/F4a__corpusimdb_lexiconvader,F4,F4a,lexicon_sentiment,imdb,lexicon sentiment (vader),,lexicon=vader,lexicon_sentiment/REF__corpusimdb_lexiconvader,completed (returncode 0),True,False,False,I4,6.7
+lexicon_sentiment/F4ab__corpusimdb_lexiconvader,F4,F4ab,lexicon_sentiment,imdb,lexicon sentiment (vader),,lexicon=vader,lexicon_sentiment/REF__corpusimdb_lexiconvader,completed (returncode 0),True,False,False,I4,4.5
+lexicon_sentiment/F4b__corpusimdb_lexiconvader,F4,F4b,lexicon_sentiment,imdb,lexicon sentiment (vader),,lexicon=vader,lexicon_sentiment/REF__corpusimdb_lexiconvader,completed (returncode 0),True,False,False,I4,6.9
+lexicon_sentiment/REF__corpusimdb_lexiconvader,REF,,lexicon_sentiment,imdb,lexicon sentiment (vader),,lexicon=vader,,completed (returncode 0),,False,False,I4,7.4
+lexicon_sentiment/F4a__corpusnsmc_lexiconknu,F4,F4a,lexicon_sentiment,nsmc,lexicon sentiment (knu),,lexicon=knu,lexicon_sentiment/REF__corpusnsmc_lexiconknu,completed (returncode 0),True,False,True,I4,1.3
+lexicon_sentiment/F4ab__corpusnsmc_lexiconknu,F4,F4ab,lexicon_sentiment,nsmc,lexicon sentiment (knu),,lexicon=knu,lexicon_sentiment/REF__corpusnsmc_lexiconknu,completed (returncode 0),True,False,True,I4,1.7
+lexicon_sentiment/F4b__corpusnsmc_lexiconknu,F4,F4b,lexicon_sentiment,nsmc,lexicon sentiment (knu),,lexicon=knu,lexicon_sentiment/REF__corpusnsmc_lexiconknu,completed (returncode 0),True,False,False,I4,1.9
+lexicon_sentiment/REF__corpusnsmc_lexiconknu,REF,,lexicon_sentiment,nsmc,lexicon sentiment (knu),,lexicon=knu,,completed (returncode 0),,False,False,I4,1.3
+perm_test/F6__corpus20ng_n_perm100_seed1,F6,F6,perm_test,20ng,permutation test,1,n_perm=100,perm_test/REF__corpus20ng_n_perm100_seed1,completed (returncode 0),True,True,True,I6,6.4
+perm_test/REF__corpus20ng_n_perm100_seed1,REF,,perm_test,20ng,permutation test,1,n_perm=100,,completed (returncode 0),,False,False,I6,6.3
+perm_test/F6__corpus20ng_n_perm100_seed2,F6,F6,perm_test,20ng,permutation test,2,n_perm=100,perm_test/REF__corpus20ng_n_perm100_seed2,completed (returncode 0),True,True,True,I6,6.8
+perm_test/REF__corpus20ng_n_perm100_seed2,REF,,perm_test,20ng,permutation test,2,n_perm=100,,completed (returncode 0),,False,False,I6,6.6
+perm_test/F6__corpus20ng_n_perm100_seed3,F6,F6,perm_test,20ng,permutation test,3,n_perm=100,perm_test/REF__corpus20ng_n_perm100_seed3,completed (returncode 0),True,True,True,I6,6.5
+perm_test/REF__corpus20ng_n_perm100_seed3,REF,,perm_test,20ng,permutation test,3,n_perm=100,,completed (returncode 0),,False,False,I6,6.8
+perm_test/F6__corpus20ng_n_perm100_seed4,F6,F6,perm_test,20ng,permutation test,4,n_perm=100,perm_test/REF__corpus20ng_n_perm100_seed4,"completed (output file present; job-log record lost, see D8)",True,True,True,I6,
+perm_test/REF__corpus20ng_n_perm100_seed4,REF,,perm_test,20ng,permutation test,4,n_perm=100,,completed (returncode 0),,False,False,I6,6.6
+perm_test/F6__corpus20ng_n_perm100_seed5,F6,F6,perm_test,20ng,permutation test,5,n_perm=100,perm_test/REF__corpus20ng_n_perm100_seed5,completed (returncode 0),True,True,True,I6,6.8
+perm_test/REF__corpus20ng_n_perm100_seed5,REF,,perm_test,20ng,permutation test,5,n_perm=100,,completed (returncode 0),,False,False,I6,6.7
+perm_test/F6__corpus20ng_n_perm1000_seed1,F6,F6,perm_test,20ng,permutation test,1,n_perm=1000,perm_test/REF__corpus20ng_n_perm1000_seed1,completed (returncode 0),True,True,True,I6,7.1
+perm_test/REF__corpus20ng_n_perm1000_seed1,REF,,perm_test,20ng,permutation test,1,n_perm=1000,,completed (returncode 0),,False,False,I6,7.2
+perm_test/F6__corpus20ng_n_perm1000_seed2,F6,F6,perm_test,20ng,permutation test,2,n_perm=1000,perm_test/REF__corpus20ng_n_perm1000_seed2,completed (returncode 0),True,True,True,I6,6.7
+perm_test/REF__corpus20ng_n_perm1000_seed2,REF,,perm_test,20ng,permutation test,2,n_perm=1000,,completed (returncode 0),,False,False,I6,7.0
+perm_test/F6__corpus20ng_n_perm1000_seed3,F6,F6,perm_test,20ng,permutation test,3,n_perm=1000,perm_test/REF__corpus20ng_n_perm1000_seed3,completed (returncode 0),True,True,True,I6,6.9
+perm_test/REF__corpus20ng_n_perm1000_seed3,REF,,perm_test,20ng,permutation test,3,n_perm=1000,,completed (returncode 0),,False,False,I6,6.8
+perm_test/F6__corpus20ng_n_perm1000_seed4,F6,F6,perm_test,20ng,permutation test,4,n_perm=1000,perm_test/REF__corpus20ng_n_perm1000_seed4,completed (returncode 0),True,True,True,I6,6.7
+perm_test/REF__corpus20ng_n_perm1000_seed4,REF,,perm_test,20ng,permutation test,4,n_perm=1000,,completed (returncode 0),,False,False,I6,6.8
+perm_test/F6__corpus20ng_n_perm1000_seed5,F6,F6,perm_test,20ng,permutation test,5,n_perm=1000,perm_test/REF__corpus20ng_n_perm1000_seed5,completed (returncode 0),True,True,True,I6,6.6
+perm_test/REF__corpus20ng_n_perm1000_seed5,REF,,perm_test,20ng,permutation test,5,n_perm=1000,,completed (returncode 0),,False,False,I6,6.8
+perm_test/F6__corpusimdb_n_perm100_seed1,F6,F6,perm_test,imdb,permutation test,1,n_perm=100,perm_test/REF__corpusimdb_n_perm100_seed1,"completed (output file present; job-log record lost, see D8)",True,True,True,I6,
+perm_test/REF__corpusimdb_n_perm100_seed1,REF,,perm_test,imdb,permutation test,1,n_perm=100,,completed (returncode 0),,False,False,I6,8.2
+perm_test/F6__corpusimdb_n_perm100_seed2,F6,F6,perm_test,imdb,permutation test,2,n_perm=100,perm_test/REF__corpusimdb_n_perm100_seed2,completed (returncode 0),True,True,True,I6,8.3
+perm_test/REF__corpusimdb_n_perm100_seed2,REF,,perm_test,imdb,permutation test,2,n_perm=100,,completed (returncode 0),,False,False,I6,8.3
+perm_test/F6__corpusimdb_n_perm100_seed3,F6,F6,perm_test,imdb,permutation test,3,n_perm=100,perm_test/REF__corpusimdb_n_perm100_seed3,completed (returncode 0),True,True,True,I6,8.3
+perm_test/REF__corpusimdb_n_perm100_seed3,REF,,perm_test,imdb,permutation test,3,n_perm=100,,completed (returncode 0),,False,False,I6,8.3
+perm_test/F6__corpusimdb_n_perm100_seed4,F6,F6,perm_test,imdb,permutation test,4,n_perm=100,perm_test/REF__corpusimdb_n_perm100_seed4,completed (returncode 0),True,True,True,I6,8.1
+perm_test/REF__corpusimdb_n_perm100_seed4,REF,,perm_test,imdb,permutation test,4,n_perm=100,,completed (returncode 0),,False,False,I6,8.2
+perm_test/F6__corpusimdb_n_perm100_seed5,F6,F6,perm_test,imdb,permutation test,5,n_perm=100,perm_test/REF__corpusimdb_n_perm100_seed5,completed (returncode 0),True,True,True,I6,7.9
+perm_test/REF__corpusimdb_n_perm100_seed5,REF,,perm_test,imdb,permutation test,5,n_perm=100,,completed (returncode 0),,False,False,I6,8.0
+perm_test/F6__corpusimdb_n_perm1000_seed1,F6,F6,perm_test,imdb,permutation test,1,n_perm=1000,perm_test/REF__corpusimdb_n_perm1000_seed1,completed (returncode 0),True,True,True,I6,9.3
+perm_test/REF__corpusimdb_n_perm1000_seed1,REF,,perm_test,imdb,permutation test,1,n_perm=1000,,completed (returncode 0),,False,False,I6,8.3
+perm_test/F6__corpusimdb_n_perm1000_seed2,F6,F6,perm_test,imdb,permutation test,2,n_perm=1000,perm_test/REF__corpusimdb_n_perm1000_seed2,completed (returncode 0),True,True,True,I6,9.2
+perm_test/REF__corpusimdb_n_perm1000_seed2,REF,,perm_test,imdb,permutation test,2,n_perm=1000,,completed (returncode 0),,False,False,I6,8.8
+perm_test/F6__corpusimdb_n_perm1000_seed3,F6,F6,perm_test,imdb,permutation test,3,n_perm=1000,perm_test/REF__corpusimdb_n_perm1000_seed3,completed (returncode 0),True,True,True,I6,9.3
+perm_test/REF__corpusimdb_n_perm1000_seed3,REF,,perm_test,imdb,permutation test,3,n_perm=1000,,completed (returncode 0),,False,False,I6,9.1
+perm_test/F6__corpusimdb_n_perm1000_seed4,F6,F6,perm_test,imdb,permutation test,4,n_perm=1000,perm_test/REF__corpusimdb_n_perm1000_seed4,completed (returncode 0),True,True,True,I6,8.9
+perm_test/REF__corpusimdb_n_perm1000_seed4,REF,,perm_test,imdb,permutation test,4,n_perm=1000,,completed (returncode 0),,False,False,I6,8.9
+perm_test/F6__corpusimdb_n_perm1000_seed5,F6,F6,perm_test,imdb,permutation test,5,n_perm=1000,perm_test/REF__corpusimdb_n_perm1000_seed5,completed (returncode 0),True,True,True,I6,8.6
+perm_test/REF__corpusimdb_n_perm1000_seed5,REF,,perm_test,imdb,permutation test,5,n_perm=1000,,completed (returncode 0),,False,False,I6,9.0
+perm_test/F6__corpusnsmc_n_perm100_seed1,F6,F6,perm_test,nsmc,permutation test,1,n_perm=100,perm_test/REF__corpusnsmc_n_perm100_seed1,completed (returncode 0),True,True,True,I6,1.2
+perm_test/REF__corpusnsmc_n_perm100_seed1,REF,,perm_test,nsmc,permutation test,1,n_perm=100,,completed (returncode 0),,False,False,I6,1.2
+perm_test/F6__corpusnsmc_n_perm100_seed2,F6,F6,perm_test,nsmc,permutation test,2,n_perm=100,perm_test/REF__corpusnsmc_n_perm100_seed2,completed (returncode 0),True,True,True,I6,1.1
+perm_test/REF__corpusnsmc_n_perm100_seed2,REF,,perm_test,nsmc,permutation test,2,n_perm=100,,completed (returncode 0),,False,False,I6,1.1
+perm_test/F6__corpusnsmc_n_perm100_seed3,F6,F6,perm_test,nsmc,permutation test,3,n_perm=100,perm_test/REF__corpusnsmc_n_perm100_seed3,completed (returncode 0),True,True,True,I6,1.1
+perm_test/REF__corpusnsmc_n_perm100_seed3,REF,,perm_test,nsmc,permutation test,3,n_perm=100,,completed (returncode 0),,False,False,I6,1.1
+perm_test/F6__corpusnsmc_n_perm100_seed4,F6,F6,perm_test,nsmc,permutation test,4,n_perm=100,perm_test/REF__corpusnsmc_n_perm100_seed4,completed (returncode 0),True,True,True,I6,1.0
+perm_test/REF__corpusnsmc_n_perm100_seed4,REF,,perm_test,nsmc,permutation test,4,n_perm=100,,completed (returncode 0),,False,False,I6,1.1
+perm_test/F6__corpusnsmc_n_perm100_seed5,F6,F6,perm_test,nsmc,permutation test,5,n_perm=100,perm_test/REF__corpusnsmc_n_perm100_seed5,completed (returncode 0),True,True,True,I6,1.0
+perm_test/REF__corpusnsmc_n_perm100_seed5,REF,,perm_test,nsmc,permutation test,5,n_perm=100,,completed (returncode 0),,False,False,I6,1.0
+perm_test/F6__corpusnsmc_n_perm1000_seed1,F6,F6,perm_test,nsmc,permutation test,1,n_perm=1000,perm_test/REF__corpusnsmc_n_perm1000_seed1,completed (returncode 0),True,True,True,I6,1.6
+perm_test/REF__corpusnsmc_n_perm1000_seed1,REF,,perm_test,nsmc,permutation test,1,n_perm=1000,,completed (returncode 0),,False,False,I6,1.7
+perm_test/F6__corpusnsmc_n_perm1000_seed2,F6,F6,perm_test,nsmc,permutation test,2,n_perm=1000,perm_test/REF__corpusnsmc_n_perm1000_seed2,completed (returncode 0),True,True,True,I6,1.5
+perm_test/REF__corpusnsmc_n_perm1000_seed2,REF,,perm_test,nsmc,permutation test,2,n_perm=1000,,completed (returncode 0),,False,False,I6,1.5
+perm_test/F6__corpusnsmc_n_perm1000_seed3,F6,F6,perm_test,nsmc,permutation test,3,n_perm=1000,perm_test/REF__corpusnsmc_n_perm1000_seed3,completed (returncode 0),True,True,True,I6,1.6
+perm_test/REF__corpusnsmc_n_perm1000_seed3,REF,,perm_test,nsmc,permutation test,3,n_perm=1000,,completed (returncode 0),,False,False,I6,1.6
+perm_test/F6__corpusnsmc_n_perm1000_seed4,F6,F6,perm_test,nsmc,permutation test,4,n_perm=1000,perm_test/REF__corpusnsmc_n_perm1000_seed4,completed (returncode 0),True,True,True,I6,1.6
+perm_test/REF__corpusnsmc_n_perm1000_seed4,REF,,perm_test,nsmc,permutation test,4,n_perm=1000,,"completed (output file present; job-log record lost, see D8)",,False,False,I6,
+perm_test/F6__corpusnsmc_n_perm1000_seed5,F6,F6,perm_test,nsmc,permutation test,5,n_perm=1000,perm_test/REF__corpusnsmc_n_perm1000_seed5,completed (returncode 0),True,True,True,I6,1.7
+perm_test/REF__corpusnsmc_n_perm1000_seed5,REF,,perm_test,nsmc,permutation test,5,n_perm=1000,,completed (returncode 0),,False,False,I6,1.5
+term_count/F5__corpus20ng,F5,F5,term_count,20ng,term-count table,,,term_count/REF__corpus20ng,completed (returncode 0),True,True,True,I5,4.6
+term_count/REF__corpus20ng,REF,,term_count,20ng,term-count table,,,,completed (returncode 0),,False,False,I5,4.6
+term_count/F5__corpusimdb,F5,F5,term_count,imdb,term-count table,,,term_count/REF__corpusimdb,completed (returncode 0),True,True,True,I5,4.9
+term_count/REF__corpusimdb,REF,,term_count,imdb,term-count table,,,,completed (returncode 0),,False,False,I5,5.4
+term_count/F5__corpusnsmc,F5,F5,term_count,nsmc,term-count table,,,term_count/REF__corpusnsmc,completed (returncode 0),True,True,True,I5,0.9
+term_count/REF__corpusnsmc,REF,,term_count,nsmc,term-count table,,,,completed (returncode 0),,False,False,I5,1.1
+term_share/F2__corpus20ng_m100,F2,F2,term_share,20ng,term-share table (CountVectorizer),,m=100,term_share/REF__corpus20ng_m100,completed (returncode 0),True,True,True,I2,9.1
+term_share/REF__corpus20ng_m100,REF,,term_share,20ng,term-share table (CountVectorizer),,m=100,,completed (returncode 0),,False,False,I2,9.1
+term_share/F2__corpus20ng_m300,F2,F2,term_share,20ng,term-share table (CountVectorizer),,m=300,term_share/REF__corpus20ng_m300,completed (returncode 0),True,True,True,I2,9.0
+term_share/REF__corpus20ng_m300,REF,,term_share,20ng,term-share table (CountVectorizer),,m=300,,completed (returncode 0),,False,False,I2,9.1
+term_share/F2__corpus20ng_m1000,F2,F2,term_share,20ng,term-share table (CountVectorizer),,m=1000,term_share/REF__corpus20ng_m1000,completed (returncode 0),True,True,True,I2,12.3
+term_share/REF__corpus20ng_m1000,REF,,term_share,20ng,term-share table (CountVectorizer),,m=1000,,completed (returncode 0),,False,False,I2,10.8
+term_share/F2__corpus20ng_m5000,F2,F2,term_share,20ng,term-share table (CountVectorizer),,m=5000,term_share/REF__corpus20ng_m5000,completed (returncode 0),True,True,True,I2,12.7
+term_share/REF__corpus20ng_m5000,REF,,term_share,20ng,term-share table (CountVectorizer),,m=5000,,completed (returncode 0),,False,False,I2,12.5
+term_share/F2__corpusimdb_m100,F2,F2,term_share,imdb,term-share table (CountVectorizer),,m=100,term_share/REF__corpusimdb_m100,completed (returncode 0),True,True,True,I2,12.7
+term_share/REF__corpusimdb_m100,REF,,term_share,imdb,term-share table (CountVectorizer),,m=100,,completed (returncode 0),,False,False,I2,12.6
+term_share/F2__corpusimdb_m300,F2,F2,term_share,imdb,term-share table (CountVectorizer),,m=300,term_share/REF__corpusimdb_m300,completed (returncode 0),True,True,True,I2,12.5
+term_share/REF__corpusimdb_m300,REF,,term_share,imdb,term-share table (CountVectorizer),,m=300,,completed (returncode 0),,False,False,I2,12.6
+term_share/F2__corpusimdb_m1000,F2,F2,term_share,imdb,term-share table (CountVectorizer),,m=1000,term_share/REF__corpusimdb_m1000,completed (returncode 0),True,True,True,I2,12.5
+term_share/REF__corpusimdb_m1000,REF,,term_share,imdb,term-share table (CountVectorizer),,m=1000,,completed (returncode 0),,False,False,I2,12.6
+term_share/F2__corpusimdb_m5000,F2,F2,term_share,imdb,term-share table (CountVectorizer),,m=5000,term_share/REF__corpusimdb_m5000,completed (returncode 0),True,True,True,I2,12.5
+term_share/REF__corpusimdb_m5000,REF,,term_share,imdb,term-share table (CountVectorizer),,m=5000,,completed (returncode 0),,False,False,I2,12.5
+term_share/F2__corpusnsmc_m100,F2,F2,term_share,nsmc,term-share table (CountVectorizer),,m=100,term_share/REF__corpusnsmc_m100,completed (returncode 0),True,True,True,I2,5.8
+term_share/REF__corpusnsmc_m100,REF,,term_share,nsmc,term-share table (CountVectorizer),,m=100,,completed (returncode 0),,False,False,I2,5.9
+term_share/F2__corpusnsmc_m300,F2,F2,term_share,nsmc,term-share table (CountVectorizer),,m=300,term_share/REF__corpusnsmc_m300,completed (returncode 0),True,True,True,I2,5.5
+term_share/REF__corpusnsmc_m300,REF,,term_share,nsmc,term-share table (CountVectorizer),,m=300,,completed (returncode 0),,False,False,I2,5.7
+term_share/F2__corpusnsmc_m1000,F2,F2,term_share,nsmc,term-share table (CountVectorizer),,m=1000,term_share/REF__corpusnsmc_m1000,completed (returncode 0),True,True,True,I2,5.4
+term_share/REF__corpusnsmc_m1000,REF,,term_share,nsmc,term-share table (CountVectorizer),,m=1000,,completed (returncode 0),,False,False,I2,5.4
+term_share/F2__corpusnsmc_m5000,F2,F2,term_share,nsmc,term-share table (CountVectorizer),,m=5000,term_share/REF__corpusnsmc_m5000,completed (returncode 0),False,False,False,I2,5.5
+term_share/REF__corpusnsmc_m5000,REF,,term_share,nsmc,term-share table (CountVectorizer),,m=5000,,completed (returncode 0),,False,False,I2,5.4

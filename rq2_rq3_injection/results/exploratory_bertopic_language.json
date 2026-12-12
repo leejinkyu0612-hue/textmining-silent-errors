@@ -1,0 +1,313 @@
+{
+ "note": "exploratory, not in the committed analysis plan",
+ "corpus": "nsmc",
+ "n": 5000,
+ "runs": [
+  {
+   "seed": 1,
+   "returncode": 0,
+   "seconds": 30.0,
+   "default_english": {
+    "n_topics": 60,
+    "topics_all_keywords_empty": 60,
+    "keyword_slots": 600,
+    "empty_keyword_slots": 600,
+    "distinct_nonempty_keywords": 0,
+    "outlier_share": 0.3752,
+    "example_rows": [
+     {
+      "topic": 0,
+      "n_docs": 1094,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "topic": 1,
+      "n_docs": 211,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "topic": 2,
+      "n_docs": 95,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    ]
+   },
+   "reference_multilingual": {
+    "n_topics": 60,
+    "topics_all_keywords_empty": 0,
+    "keyword_slots": 600,
+    "empty_keyword_slots": 5,
+    "distinct_nonempty_keywords": 545,
+    "outlier_share": 0.3752,
+    "example_rows": [
+     {
+      "topic": 0,
+      "n_docs": 1094,
+      "keywords": [
+       "영화",
+       "생각",
+       "처음",
+       "쓰레기",
+       "스토리"
+      ]
+     },
+     {
+      "topic": 1,
+      "n_docs": 211,
+      "keywords": [
+       "영화",
+       "극장",
+       "고전",
+       "최고",
+       "인생"
+      ]
+     },
+     {
+      "topic": 2,
+      "n_docs": 95,
+      "keywords": [
+       "이정",
+       "에드워드",
+       "굿",
+       "닥터",
+       "매력"
+      ]
+     }
+    ]
+   },
+   "same_topic_assignment": true,
+   "checks_default": {
+    "I1": {
+     "flag": false,
+     "value": 0.0
+    },
+    "I9": {
+     "flag": false,
+     "value": 0.9918
+    }
+   }
+  },
+  {
+   "seed": 2,
+   "returncode": 0,
+   "seconds": 28.2,
+   "default_english": {
+    "n_topics": 71,
+    "topics_all_keywords_empty": 71,
+    "keyword_slots": 710,
+    "empty_keyword_slots": 710,
+    "distinct_nonempty_keywords": 0,
+    "outlier_share": 0.4942,
+    "example_rows": [
+     {
+      "topic": 0,
+      "n_docs": 237,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "topic": 1,
+      "n_docs": 203,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "topic": 2,
+      "n_docs": 124,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    ]
+   },
+   "reference_multilingual": {
+    "n_topics": 71,
+    "topics_all_keywords_empty": 0,
+    "keyword_slots": 710,
+    "empty_keyword_slots": 15,
+    "distinct_nonempty_keywords": 636,
+    "outlier_share": 0.4942,
+    "example_rows": [
+     {
+      "topic": 0,
+      "n_docs": 237,
+      "keywords": [
+       "캐스팅",
+       "리메이크",
+       "아쉬움",
+       "감동",
+       "연기"
+      ]
+     },
+     {
+      "topic": 1,
+      "n_docs": 203,
+      "keywords": [
+       "영화",
+       "극장",
+       "고전",
+       "최고",
+       "옐친"
+      ]
+     },
+     {
+      "topic": 2,
+      "n_docs": 124,
+      "keywords": [
+       "영화",
+       "전부",
+       "쓰레기",
+       "진실",
+       "배속"
+      ]
+     }
+    ]
+   },
+   "same_topic_assignment": true,
+   "checks_default": {
+    "I1": {
+     "flag": false,
+     "value": 0.0
+    },
+    "I9": {
+     "flag": false,
+     "value": 0.9918
+    }
+   }
+  },
+  {
+   "seed": 3,
+   "returncode": 0,
+   "seconds": 28.1,
+   "default_english": {
+    "n_topics": 37,
+    "topics_all_keywords_empty": 37,
+    "keyword_slots": 370,
+    "empty_keyword_slots": 370,
+    "distinct_nonempty_keywords": 0,
+    "outlier_share": 0.2076,
+    "example_rows": [
+     {
+      "topic": 0,
+      "n_docs": 1068,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "topic": 1,
+      "n_docs": 877,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "topic": 2,
+      "n_docs": 605,
+      "keywords": [
+       "",
+       "",
+       "",
+       "",
+       ""
+      ]
+     }
+    ]
+   },
+   "reference_multilingual": {
+    "n_topics": 37,
+    "topics_all_keywords_empty": 0,
+    "keyword_slots": 370,
+    "empty_keyword_slots": 5,
+    "distinct_nonempty_keywords": 310,
+    "outlier_share": 0.2076,
+    "example_rows": [
+     {
+      "topic": 0,
+      "n_docs": 1068,
+      "keywords": [
+       "영화",
+       "생각",
+       "사람",
+       "처음",
+       "평점"
+      ]
+     },
+     {
+      "topic": 1,
+      "n_docs": 877,
+      "keywords": [
+       "연기",
+       "감동",
+       "평점",
+       "드라마",
+       "재미"
+      ]
+     },
+     {
+      "topic": 2,
+      "n_docs": 605,
+      "keywords": [
+       "내용",
+       "드라마",
+       "생각",
+       "시간",
+       "마지막"
+      ]
+     }
+    ]
+   },
+   "same_topic_assignment": true,
+   "checks_default": {
+    "I1": {
+     "flag": false,
+     "value": 0.0
+    },
+    "I9": {
+     "flag": false,
+     "value": 0.9918
+    }
+   }
+  }
+ ]
+}

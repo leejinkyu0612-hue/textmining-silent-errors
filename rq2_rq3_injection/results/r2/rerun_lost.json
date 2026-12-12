@@ -1,0 +1,74 @@
+[
+ {
+  "run_id": "lda_topics/F3_005__corpusnsmc_k10_seed5",
+  "command": "rq2_rq3_injection/code/mutants/m_f3_005.py --corpus=nsmc --k=10 --seed=5 --n=5000 --out=rq2_rq3_injection/results/r2/rerun/lda_topics/F3_005__corpusnsmc_k10_seed5.json",
+  "returncode": 0,
+  "stderr_tail": "",
+  "wall_seconds": 2.8,
+  "sha256_original": "7b40493defe6c86438a0b749e125f37ff3763587ab406e5940fe415fe998ccad",
+  "sha256_rerun": "f384c5590dc4441cf923f6925cba29417b30bd2f19b725be9762d1d057b6b2f9",
+  "byte_identical": false,
+  "differing_sections": [
+   "config"
+  ],
+  "config_equal_except_out": true,
+  "content_sha256_original": "7d2d9b5887fe5ea84b462920e39f58f8e6408d07f4348af77359ad0a5923fd23",
+  "content_sha256_rerun": "7d2d9b5887fe5ea84b462920e39f58f8e6408d07f4348af77359ad0a5923fd23",
+  "content_identical_except_out_path": true,
+  "note": "differences only in config.out (output path) are expected"
+ },
+ {
+  "run_id": "perm_test/F6__corpus20ng_n_perm100_seed4",
+  "command": "rq2_rq3_injection/code/mutants/m_f6.py --corpus=20ng --n_perm=100 --seed=4 --n=5000 --out=rq2_rq3_injection/results/r2/rerun/perm_test/F6__corpus20ng_n_perm100_seed4.json",
+  "returncode": 0,
+  "stderr_tail": "",
+  "wall_seconds": 2.3,
+  "sha256_original": "48d1668fe9cc0c3e06f804a184de231abe0b70766f8dbbf6e2a8b96a46a32019",
+  "sha256_rerun": "9e4a823125e484258c285e933f081ef6e8cf3db3904a610effebca1a507bc5a3",
+  "byte_identical": false,
+  "differing_sections": [
+   "config"
+  ],
+  "config_equal_except_out": true,
+  "content_sha256_original": "a217211f904150b64fa3ad8722b136cf85e2a12b1052f4c22fabb8a5eeec805f",
+  "content_sha256_rerun": "a217211f904150b64fa3ad8722b136cf85e2a12b1052f4c22fabb8a5eeec805f",
+  "content_identical_except_out_path": true,
+  "note": "differences only in config.out (output path) are expected"
+ },
+ {
+  "run_id": "perm_test/F6__corpusimdb_n_perm100_seed1",
+  "command": "rq2_rq3_injection/code/mutants/m_f6.py --corpus=imdb --n_perm=100 --seed=1 --n=5000 --out=rq2_rq3_injection/results/r2/rerun/perm_test/F6__corpusimdb_n_perm100_seed1.json",
+  "returncode": 0,
+  "stderr_tail": "",
+  "wall_seconds": 2.6,
+  "sha256_original": "b1800db8e2d0694f7d4cebc658c16753a7e86a90b05abc7fef1afa7581b1b347",
+  "sha256_rerun": "86af26613c1f2ca81afe2229eb44dea37c6b14e4148328c170d5f34d9f898912",
+  "byte_identical": false,
+  "differing_sections": [
+   "config"
+  ],
+  "config_equal_except_out": true,
+  "content_sha256_original": "357b6cbae8c60c382e8672319083080841a2af44c40385c8b1d9b50611b5507e",
+  "content_sha256_rerun": "357b6cbae8c60c382e8672319083080841a2af44c40385c8b1d9b50611b5507e",
+  "content_identical_except_out_path": true,
+  "note": "differences only in config.out (output path) are expected"
+ },
+ {
+  "run_id": "perm_test/REF__corpusnsmc_n_perm1000_seed4",
+  "command": "rq2_rq3_injection/code/ref/perm_test.py --corpus=nsmc --n_perm=1000 --seed=4 --n=5000 --out=rq2_rq3_injection/results/r2/rerun/perm_test/REF__corpusnsmc_n_perm1000_seed4.json",
+  "returncode": 0,
+  "stderr_tail": "",
+  "wall_seconds": 0.9,
+  "sha256_original": "bed0e0d6838d5e2d12da480701ade12fa77ae8ee5754f49d3468915525ce8e93",
+  "sha256_rerun": "2fe9a9fe01d2e514e1c97a6c1c49d73323575095666e5e47951c79826eee21c5",
+  "byte_identical": false,
+  "differing_sections": [
+   "config"
+  ],
+  "config_equal_except_out": true,
+  "content_sha256_original": "98a1ad4799b2d91da5080bf4b51bb4a872012baaf70f2d5902bb0d11271a4108",
+  "content_sha256_rerun": "98a1ad4799b2d91da5080bf4b51bb4a872012baaf70f2d5902bb0d11271a4108",
+  "content_identical_except_out_path": true,
+  "note": "differences only in config.out (output path) are expected"
+ }
+]

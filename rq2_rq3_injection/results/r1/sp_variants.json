@@ -1,0 +1,124 @@
+{
+ "F1_v1_modulo": {
+  "fault": "F1",
+  "script": "lda_topics.py",
+  "description": "topic words looked up at (id + 1) mod k",
+  "returncode": 0,
+  "config": "--corpus=20ng --k=10 --seed=1 --n=5000",
+  "output_changed_vs_ref": true,
+  "output_identical_to_original_mutant": false,
+  "checks": {
+   "I1": {
+    "flag": true,
+    "value": 1.0
+   },
+   "I3": {
+    "flag": false,
+    "value": 0.0
+   },
+   "I7": {
+    "flag": false,
+    "value": 0
+   }
+  },
+  "any_check_flag": true,
+  "rows_with_wrong_keywords": 10
+ },
+ "F1_v2_sorted_position": {
+  "fault": "F1",
+  "script": "lda_topics.py",
+  "description": "rows sorted by topic size, keywords taken by row position",
+  "returncode": 0,
+  "config": "--corpus=20ng --k=10 --seed=1 --n=5000",
+  "output_changed_vs_ref": true,
+  "output_identical_to_original_mutant": false,
+  "checks": {
+   "I1": {
+    "flag": true,
+    "value": 0.9
+   },
+   "I3": {
+    "flag": false,
+    "value": 0.0
+   },
+   "I7": {
+    "flag": false,
+    "value": 0
+   }
+  },
+  "any_check_flag": true,
+  "rows_with_wrong_keywords": 9
+ },
+ "F2_v1_invocab_loop": {
+  "fault": "F2",
+  "script": "term_share.py",
+  "description": "denominator = in-vocabulary tokens counted per document",
+  "returncode": 0,
+  "config": "--corpus=20ng --m=100 --n=5000",
+  "output_changed_vs_ref": true,
+  "output_identical_to_original_mutant": true,
+  "checks": {
+   "I2": {
+    "flag": true,
+    "value": 0.14164310448899195
+   }
+  },
+  "any_check_flag": true,
+  "reported_top_share": 0.028805331709896024,
+  "ref_top_share": 0.0040800766092248765,
+  "inflation_top_term": 7.059997757093192
+ },
+ "F2_v2_l1_normalize": {
+  "fault": "F2",
+  "script": "term_share.py",
+  "description": "shares from l1-normalised truncated counts (no explicit denominator)",
+  "returncode": 0,
+  "config": "--corpus=20ng --m=100 --n=5000",
+  "output_changed_vs_ref": true,
+  "output_identical_to_original_mutant": true,
+  "checks": {
+   "I2": {
+    "flag": true,
+    "value": 0.14164310448899195
+   }
+  },
+  "any_check_flag": true,
+  "reported_top_share": 0.028805331709896024,
+  "ref_top_share": 0.0040800766092248765,
+  "inflation_top_term": 7.059997757093192
+ },
+ "F5_v1_split": {
+  "fault": "F5",
+  "script": "term_count.py",
+  "description": "substring count via str.split",
+  "returncode": 0,
+  "config": "--corpus=20ng --n=5000",
+  "output_changed_vs_ref": true,
+  "output_identical_to_original_mutant": true,
+  "checks": {
+   "I5": {
+    "flag": true,
+    "value": 1.624563021946009
+   }
+  },
+  "any_check_flag": true,
+  "aggregate_ratio": 1.624563021946009
+ },
+ "F5_v2_joined_text": {
+  "fault": "F5",
+  "script": "term_count.py",
+  "description": "substring count on the whole corpus joined into one string",
+  "returncode": 0,
+  "config": "--corpus=20ng --n=5000",
+  "output_changed_vs_ref": true,
+  "output_identical_to_original_mutant": true,
+  "checks": {
+   "I5": {
+    "flag": true,
+    "value": 1.624563021946009
+   }
+  },
+  "any_check_flag": true,
+  "aggregate_ratio": 1.624563021946009
+ }
+}

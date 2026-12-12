@@ -1,0 +1,967 @@
+{
+  "tag": "pilot",
+  "design_note": "Notebook-level prevalence over unique (normalized-code-hash) notebooks. Wilson 95% CIs. Precision labels by LLM-assisted inspection (agent) against written rule definitions; adjusted share = share x notebook-level precision, 95% interval by Monte Carlo from Jeffreys Beta posteriors (100,000 draws, seed 2026) (rough interval = product of bounds).",
+  "search": {
+    "queries_reported_total_count_unsliced": {
+      "q1": 8672,
+      "q2": 3076,
+      "q3": 4004,
+      "q4": 36480,
+      "q5": 16608,
+      "q6a": 1930,
+      "q6b": 107,
+      "q6c": 136,
+      "q6d": 105,
+      "q7": 8064
+    },
+    "n_hits": 9014,
+    "n_unique_blobs_searched": 7412,
+    "n_fork_hits_excluded": 0
+  },
+  "N_searched": 7412,
+  "N_downloaded": 145,
+  "N_included": 129,
+  "N_unique": 128,
+  "selected_per_family": {
+    "q1": 22,
+    "q2": 22,
+    "q3": 22,
+    "q4": 22,
+    "q5": 22,
+    "q6": 22,
+    "q7": 22
+  },
+  "download_status": {
+    "raw": 115,
+    "cached": 9,
+    "blob_api": 21
+  },
+  "exclusion_reasons": {
+    "included": 129,
+    "no_target_use": 15,
+    "not_python": 1
+  },
+  "parse": {
+    "concat_ok": 117,
+    "per_cell_fallback": 11,
+    "notebooks_with_failed_cells": 11
+  },
+  "hangul_data_notebooks": 4,
+  "D9_among_hangul_data_notebooks": [
+    0.0,
+    0.0,
+    0.4898908403969213
+  ],
+  "per_detector": {
+    "D1": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    },
+    "D2": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    },
+    "D3": {
+      "notebooks_flagged": 3,
+      "share": 0.0234375,
+      "ci95": [
+        0.008002416334530887,
+        0.06664374553900236
+      ],
+      "instances": 3,
+      "subtypes": {
+        "no_above=0.1": 2,
+        "no_above=0.2": 1
+      },
+      "precision": {
+        "n_labeled": 3,
+        "tp": 3,
+        "precision": 1.0,
+        "ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "tp_strict_medium_or_high_confidence": 3,
+        "precision_strict": 1.0,
+        "precision_strict_ci95": [
+          0.43850296436068037,
+          1.0
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 3,
+          "n_notebooks_tp": 3,
+          "precision": 1.0,
+          "ci95": [
+            0.43850296436068037,
+            1.0
+          ]
+        }
+      },
+      "precision_adjusted_share": 0.0234375,
+      "precision_adjusted_ci95_mc": [
+        0.005203188163582519,
+        0.05607492714119831
+      ]
+    },
+    "D4": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    },
+    "D5": {
+      "notebooks_flagged": 4,
+      "share": 0.03125,
+      "ci95": [
+        0.012218265160201025,
+        0.07759763176458577
+      ],
+      "instances": 8,
+      "subtypes": {
+        "kw in text": 8
+      },
+      "precision": {
+        "n_labeled": 8,
+        "tp": 6,
+        "precision": 0.75,
+        "ci95": [
+          0.40927542792725174,
+          0.9285207879020445
+        ],
+        "tp_strict_medium_or_high_confidence": 5,
+        "precision_strict": 0.625,
+        "precision_strict_ci95": [
+          0.30574239265377096,
+          0.8631557152608771
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 4,
+          "n_notebooks_tp": 3,
+          "precision": 0.75,
+          "ci95": [
+            0.3006418400969081,
+            0.954412739704631
+          ]
+        }
+      },
+      "precision_adjusted_share": 0.0234375,
+      "precision_adjusted_ci95_mc": [
+        0.005653832362180499,
+        0.0567803936867306
+      ]
+    },
+    "D6": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    },
+    "D7": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    },
+    "D8": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    },
+    "D9": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    },
+    "D10": {
+      "notebooks_flagged": 0,
+      "share": 0.0,
+      "ci95": [
+        0.0,
+        0.029136956719772594
+      ],
+      "instances": 0,
+      "subtypes": {},
+      "precision": {
+        "n_labeled": 0,
+        "tp": 0,
+        "precision": null,
+        "ci95": [
+          null,
+          null
+        ],
+        "tp_strict_medium_or_high_confidence": 0,
+        "precision_strict": null,
+        "precision_strict_ci95": [
+          null,
+          null
+        ],
+        "notebook_level": {
+          "n_notebooks_labelled": 0,
+          "n_notebooks_tp": 0,
+          "precision": null,
+          "ci95": [
+            null,
+            null
+          ]
+        }
+      },
+      "precision_adjusted_share": null,
+      "precision_adjusted_ci95_mc": null
+    }
+  },
+  "any_detector": {
+    "k": 7,
+    "share_ci95": [
+      0.0546875,
+      0.026740201235183503,
+      0.10858490084336395
+    ]
+  },
+  "any_detector_excluding_D10": {
+    "k": 7,
+    "share_ci95": [
+      0.0546875,
+      0.026740201235183503,
+      0.10858490084336395
+    ]
+  },
+  "secondary_D7d_topic_string_parsing_without_numeric_conversion": {
+    "notebooks": 3,
+    "share_ci95": [
+      0.0234375,
+      0.008002416334530887,
+      0.06664374553900236
+    ],
+    "instances": 5,
+    "note": "descriptive only; not a detector, no precision labelling"
+  },
+  "cooccurrence_notebooks": {
+    "D1": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D2": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D3": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 3,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D4": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D5": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 4,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D6": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D7": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D8": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D9": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    },
+    "D10": {
+      "D1": 0,
+      "D2": 0,
+      "D3": 0,
+      "D4": 0,
+      "D5": 0,
+      "D6": 0,
+      "D7": 0,
+      "D8": 0,
+      "D9": 0,
+      "D10": 0
+    }
+  },
+  "by_query_family": {
+    "q1": {
+      "n_unique": 22,
+      "any": 0.045454545454545456,
+      "detectors": {
+        "D1": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D2": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D3": {
+          "k": 1,
+          "share": 0.045454545454545456
+        },
+        "D4": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D5": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D6": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D7": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D8": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D9": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D10": {
+          "k": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "q2": {
+      "n_unique": 21,
+      "any": 0.19047619047619047,
+      "detectors": {
+        "D1": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D2": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D3": {
+          "k": 3,
+          "share": 0.14285714285714285
+        },
+        "D4": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D5": {
+          "k": 1,
+          "share": 0.047619047619047616
+        },
+        "D6": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D7": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D8": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D9": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D10": {
+          "k": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "q3": {
+      "n_unique": 18,
+      "any": 0.0,
+      "detectors": {
+        "D1": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D2": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D3": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D4": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D5": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D6": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D7": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D8": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D9": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D10": {
+          "k": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "q4": {
+      "n_unique": 28,
+      "any": 0.0,
+      "detectors": {
+        "D1": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D2": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D3": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D4": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D5": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D6": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D7": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D8": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D9": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D10": {
+          "k": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "q5": {
+      "n_unique": 21,
+      "any": 0.09523809523809523,
+      "detectors": {
+        "D1": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D2": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D3": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D4": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D5": {
+          "k": 2,
+          "share": 0.09523809523809523
+        },
+        "D6": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D7": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D8": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D9": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D10": {
+          "k": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "q6": {
+      "n_unique": 13,
+      "any": 0.07692307692307693,
+      "detectors": {
+        "D1": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D2": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D3": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D4": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D5": {
+          "k": 1,
+          "share": 0.07692307692307693
+        },
+        "D6": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D7": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D8": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D9": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D10": {
+          "k": 0,
+          "share": 0.0
+        }
+      }
+    },
+    "q7": {
+      "n_unique": 22,
+      "any": 0.0,
+      "detectors": {
+        "D1": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D2": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D3": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D4": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D5": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D6": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D7": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D8": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D9": {
+          "k": 0,
+          "share": 0.0
+        },
+        "D10": {
+          "k": 0,
+          "share": 0.0
+        }
+      }
+    }
+  },
+  "by_last_commit_year": "not collected (optional; would need one commits API call per notebook)",
+  "clone": {
+    "n_included_before_dedup": 129,
+    "n_unique": 128,
+    "exact_duplicate_notebook_rate": 0.007751937984496138,
+    "nontrivial_cell_definition": "normalized code cell (comments/whitespace removed) with >=40 characters",
+    "n_nontrivial_cell_instances": 2189,
+    "share_cell_instances_shared_with_another_notebook": 0.04522613065326633,
+    "share_cell_instances_shared_across_repos": 0.02603928734582001,
+    "share_notebooks_with_>=1_cross_repo_shared_cell": [
+      0.21875,
+      0.1559052405236318,
+      0.29798429763124024
+    ],
+    "detector_instances_in_cross_repo_shared_cells": {
+      "D1": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      },
+      "D2": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      },
+      "D3": {
+        "instances": 3,
+        "in_cross_repo_shared_cell": 0,
+        "share": 0.0
+      },
+      "D4": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      },
+      "D5": {
+        "instances": 8,
+        "in_cross_repo_shared_cell": 0,
+        "share": 0.0
+      },
+      "D6": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      },
+      "D7": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      },
+      "D8": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      },
+      "D9": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      },
+      "D10": {
+        "instances": 0,
+        "in_cross_repo_shared_cell": 0,
+        "share": null
+      }
+    }
+  }
+}

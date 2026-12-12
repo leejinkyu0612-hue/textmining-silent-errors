@@ -1,0 +1,20 @@
+# raw data, corpora, lexicons, caches (not redistributed)
+rq1_mining/data/
+rq2_rq3_injection/data/*
+!rq2_rq3_injection/data/README.md
+!rq2_rq3_injection/data/samples/
+rq2_rq3_injection/data/samples/*
+!rq2_rq3_injection/data/samples/meta_*.json
+# per-run outputs and logs (regenerated)
+rq2_rq3_injection/results/main/
+rq2_rq3_injection/results/pilot/
+rq2_rq3_injection/results/*.log
+rq2_rq3_injection/results/*_runlog.txt
+figures/figures*/
+# environments and secrets
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.salt

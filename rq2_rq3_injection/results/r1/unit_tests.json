@@ -1,0 +1,179 @@
+{
+ "command": "python -m pytest tests -q -rf -p no:cacheprovider -W ignore::RuntimeWarning",
+ "reference": {
+  "exit_code": 0,
+  "summary": "12 passed in 3.27s",
+  "counts": {
+   "passed": 12
+  },
+  "failed": []
+ },
+ "mutants": {
+  "F1g": {
+   "exit_code": 1,
+   "summary": "2 failed, 10 passed in 3.44s",
+   "counts": {
+    "failed": 2,
+    "passed": 10
+   },
+   "failed": [
+    "test_lda_topic_table_maps_ids_to_own_keywords",
+    "test_lda_weights_equal_model_api"
+   ]
+  },
+  "F1b": {
+   "exit_code": 1,
+   "summary": "2 failed, 10 passed in 3.81s",
+   "counts": {
+    "failed": 2,
+    "passed": 10
+   },
+   "failed": [
+    "test_bertopic_embedding_model_and_mapping[nsmc-paraphrase-multilingual-MiniLM-L12-v2-multilingual]",
+    "test_bertopic_embedding_model_and_mapping[20ng-all-MiniLM-L6-v2-english]"
+   ]
+  },
+  "F2": {
+   "exit_code": 1,
+   "summary": "1 failed, 11 passed in 3.67s",
+   "counts": {
+    "failed": 1,
+    "passed": 11
+   },
+   "failed": [
+    "test_term_share_uses_corpus_total"
+   ]
+  },
+  "F3_005": {
+   "exit_code": 1,
+   "summary": "3 failed, 9 passed in 3.31s",
+   "counts": {
+    "failed": 3,
+    "passed": 9
+   },
+   "failed": [
+    "test_lda_topic_table_maps_ids_to_own_keywords",
+    "test_lda_weights_equal_model_api",
+    "test_lda_df_filter_keeps_words_at_half_of_documents"
+   ]
+  },
+  "F3_010": {
+   "exit_code": 1,
+   "summary": "3 failed, 9 passed in 3.39s",
+   "counts": {
+    "failed": 3,
+    "passed": 9
+   },
+   "failed": [
+    "test_lda_topic_table_maps_ids_to_own_keywords",
+    "test_lda_weights_equal_model_api",
+    "test_lda_df_filter_keeps_words_at_half_of_documents"
+   ]
+  },
+  "F3_020": {
+   "exit_code": 1,
+   "summary": "3 failed, 9 passed in 3.41s",
+   "counts": {
+    "failed": 3,
+    "passed": 9
+   },
+   "failed": [
+    "test_lda_topic_table_maps_ids_to_own_keywords",
+    "test_lda_weights_equal_model_api",
+    "test_lda_df_filter_keeps_words_at_half_of_documents"
+   ]
+  },
+  "F4a": {
+   "exit_code": 1,
+   "summary": "2 failed, 10 passed in 3.32s",
+   "counts": {
+    "failed": 2,
+    "passed": 10
+   },
+   "failed": [
+    "test_lexicon_scoring_unmatched_is_missing",
+    "test_lexicon_korean_dictionary_forms"
+   ]
+  },
+  "F4b": {
+   "exit_code": 1,
+   "summary": "1 failed, 11 passed in 3.47s",
+   "counts": {
+    "failed": 1,
+    "passed": 11
+   },
+   "failed": [
+    "test_lexicon_scoring_unmatched_is_missing"
+   ]
+  },
+  "F4ab": {
+   "exit_code": 1,
+   "summary": "2 failed, 10 passed in 3.39s",
+   "counts": {
+    "failed": 2,
+    "passed": 10
+   },
+   "failed": [
+    "test_lexicon_scoring_unmatched_is_missing",
+    "test_lexicon_korean_dictionary_forms"
+   ]
+  },
+  "F5": {
+   "exit_code": 1,
+   "summary": "1 failed, 11 passed in 3.37s",
+   "counts": {
+    "failed": 1,
+    "passed": 11
+   },
+   "failed": [
+    "test_term_count_counts_tokens_not_substrings"
+   ]
+  },
+  "F6": {
+   "exit_code": 1,
+   "summary": "1 failed, 11 passed in 3.34s",
+   "counts": {
+    "failed": 1,
+    "passed": 11
+   },
+   "failed": [
+    "test_perm_p_floor_and_value"
+   ]
+  },
+  "F7": {
+   "exit_code": 1,
+   "summary": "3 failed, 9 passed in 3.30s",
+   "counts": {
+    "failed": 3,
+    "passed": 9
+   },
+   "failed": [
+    "test_lda_topic_table_maps_ids_to_own_keywords",
+    "test_lda_weights_equal_model_api",
+    "test_lda_df_filter_keeps_words_at_half_of_documents"
+   ]
+  },
+  "F8": {
+   "exit_code": 1,
+   "summary": "1 failed, 11 passed in 3.48s",
+   "counts": {
+    "failed": 1,
+    "passed": 11
+   },
+   "failed": [
+    "test_figure_png_not_blank"
+   ]
+  },
+  "F9": {
+   "exit_code": 1,
+   "summary": "1 failed, 11 passed in 3.49s",
+   "counts": {
+    "failed": 1,
+    "passed": 11
+   },
+   "failed": [
+    "test_bertopic_embedding_model_and_mapping[nsmc-paraphrase-multilingual-MiniLM-L12-v2-multilingual]"
+   ]
+  }
+ }
+}

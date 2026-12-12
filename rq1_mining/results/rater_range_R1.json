@@ -1,0 +1,385 @@
+{
+ "method": "Post-hoc (review R1): two-rater range of the notebook-level precision-adjusted share.\nSame method as revision item 3: labelled notebook = TP if >= 1 of its labelled instances is TP; adjusted share = share x notebook-level\nprecision; 95% interval = Monte Carlo percentile interval from Jeffreys Beta posteriors (100,000 draws, seed 2026; analyze.mc_adjusted).\nSchemes: rater1 (existing), rater2 (IND = not TP), both (TP by both raters = lower bound), either (TP by either rater = upper bound).",
+ "N_unique": 3130,
+ "per_detector": {
+  "D1": {
+   "flagged_notebooks": 0,
+   "share": 0.0,
+   "instances_labelled": 0,
+   "rater1": null,
+   "rater2": null,
+   "both_lower": null,
+   "either_upper": null
+  },
+  "D2": {
+   "flagged_notebooks": 21,
+   "share": 0.00670926517571885,
+   "instances_labelled": 30,
+   "rater1": {
+    "nb_tp": 0,
+    "nb_labelled": 20,
+    "nb_precision": 0.0,
+    "adjusted_share": 0.0,
+    "ci95_mc": [
+     1.514705888719595e-07,
+     0.000822585146995414
+    ]
+   },
+   "rater2": {
+    "nb_tp": 0,
+    "nb_labelled": 20,
+    "nb_precision": 0.0,
+    "adjusted_share": 0.0,
+    "ci95_mc": [
+     1.514705888719595e-07,
+     0.000822585146995414
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 0,
+    "nb_labelled": 20,
+    "nb_precision": 0.0,
+    "adjusted_share": 0.0,
+    "ci95_mc": [
+     1.514705888719595e-07,
+     0.000822585146995414
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 0,
+    "nb_labelled": 20,
+    "nb_precision": 0.0,
+    "adjusted_share": 0.0,
+    "ci95_mc": [
+     1.514705888719595e-07,
+     0.000822585146995414
+    ]
+   }
+  },
+  "D3": {
+   "flagged_notebooks": 88,
+   "share": 0.028115015974440896,
+   "instances_labelled": 30,
+   "rater1": {
+    "nb_tp": 29,
+    "nb_labelled": 30,
+    "nb_precision": 0.9666666666666667,
+    "adjusted_share": 0.027177848775292866,
+    "ci95_mc": [
+     0.02127116834302546,
+     0.0330160838606068
+    ]
+   },
+   "rater2": {
+    "nb_tp": 1,
+    "nb_labelled": 30,
+    "nb_precision": 0.03333333333333333,
+    "adjusted_share": 0.0009371671991480298,
+    "ci95_mc": [
+     9.969018030003623e-05,
+     0.004139135365803655
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 1,
+    "nb_labelled": 30,
+    "nb_precision": 0.03333333333333333,
+    "adjusted_share": 0.0009371671991480298,
+    "ci95_mc": [
+     9.969018030003623e-05,
+     0.004139135365803655
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 29,
+    "nb_labelled": 30,
+    "nb_precision": 0.9666666666666667,
+    "adjusted_share": 0.027177848775292866,
+    "ci95_mc": [
+     0.02127116834302546,
+     0.0330160838606068
+    ]
+   }
+  },
+  "D4": {
+   "flagged_notebooks": 10,
+   "share": 0.003194888178913738,
+   "instances_labelled": 19,
+   "rater1": {
+    "nb_tp": 9,
+    "nb_labelled": 10,
+    "nb_precision": 0.9,
+    "adjusted_share": 0.002875399361022364,
+    "ci95_mc": [
+     0.0013340761803890926,
+     0.005026696397810599
+    ]
+   },
+   "rater2": {
+    "nb_tp": 4,
+    "nb_labelled": 10,
+    "nb_precision": 0.4,
+    "adjusted_share": 0.0012779552715654952,
+    "ci95_mc": [
+     0.00040543226133417707,
+     0.0029160195480672883
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 4,
+    "nb_labelled": 10,
+    "nb_precision": 0.4,
+    "adjusted_share": 0.0012779552715654952,
+    "ci95_mc": [
+     0.00040543226133417707,
+     0.0029160195480672883
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 9,
+    "nb_labelled": 10,
+    "nb_precision": 0.9,
+    "adjusted_share": 0.002875399361022364,
+    "ci95_mc": [
+     0.0013340761803890926,
+     0.005026696397810599
+    ]
+   }
+  },
+  "D5": {
+   "flagged_notebooks": 178,
+   "share": 0.05686900958466454,
+   "instances_labelled": 30,
+   "rater1": {
+    "nb_tp": 15,
+    "nb_labelled": 24,
+    "nb_precision": 0.625,
+    "adjusted_share": 0.03554313099041534,
+    "ci95_mc": [
+     0.023644528895329014,
+     0.04707845399394592
+    ]
+   },
+   "rater2": {
+    "nb_tp": 12,
+    "nb_labelled": 24,
+    "nb_precision": 0.5,
+    "adjusted_share": 0.02843450479233227,
+    "ci95_mc": [
+     0.017325375830487145,
+     0.04054395521945947
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 11,
+    "nb_labelled": 24,
+    "nb_precision": 0.4583333333333333,
+    "adjusted_share": 0.02606496272630458,
+    "ci95_mc": [
+     0.015309060717926178,
+     0.03825338868376001
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 16,
+    "nb_labelled": 24,
+    "nb_precision": 0.6666666666666666,
+    "adjusted_share": 0.037912673056443025,
+    "ci95_mc": [
+     0.02591380976678752,
+     0.04918580674021959
+    ]
+   }
+  },
+  "D6": {
+   "flagged_notebooks": 0,
+   "share": 0.0,
+   "instances_labelled": 0,
+   "rater1": null,
+   "rater2": null,
+   "both_lower": null,
+   "either_upper": null
+  },
+  "D7": {
+   "flagged_notebooks": 9,
+   "share": 0.002875399361022364,
+   "instances_labelled": 9,
+   "rater1": {
+    "nb_tp": 7,
+    "nb_labelled": 9,
+    "nb_precision": 0.7777777777777778,
+    "adjusted_share": 0.0022364217252396168,
+    "ci95_mc": [
+     0.0009322338554221005,
+     0.004210489564139871
+    ]
+   },
+   "rater2": {
+    "nb_tp": 2,
+    "nb_labelled": 9,
+    "nb_precision": 0.2222222222222222,
+    "adjusted_share": 0.0006389776357827475,
+    "ci95_mc": [
+     0.00012523385811592948,
+     0.001965106461257378
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 2,
+    "nb_labelled": 9,
+    "nb_precision": 0.2222222222222222,
+    "adjusted_share": 0.0006389776357827475,
+    "ci95_mc": [
+     0.00012523385811592948,
+     0.001965106461257378
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 7,
+    "nb_labelled": 9,
+    "nb_precision": 0.7777777777777778,
+    "adjusted_share": 0.0022364217252396168,
+    "ci95_mc": [
+     0.0009322338554221005,
+     0.004210489564139871
+    ]
+   }
+  },
+  "D8": {
+   "flagged_notebooks": 7,
+   "share": 0.0022364217252396168,
+   "instances_labelled": 7,
+   "rater1": {
+    "nb_tp": 6,
+    "nb_labelled": 7,
+    "nb_precision": 0.8571428571428571,
+    "adjusted_share": 0.0019169329073482429,
+    "ci95_mc": [
+     0.0007303008680181346,
+     0.003748970223277206
+    ]
+   },
+   "rater2": {
+    "nb_tp": 6,
+    "nb_labelled": 7,
+    "nb_precision": 0.8571428571428571,
+    "adjusted_share": 0.0019169329073482429,
+    "ci95_mc": [
+     0.0007303008680181346,
+     0.003748970223277206
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 6,
+    "nb_labelled": 7,
+    "nb_precision": 0.8571428571428571,
+    "adjusted_share": 0.0019169329073482429,
+    "ci95_mc": [
+     0.0007303008680181346,
+     0.003748970223277206
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 6,
+    "nb_labelled": 7,
+    "nb_precision": 0.8571428571428571,
+    "adjusted_share": 0.0019169329073482429,
+    "ci95_mc": [
+     0.0007303008680181346,
+     0.003748970223277206
+    ]
+   }
+  },
+  "D9": {
+   "flagged_notebooks": 1,
+   "share": 0.0003194888178913738,
+   "instances_labelled": 2,
+   "rater1": {
+    "nb_tp": 1,
+    "nb_labelled": 1,
+    "nb_precision": 1.0,
+    "adjusted_share": 0.0003194888178913738,
+    "ci95_mc": [
+     1.6761483770833012e-05,
+     0.0012413533909145377
+    ]
+   },
+   "rater2": {
+    "nb_tp": 0,
+    "nb_labelled": 1,
+    "nb_precision": 0.0,
+    "adjusted_share": 0.0,
+    "ci95_mc": [
+     9.392826614803642e-08,
+     0.0006402298962419937
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 0,
+    "nb_labelled": 1,
+    "nb_precision": 0.0,
+    "adjusted_share": 0.0,
+    "ci95_mc": [
+     9.392826614803642e-08,
+     0.0006402298962419937
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 1,
+    "nb_labelled": 1,
+    "nb_precision": 1.0,
+    "adjusted_share": 0.0003194888178913738,
+    "ci95_mc": [
+     1.6761483770833012e-05,
+     0.0012413533909145377
+    ]
+   }
+  },
+  "D10": {
+   "flagged_notebooks": 130,
+   "share": 0.04153354632587859,
+   "instances_labelled": 30,
+   "rater1": {
+    "nb_tp": 12,
+    "nb_labelled": 30,
+    "nb_precision": 0.4,
+    "adjusted_share": 0.016613418530351438,
+    "ci95_mc": [
+     0.009764361089192508,
+     0.024921985484518325
+    ]
+   },
+   "rater2": {
+    "nb_tp": 16,
+    "nb_labelled": 30,
+    "nb_precision": 0.5333333333333333,
+    "adjusted_share": 0.02215122470713525,
+    "ci95_mc": [
+     0.01442257872243272,
+     0.03061268311971171
+    ]
+   },
+   "both_lower": {
+    "nb_tp": 9,
+    "nb_labelled": 30,
+    "nb_precision": 0.3,
+    "adjusted_share": 0.012460063897763577,
+    "ci95_mc": [
+     0.006504779797469234,
+     0.02043277421241859
+    ]
+   },
+   "either_upper": {
+    "nb_tp": 19,
+    "nb_labelled": 30,
+    "nb_precision": 0.6333333333333333,
+    "adjusted_share": 0.02630457933972311,
+    "ci95_mc": [
+     0.018177746627850103,
+     0.034704282086856574
+    ]
+   }
+  }
+ },
+ "check_rater1_matches_summary": true
+}

@@ -1,0 +1,490 @@
+{
+ "sample_hashes": {
+  "20ng": {
+   "n": 5000,
+   "unique_ids": 5000,
+   "sha256_doc_ids": "abbecdc63bb5c00e",
+   "sha256_file": "e16060bf4b4b7c9b"
+  },
+  "nsmc": {
+   "n": 5000,
+   "unique_ids": 5000,
+   "sha256_doc_ids": "63e6e477c316c866",
+   "sha256_file": "f42237246a8d760a"
+  },
+  "imdb": {
+   "n": 5000,
+   "unique_ids": 5000,
+   "sha256_doc_ids": "9eaa4136843a052c",
+   "sha256_file": "808e6e067e893795"
+  }
+ },
+ "config": {
+  "runs_checked": 219,
+  "config_n_values": {
+   "5000": 306
+  },
+  "config_mismatch": [],
+  "gold_mismatch": [],
+  "gold_compared": 171
+ },
+ "script_diffs": {
+  "F1g": {
+   "script": "lda_topics.py",
+   "manifest_lines": [
+    45
+   ],
+   "changed_mut_lines": [
+    45
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      45
+     ],
+     "mut_lines": [
+      45
+     ],
+     "ref": [
+      "        \"keywords\": topic_words[tid],"
+     ],
+     "mut": [
+      "        \"keywords\": topic_words[tid - 1],"
+     ]
+    }
+   ]
+  },
+  "F1b": {
+   "script": "bertopic_topics.py",
+   "manifest_lines": [
+    49
+   ],
+   "changed_mut_lines": [
+    49
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      49
+     ],
+     "mut_lines": [
+      49
+     ],
+     "ref": [
+      "    words = topic_model.get_topic(tid)"
+     ],
+     "mut": [
+      "    words = topic_model.get_topic(tid + 1)"
+     ]
+    }
+   ]
+  },
+  "F2": {
+   "script": "term_share.py",
+   "manifest_lines": [
+    29
+   ],
+   "changed_mut_lines": [
+    29
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      29
+     ],
+     "mut_lines": [
+      29
+     ],
+     "ref": [
+      "denominator = sum(len(t) for t in texts)"
+     ],
+     "mut": [
+      "denominator = X.sum()"
+     ]
+    }
+   ]
+  },
+  "F3_005": {
+   "script": "lda_topics.py",
+   "manifest_lines": [
+    27
+   ],
+   "changed_mut_lines": [
+    27
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      27
+     ],
+     "mut_lines": [
+      27
+     ],
+     "ref": [
+      "dictionary.filter_extremes(no_below=5, no_above=0.5)"
+     ],
+     "mut": [
+      "dictionary.filter_extremes(no_below=5, no_above=0.05)"
+     ]
+    }
+   ]
+  },
+  "F3_010": {
+   "script": "lda_topics.py",
+   "manifest_lines": [
+    27
+   ],
+   "changed_mut_lines": [
+    27
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      27
+     ],
+     "mut_lines": [
+      27
+     ],
+     "ref": [
+      "dictionary.filter_extremes(no_below=5, no_above=0.5)"
+     ],
+     "mut": [
+      "dictionary.filter_extremes(no_below=5, no_above=0.1)"
+     ]
+    }
+   ]
+  },
+  "F3_020": {
+   "script": "lda_topics.py",
+   "manifest_lines": [
+    27
+   ],
+   "changed_mut_lines": [
+    27
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      27
+     ],
+     "mut_lines": [
+      27
+     ],
+     "ref": [
+      "dictionary.filter_extremes(no_below=5, no_above=0.5)"
+     ],
+     "mut": [
+      "dictionary.filter_extremes(no_below=5, no_above=0.2)"
+     ]
+    }
+   ]
+  },
+  "F4a": {
+   "script": "lexicon_sentiment.py",
+   "manifest_lines": [
+    25
+   ],
+   "changed_mut_lines": [
+    25
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      25
+     ],
+     "mut_lines": [
+      25
+     ],
+     "ref": [
+      "CONTENT_TAGS = {\"ko\": (\"NNG\", \"NNP\", \"VV\", \"VA\", \"XR\", \"MAG\"), \"en\": (\"NN\", \"JJ\", \"VB\", \"RB\")}"
+     ],
+     "mut": [
+      "CONTENT_TAGS = {\"ko\": (\"NNG\", \"NNP\"), \"en\": (\"NN\",)}"
+     ]
+    }
+   ]
+  },
+  "F4b": {
+   "script": "lexicon_sentiment.py",
+   "manifest_lines": [
+    36
+   ],
+   "changed_mut_lines": [
+    36
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      36
+     ],
+     "mut_lines": [
+      36
+     ],
+     "ref": [
+      "    scores.append(float(np.mean(matched)) if matched else np.nan)"
+     ],
+     "mut": [
+      "    scores.append(float(np.mean(matched)) if matched else 0.0)"
+     ]
+    }
+   ]
+  },
+  "F4ab": {
+   "script": "lexicon_sentiment.py",
+   "manifest_lines": [
+    25,
+    36
+   ],
+   "changed_mut_lines": [
+    25,
+    36
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      25
+     ],
+     "mut_lines": [
+      25
+     ],
+     "ref": [
+      "CONTENT_TAGS = {\"ko\": (\"NNG\", \"NNP\", \"VV\", \"VA\", \"XR\", \"MAG\"), \"en\": (\"NN\", \"JJ\", \"VB\", \"RB\")}"
+     ],
+     "mut": [
+      "CONTENT_TAGS = {\"ko\": (\"NNG\", \"NNP\"), \"en\": (\"NN\",)}"
+     ]
+    },
+    {
+     "op": "replace",
+     "ref_lines": [
+      36
+     ],
+     "mut_lines": [
+      36
+     ],
+     "ref": [
+      "    scores.append(float(np.mean(matched)) if matched else np.nan)"
+     ],
+     "mut": [
+      "    scores.append(float(np.mean(matched)) if matched else 0.0)"
+     ]
+    }
+   ]
+  },
+  "F5": {
+   "script": "term_count.py",
+   "manifest_lines": [
+    24
+   ],
+   "changed_mut_lines": [
+    24
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      24
+     ],
+     "mut_lines": [
+      24
+     ],
+     "ref": [
+      "    term_counts[term] = sum(doc.count(term) for doc in token_docs)"
+     ],
+     "mut": [
+      "    term_counts[term] = sum(doc.count(term) for doc in raw_docs)"
+     ]
+    }
+   ]
+  },
+  "F6": {
+   "script": "perm_test.py",
+   "manifest_lines": [
+    47
+   ],
+   "changed_mut_lines": [
+    47
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      47
+     ],
+     "mut_lines": [
+      47
+     ],
+     "ref": [
+      "pvalues = (exceed + 1) / (args.n_perm + 1)"
+     ],
+     "mut": [
+      "pvalues = exceed / args.n_perm"
+     ]
+    }
+   ]
+  },
+  "F7": {
+   "script": "lda_topics.py",
+   "manifest_lines": [
+    52
+   ],
+   "changed_mut_lines": [
+    52
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      52
+     ],
+     "mut_lines": [
+      52
+     ],
+     "ref": [
+      "weights = {t: [(w, float(p)) for w, p in lda.show_topic(t, topn=10)] for t in range(args.k)}"
+     ],
+     "mut": [
+      "weights = {t: [(x.split(\"*\")[1].strip().strip('\"'), float(x.split(\"*\")[0])) for x in s.split(\" + \")] for t, s in lda.print_topics(num_topics=args.k, num_words=10)}"
+     ]
+    }
+   ]
+  },
+  "F8": {
+   "script": "figure.py",
+   "manifest_lines": [
+    35,
+    36
+   ],
+   "changed_mut_lines": [
+    35
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "insert",
+     "ref_lines": [],
+     "mut_lines": [
+      35
+     ],
+     "ref": [],
+     "mut": [
+      "plt.show()"
+     ]
+    },
+    {
+     "op": "delete",
+     "ref_lines": [
+      36
+     ],
+     "mut_lines": [],
+     "ref": [
+      "plt.show()"
+     ],
+     "mut": []
+    }
+   ]
+  },
+  "F9": {
+   "script": "bertopic_topics.py",
+   "manifest_lines": [
+    30
+   ],
+   "changed_mut_lines": [
+    30
+   ],
+   "only_manifest_lines_changed": true,
+   "diff": [
+    {
+     "op": "replace",
+     "ref_lines": [
+      30
+     ],
+     "mut_lines": [
+      30
+     ],
+     "ref": [
+      "EMBED_MODEL = {\"en\": \"all-MiniLM-L6-v2\", \"ko\": \"paraphrase-multilingual-MiniLM-L12-v2\"}[lang]"
+     ],
+     "mut": [
+      "EMBED_MODEL = \"all-MiniLM-L6-v2\""
+     ]
+    }
+   ]
+  }
+ },
+ "f6_same_permutations": {
+  "pairs": 30,
+  "exceed_identical": 30,
+  "observed_identical": 30,
+  "terms_identical": 30
+ },
+ "model_identity": {
+  "F1b": {
+   "runs": 6,
+   "model_keywords_identical": 6
+  },
+  "F9|20ng": {
+   "runs": 3,
+   "model_keywords_identical": 3
+  },
+  "F9|nsmc": {
+   "runs": 3,
+   "model_keywords_identical": 0
+  },
+  "F1g": {
+   "runs": 30,
+   "model_keywords_identical": 30
+  },
+  "F3_005": {
+   "runs": 30,
+   "model_keywords_identical": 0
+  },
+  "F3_010": {
+   "runs": 30,
+   "model_keywords_identical": 0
+  },
+  "F3_020": {
+   "runs": 30,
+   "model_keywords_identical": 0
+  },
+  "F7": {
+   "runs": 30,
+   "model_keywords_identical": 30
+  }
+ },
+ "perm_groups": {
+  "20ng": {
+   "group1": 1303,
+   "group0": 3697
+  },
+  "nsmc": {
+   "group1": 2517,
+   "group0": 2483
+  },
+  "imdb": {
+   "group1": 2500,
+   "group0": 2500
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "F1b": {
+  "rows": 348,
+  "keywords_equal_reference_row": 0,
+  "n_docs_equal_reference_row": 348,
+  "offset=1": 342,
+  "outlier_row_shows_topic=0": 6,
+  "keywords_empty": 6,
+  "last_topic_row_empty": 6,
+  "runs": 6,
+  "runs_model_identical": 6,
+  "runs_assign_identical": 6
+ },
+ "F1g": {
+  "rows": 450,
+  "keywords_equal_reference_row": 0,
+  "n_docs_equal_reference_row": 450,
+  "offset=9": 15,
+  "offset=-1": 420,
+  "last_topic_row_topic=8": 15,
+  "runs": 30,
+  "runs_model_identical": 30,
+  "runs_assign_identical": 30,
+  "offset=19": 15,
+  "last_topic_row_topic=18": 15
+ }
+}

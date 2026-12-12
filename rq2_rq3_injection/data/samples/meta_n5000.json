@@ -1,0 +1,14 @@
+{
+ "20ng": {
+  "population": 18331,
+  "n": 5000
+ },
+ "nsmc": {
+  "population": 49997,
+  "n": 5000
+ },
+ "imdb": {
+  "population": 25000,
+  "n": 5000
+ }
+}

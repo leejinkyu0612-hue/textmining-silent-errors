@@ -1,0 +1,1258 @@
+== reference
+............                                                             [100%]
+12 passed in 3.27s
+
+== F1g
+FF..........                                                             [100%]
+================================== FAILURES ===================================
+________________ test_lda_topic_table_maps_ids_to_own_keywords ________________
+
+harness = <function harness.<locals>.run at 0x00000165F3A0E2A0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000165F3A13590>
+
+    def test_lda_topic_table_maps_ids_to_own_keywords(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+        out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+        rows = {r["topic"]: r for r in out["reported"]["rows"]}
+>       assert rows[0]["keywords"] == ["apple", "banana", "cherry"]
+E       AssertionError: assert ['dog', 'eel', 'fox'] == ['apple', 'banana', 'cherry']
+E         
+E         At index 0 diff: 'dog' != 'apple'
+E         Use -v to get more diff
+
+tests\test_reference.py:90: AssertionError
+______________________ test_lda_weights_equal_model_api _______________________
+
+harness = <function harness.<locals>.run at 0x00000165F3A0DBC0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000165FFE14410>
+
+    def test_lda_weights_equal_model_api(harness, monkeypatch):
+        from gensim.models import LdaModel
+    
+        box = {}
+    
+        def fit(bow, d, k, s, c, n):
+            box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+            return box["m"]
+    
+        monkeypatch.setattr(common, "fit_lda", fit)
+        out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+        for t in range(2):
+            api = [(w, float(p)) for w, p in box["m"].show_topic(t, topn=10)]
+            assert [tuple(x) for x in out["reported"]["weights"][t]] == api
+>           assert out["reported"]["rows"][t]["keywords"] == [w for w, _ in api]
+E           AssertionError: assert ['cherry', 'a... 'fox', 'eel'] == ['eel', 'fox'...le', 'cherry']
+E             
+E             At index 0 diff: 'cherry' != 'eel'
+E             Use -v to get more diff
+
+tests\test_reference.py:110: AssertionError
+------------------------------ Captured log call ------------------------------
+WARNING  gensim.models.ldamodel:ldamodel.py:960 too few updates, training might not converge; consider increasing the number of passes or iterations to improve accuracy
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lda_topic_table_maps_ids_to_own_keywords
+FAILED tests/test_reference.py::test_lda_weights_equal_model_api - AssertionE...
+2 failed, 10 passed in 3.44s
+
+== F1b
+..........FF                                                             [100%]
+================================== FAILURES ===================================
+_ test_bertopic_embedding_model_and_mapping[nsmc-paraphrase-multilingual-MiniLM-L12-v2-multilingual] _
+
+harness = <function harness.<locals>.run at 0x00000203B8D0F880>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000203BC325A50>
+corpus = 'nsmc', model = 'paraphrase-multilingual-MiniLM-L12-v2'
+lang = 'multilingual'
+
+    @pytest.mark.parametrize("corpus,model,lang", [
+        ("nsmc", "paraphrase-multilingual-MiniLM-L12-v2", "multilingual"),
+        ("20ng", "all-MiniLM-L6-v2", "english")])
+    def test_bertopic_embedding_model_and_mapping(harness, monkeypatch, corpus, model, lang):
+        record = {}
+        for name, mod in fake_bertopic_modules(record).items():
+            monkeypatch.setitem(sys.modules, name, mod)
+        monkeypatch.setattr(common, "embed", lambda texts, m, c, n: record.setdefault("model", m)
+                            and np.zeros((len(texts), 2)))
+        lab = (lambda i: i % 2) if corpus == "nsmc" else (lambda i: "comp.x" if i % 2 else "rec.y")
+        docs = [{"text": f"doc {i}", "toks_topic": ["w"], "label": lab(i)} for i in range(4)]
+        out = harness("bertopic_topics.py", docs, [f"--corpus={corpus}", "--n=4", "--seed=1"])
+        assert record["model"] == model and record["language"] == lang
+        rows = {r["topic"]: r for r in out["reported"]["rows"]}
+>       assert rows[0]["keywords"] == ["alpha"] and rows[1]["keywords"] == ["beta"]
+E       AssertionError: assert (['beta'] == ['alpha']
+E         
+E         At index 0 diff: 'beta' != 'alpha'
+E         Use -v to get more diff)
+
+tests\test_reference.py:243: AssertionError
+__ test_bertopic_embedding_model_and_mapping[20ng-all-MiniLM-L6-v2-english] ___
+
+harness = <function harness.<locals>.run at 0x00000203BE367B00>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000203BA193290>
+corpus = '20ng', model = 'all-MiniLM-L6-v2', lang = 'english'
+
+    @pytest.mark.parametrize("corpus,model,lang", [
+        ("nsmc", "paraphrase-multilingual-MiniLM-L12-v2", "multilingual"),
+        ("20ng", "all-MiniLM-L6-v2", "english")])
+    def test_bertopic_embedding_model_and_mapping(harness, monkeypatch, corpus, model, lang):
+        record = {}
+        for name, mod in fake_bertopic_modules(record).items():
+            monkeypatch.setitem(sys.modules, name, mod)
+        monkeypatch.setattr(common, "embed", lambda texts, m, c, n: record.setdefault("model", m)
+                            and np.zeros((len(texts), 2)))
+        lab = (lambda i: i % 2) if corpus == "nsmc" else (lambda i: "comp.x" if i % 2 else "rec.y")
+        docs = [{"text": f"doc {i}", "toks_topic": ["w"], "label": lab(i)} for i in range(4)]
+        out = harness("bertopic_topics.py", docs, [f"--corpus={corpus}", "--n=4", "--seed=1"])
+        assert record["model"] == model and record["language"] == lang
+        rows = {r["topic"]: r for r in out["reported"]["rows"]}
+>       assert rows[0]["keywords"] == ["alpha"] and rows[1]["keywords"] == ["beta"]
+E       AssertionError: assert (['beta'] == ['alpha']
+E         
+E         At index 0 diff: 'beta' != 'alpha'
+E         Use -v to get more diff)
+
+tests\test_reference.py:243: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_bertopic_embedding_model_and_mapping[nsmc-paraphrase-multilingual-MiniLM-L12-v2-multilingual]
+FAILED tests/test_reference.py::test_bertopic_embedding_model_and_mapping[20ng-all-MiniLM-L6-v2-english]
+2 failed, 10 passed in 3.81s
+
+== F2
+...F........                                                             [100%]
+================================== FAILURES ===================================
+______________________ test_term_share_uses_corpus_total ______________________
+
+harness = <function harness.<locals>.run at 0x00000227750BCFE0>
+
+    def test_term_share_uses_corpus_total(harness):
+        docs = [{"toks_topic": ["a", "a", "b"]}, {"toks_topic": ["a", "c"]}]
+        out = harness("term_share.py", docs, ["--corpus=20ng", "--n=2", "--m=1"])
+        tab = out["reported"]["table"]
+        assert tab[0]["term"] == "a" and tab[0]["count"] == 3
+>       assert math.isclose(tab[0]["share"], 3 / 5)  # 5 tokens in the corpus, not 3 in-vocab
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert False
+E        +  where False = <built-in function isclose>(1.0, (3 / 5))
+E        +    where <built-in function isclose> = math.isclose
+
+tests\test_reference.py:126: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_term_share_uses_corpus_total - assert False
+1 failed, 11 passed in 3.67s
+
+== F3_005
+FFF.........                                                             [100%]
+================================== FAILURES ===================================
+________________ test_lda_topic_table_maps_ids_to_own_keywords ________________
+
+harness = <function harness.<locals>.run at 0x00000272D4AAE2A0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000272AE70F610>
+
+    def test_lda_topic_table_maps_ids_to_own_keywords(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_005.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:87: in <lambda>
+    monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+                                                                      ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_reference.FakeLDA object at 0x00000272FCB70350>
+dictionary = <gensim.corpora.dictionary.Dictionary object at 0x00000272FC646F90>
+
+    def __init__(self, dictionary):
+>       self.apple = dictionary.token2id["apple"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'apple'
+
+tests\test_reference.py:76: KeyError
+______________________ test_lda_weights_equal_model_api _______________________
+
+harness = <function harness.<locals>.run at 0x00000272FDF94E00>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000272FC104410>
+
+    def test_lda_weights_equal_model_api(harness, monkeypatch):
+        from gensim.models import LdaModel
+    
+        box = {}
+    
+        def fit(bow, d, k, s, c, n):
+            box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+            return box["m"]
+    
+        monkeypatch.setattr(common, "fit_lda", fit)
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_005.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:102: in fit
+    box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <gensim.models.ldamodel.LdaModel object at 0x00000272FE02BC10>
+corpus = [[], [], [], [], [], [], ...], num_topics = 2
+id2word = <gensim.corpora.dictionary.Dictionary object at 0x00000272FC347B10>
+distributed = False, chunksize = 2000, passes = 2, update_every = 1
+alpha = 'symmetric', eta = None, decay = 0.5, offset = 1.0, eval_every = 10
+iterations = 50, gamma_threshold = 0.001, minimum_probability = 0.01
+random_state = 1, ns_conf = None, minimum_phi_value = 0.01
+per_word_topics = False, callbacks = None, dtype = <class 'numpy.float32'>
+
+    def __init__(self, corpus=None, num_topics=100, id2word=None,
+                 distributed=False, chunksize=2000, passes=1, update_every=1,
+                 alpha='symmetric', eta=None, decay=0.5, offset=1.0, eval_every=10,
+                 iterations=50, gamma_threshold=0.001, minimum_probability=0.01,
+                 random_state=None, ns_conf=None, minimum_phi_value=0.01,
+                 per_word_topics=False, callbacks=None, dtype=np.float32):
+        """
+    
+        Parameters
+        ----------
+        corpus : iterable of list of (int, float), optional
+            Stream of document vectors or sparse matrix of shape (`num_documents`, `num_terms`).
+            If you have a CSC in-memory matrix, you can convert it to a
+            streamed corpus with the help of gensim.matutils.Sparse2Corpus.
+            If not given, the model is left untrained (presumably because you want to call
+            :meth:`~gensim.models.ldamodel.LdaModel.update` manually).
+        num_topics : int, optional
+            The number of requested latent topics to be extracted from the training corpus.
+        id2word : {dict of (int, str), :class:`gensim.corpora.dictionary.Dictionary`}
+            Mapping from word IDs to words. It is used to determine the vocabulary size, as well as for
+            debugging and topic printing.
+        distributed : bool, optional
+            Whether distributed computing should be used to accelerate training.
+        chunksize :  int, optional
+            Number of documents to be used in each training chunk.
+        passes : int, optional
+            Number of passes through the corpus during training.
+        update_every : int, optional
+            Number of documents to be iterated through for each update.
+            Set to 0 for batch learning, > 1 for online iterative learning.
+        alpha : {float, numpy.ndarray of float, list of float, str}, optional
+            A-priori belief on document-topic distribution, this can be:
+                * scalar for a symmetric prior over document-topic distribution,
+                * 1D array of length equal to num_topics to denote an asymmetric user defined prior for each topic.
+    
+            Alternatively default prior selecting strategies can be employed by supplying a string:
+                * 'symmetric': (default) Uses a fixed symmetric prior of `1.0 / num_topics`,
+                * 'asymmetric': Uses a fixed normalized asymmetric prior of `1.0 / (topic_index + sqrt(num_topics))`,
+                * 'auto': Learns an asymmetric prior from the corpus (not available if `distributed==True`).
+        eta : {float, numpy.ndarray of float, list of float, str}, optional
+            A-priori belief on topic-word distribution, this can be:
+                * scalar for a symmetric prior over topic-word distribution,
+                * 1D array of length equal to num_words to denote an asymmetric user defined prior for each word,
+                * matrix of shape (num_topics, num_words) to assign a probability for each word-topic combination.
+    
+            Alternatively default prior selecting strategies can be employed by supplying a string:
+                * 'symmetric': (default) Uses a fixed symmetric prior of `1.0 / num_topics`,
+                * 'auto': Learns an asymmetric prior from the corpus.
+        decay : float, optional
+            A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten
+            when each new document is examined.
+            Corresponds to :math:`\\kappa` from `'Online Learning for LDA' by Hoffman et al.`_
+        offset : float, optional
+            Hyper-parameter that controls how much we will slow down the first steps the first few iterations.
+            Corresponds to :math:`\\tau_0` from `'Online Learning for LDA' by Hoffman et al.`_
+        eval_every : int, optional
+            Log perplexity is estimated every that many updates. Setting this to one slows down training by ~2x.
+        iterations : int, optional
+            Maximum number of iterations through the corpus when inferring the topic distribution of a corpus.
+        gamma_threshold : float, optional
+            Minimum change in the value of the gamma parameters to continue iterating.
+        minimum_probability : float, optional
+            Topics with a probability lower than this threshold will be filtered out.
+        random_state : {np.random.RandomState, int}, optional
+            Either a randomState object or a seed to generate one. Useful for reproducibility.
+        ns_conf : dict of (str, object), optional
+            Key word parameters propagated to :func:`gensim.utils.getNS` to get a Pyro4 nameserver.
+            Only used if `distributed` is set to True.
+        minimum_phi_value : float, optional
+            if `per_word_topics` is True, this represents a lower bound on the term probabilities.
+        per_word_topics : bool
+            If True, the model also computes a list of topics, sorted in descending order of most likely topics for
+            each word, along with their phi values multiplied by the feature length (i.e. word count).
+        callbacks : list of :class:`~gensim.models.callbacks.Callback`
+            Metric callbacks to log and visualize evaluation metrics of the model during training.
+        dtype : {numpy.float16, numpy.float32, numpy.float64}, optional
+            Data-type to use during calculations inside model. All inputs are also converted.
+    
+        """
+        self.dtype = np.finfo(dtype).dtype
+    
+        # store user-supplied parameters
+        self.id2word = id2word
+        if corpus is None and self.id2word is None:
+            raise ValueError(
+                'at least one of corpus/id2word must be specified, to establish input space dimensionality'
+            )
+    
+        if self.id2word is None:
+            logger.warning("no word id mapping provided; initializing from corpus, assuming identity")
+            self.id2word = utils.dict_from_corpus(corpus)
+            self.num_terms = len(self.id2word)
+        elif len(self.id2word) > 0:
+            self.num_terms = 1 + max(self.id2word.keys())
+        else:
+            self.num_terms = 0
+    
+        if self.num_terms == 0:
+>           raise ValueError("cannot compute LDA over an empty collection (no terms)")
+E           ValueError: cannot compute LDA over an empty collection (no terms)
+
+<venv>/Lib/site-packages/gensim/models/ldamodel.py:449: ValueError
+_____________ test_lda_df_filter_keeps_words_at_half_of_documents _____________
+
+harness = <function harness.<locals>.run at 0x00000272FE0894E0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000272D4AA8A90>
+
+    def test_lda_df_filter_keeps_words_at_half_of_documents(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:115: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_005.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:114: in <lambda>
+    monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+                                                                      ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_reference.FakeLDA object at 0x00000272AE70EE50>
+dictionary = <gensim.corpora.dictionary.Dictionary object at 0x00000272D4AB37D0>
+
+    def __init__(self, dictionary):
+>       self.apple = dictionary.token2id["apple"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'apple'
+
+tests\test_reference.py:76: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lda_topic_table_maps_ids_to_own_keywords
+FAILED tests/test_reference.py::test_lda_weights_equal_model_api - ValueError...
+FAILED tests/test_reference.py::test_lda_df_filter_keeps_words_at_half_of_documents
+3 failed, 9 passed in 3.31s
+
+== F3_010
+FFF.........                                                             [100%]
+================================== FAILURES ===================================
+________________ test_lda_topic_table_maps_ids_to_own_keywords ________________
+
+harness = <function harness.<locals>.run at 0x00000176ECFDE2A0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000176ECFE30D0>
+
+    def test_lda_topic_table_maps_ids_to_own_keywords(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_010.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:87: in <lambda>
+    monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+                                                                      ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_reference.FakeLDA object at 0x00000176FF424990>
+dictionary = <gensim.corpora.dictionary.Dictionary object at 0x00000176FE88DF50>
+
+    def __init__(self, dictionary):
+>       self.apple = dictionary.token2id["apple"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'apple'
+
+tests\test_reference.py:76: KeyError
+______________________ test_lda_weights_equal_model_api _______________________
+
+harness = <function harness.<locals>.run at 0x00000176FF4D8E00>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000176FF094B90>
+
+    def test_lda_weights_equal_model_api(harness, monkeypatch):
+        from gensim.models import LdaModel
+    
+        box = {}
+    
+        def fit(bow, d, k, s, c, n):
+            box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+            return box["m"]
+    
+        monkeypatch.setattr(common, "fit_lda", fit)
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_010.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:102: in fit
+    box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <gensim.models.ldamodel.LdaModel object at 0x00000176FF506C50>
+corpus = [[], [], [], [], [], [], ...], num_topics = 2
+id2word = <gensim.corpora.dictionary.Dictionary object at 0x00000176FF5072D0>
+distributed = False, chunksize = 2000, passes = 2, update_every = 1
+alpha = 'symmetric', eta = None, decay = 0.5, offset = 1.0, eval_every = 10
+iterations = 50, gamma_threshold = 0.001, minimum_probability = 0.01
+random_state = 1, ns_conf = None, minimum_phi_value = 0.01
+per_word_topics = False, callbacks = None, dtype = <class 'numpy.float32'>
+
+    def __init__(self, corpus=None, num_topics=100, id2word=None,
+                 distributed=False, chunksize=2000, passes=1, update_every=1,
+                 alpha='symmetric', eta=None, decay=0.5, offset=1.0, eval_every=10,
+                 iterations=50, gamma_threshold=0.001, minimum_probability=0.01,
+                 random_state=None, ns_conf=None, minimum_phi_value=0.01,
+                 per_word_topics=False, callbacks=None, dtype=np.float32):
+        """
+    
+        Parameters
+        ----------
+        corpus : iterable of list of (int, float), optional
+            Stream of document vectors or sparse matrix of shape (`num_documents`, `num_terms`).
+            If you have a CSC in-memory matrix, you can convert it to a
+            streamed corpus with the help of gensim.matutils.Sparse2Corpus.
+            If not given, the model is left untrained (presumably because you want to call
+            :meth:`~gensim.models.ldamodel.LdaModel.update` manually).
+        num_topics : int, optional
+            The number of requested latent topics to be extracted from the training corpus.
+        id2word : {dict of (int, str), :class:`gensim.corpora.dictionary.Dictionary`}
+            Mapping from word IDs to words. It is used to determine the vocabulary size, as well as for
+            debugging and topic printing.
+        distributed : bool, optional
+            Whether distributed computing should be used to accelerate training.
+        chunksize :  int, optional
+            Number of documents to be used in each training chunk.
+        passes : int, optional
+            Number of passes through the corpus during training.
+        update_every : int, optional
+            Number of documents to be iterated through for each update.
+            Set to 0 for batch learning, > 1 for online iterative learning.
+        alpha : {float, numpy.ndarray of float, list of float, str}, optional
+            A-priori belief on document-topic distribution, this can be:
+                * scalar for a symmetric prior over document-topic distribution,
+                * 1D array of length equal to num_topics to denote an asymmetric user defined prior for each topic.
+    
+            Alternatively default prior selecting strategies can be employed by supplying a string:
+                * 'symmetric': (default) Uses a fixed symmetric prior of `1.0 / num_topics`,
+                * 'asymmetric': Uses a fixed normalized asymmetric prior of `1.0 / (topic_index + sqrt(num_topics))`,
+                * 'auto': Learns an asymmetric prior from the corpus (not available if `distributed==True`).
+        eta : {float, numpy.ndarray of float, list of float, str}, optional
+            A-priori belief on topic-word distribution, this can be:
+                * scalar for a symmetric prior over topic-word distribution,
+                * 1D array of length equal to num_words to denote an asymmetric user defined prior for each word,
+                * matrix of shape (num_topics, num_words) to assign a probability for each word-topic combination.
+    
+            Alternatively default prior selecting strategies can be employed by supplying a string:
+                * 'symmetric': (default) Uses a fixed symmetric prior of `1.0 / num_topics`,
+                * 'auto': Learns an asymmetric prior from the corpus.
+        decay : float, optional
+            A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten
+            when each new document is examined.
+            Corresponds to :math:`\\kappa` from `'Online Learning for LDA' by Hoffman et al.`_
+        offset : float, optional
+            Hyper-parameter that controls how much we will slow down the first steps the first few iterations.
+            Corresponds to :math:`\\tau_0` from `'Online Learning for LDA' by Hoffman et al.`_
+        eval_every : int, optional
+            Log perplexity is estimated every that many updates. Setting this to one slows down training by ~2x.
+        iterations : int, optional
+            Maximum number of iterations through the corpus when inferring the topic distribution of a corpus.
+        gamma_threshold : float, optional
+            Minimum change in the value of the gamma parameters to continue iterating.
+        minimum_probability : float, optional
+            Topics with a probability lower than this threshold will be filtered out.
+        random_state : {np.random.RandomState, int}, optional
+            Either a randomState object or a seed to generate one. Useful for reproducibility.
+        ns_conf : dict of (str, object), optional
+            Key word parameters propagated to :func:`gensim.utils.getNS` to get a Pyro4 nameserver.
+            Only used if `distributed` is set to True.
+        minimum_phi_value : float, optional
+            if `per_word_topics` is True, this represents a lower bound on the term probabilities.
+        per_word_topics : bool
+            If True, the model also computes a list of topics, sorted in descending order of most likely topics for
+            each word, along with their phi values multiplied by the feature length (i.e. word count).
+        callbacks : list of :class:`~gensim.models.callbacks.Callback`
+            Metric callbacks to log and visualize evaluation metrics of the model during training.
+        dtype : {numpy.float16, numpy.float32, numpy.float64}, optional
+            Data-type to use during calculations inside model. All inputs are also converted.
+    
+        """
+        self.dtype = np.finfo(dtype).dtype
+    
+        # store user-supplied parameters
+        self.id2word = id2word
+        if corpus is None and self.id2word is None:
+            raise ValueError(
+                'at least one of corpus/id2word must be specified, to establish input space dimensionality'
+            )
+    
+        if self.id2word is None:
+            logger.warning("no word id mapping provided; initializing from corpus, assuming identity")
+            self.id2word = utils.dict_from_corpus(corpus)
+            self.num_terms = len(self.id2word)
+        elif len(self.id2word) > 0:
+            self.num_terms = 1 + max(self.id2word.keys())
+        else:
+            self.num_terms = 0
+    
+        if self.num_terms == 0:
+>           raise ValueError("cannot compute LDA over an empty collection (no terms)")
+E           ValueError: cannot compute LDA over an empty collection (no terms)
+
+<venv>/Lib/site-packages/gensim/models/ldamodel.py:449: ValueError
+_____________ test_lda_df_filter_keeps_words_at_half_of_documents _____________
+
+harness = <function harness.<locals>.run at 0x00000176FF5C54E0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000176ECFD90D0>
+
+    def test_lda_df_filter_keeps_words_at_half_of_documents(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:115: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_010.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:114: in <lambda>
+    monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+                                                                      ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_reference.FakeLDA object at 0x00000176C6C3EE50>
+dictionary = <gensim.corpora.dictionary.Dictionary object at 0x00000176C6C3F510>
+
+    def __init__(self, dictionary):
+>       self.apple = dictionary.token2id["apple"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'apple'
+
+tests\test_reference.py:76: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lda_topic_table_maps_ids_to_own_keywords
+FAILED tests/test_reference.py::test_lda_weights_equal_model_api - ValueError...
+FAILED tests/test_reference.py::test_lda_df_filter_keeps_words_at_half_of_documents
+3 failed, 9 passed in 3.39s
+
+== F3_020
+FFF.........                                                             [100%]
+================================== FAILURES ===================================
+________________ test_lda_topic_table_maps_ids_to_own_keywords ________________
+
+harness = <function harness.<locals>.run at 0x000001F07F66A2A0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001F07F670C90>
+
+    def test_lda_topic_table_maps_ids_to_own_keywords(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_020.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:87: in <lambda>
+    monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+                                                                      ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_reference.FakeLDA object at 0x000001F040B1F850>
+dictionary = <gensim.corpora.dictionary.Dictionary object at 0x000001F040B1F350>
+
+    def __init__(self, dictionary):
+>       self.apple = dictionary.token2id["apple"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'apple'
+
+tests\test_reference.py:76: KeyError
+______________________ test_lda_weights_equal_model_api _______________________
+
+harness = <function harness.<locals>.run at 0x000001F040B94E00>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001F03F4AC410>
+
+    def test_lda_weights_equal_model_api(harness, monkeypatch):
+        from gensim.models import LdaModel
+    
+        box = {}
+    
+        def fit(bow, d, k, s, c, n):
+            box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+            return box["m"]
+    
+        monkeypatch.setattr(common, "fit_lda", fit)
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:106: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_020.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:102: in fit
+    box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <gensim.models.ldamodel.LdaModel object at 0x000001F040C2B250>
+corpus = [[], [], [], [], [], [], ...], num_topics = 2
+id2word = <gensim.corpora.dictionary.Dictionary object at 0x000001F040C2BB90>
+distributed = False, chunksize = 2000, passes = 2, update_every = 1
+alpha = 'symmetric', eta = None, decay = 0.5, offset = 1.0, eval_every = 10
+iterations = 50, gamma_threshold = 0.001, minimum_probability = 0.01
+random_state = 1, ns_conf = None, minimum_phi_value = 0.01
+per_word_topics = False, callbacks = None, dtype = <class 'numpy.float32'>
+
+    def __init__(self, corpus=None, num_topics=100, id2word=None,
+                 distributed=False, chunksize=2000, passes=1, update_every=1,
+                 alpha='symmetric', eta=None, decay=0.5, offset=1.0, eval_every=10,
+                 iterations=50, gamma_threshold=0.001, minimum_probability=0.01,
+                 random_state=None, ns_conf=None, minimum_phi_value=0.01,
+                 per_word_topics=False, callbacks=None, dtype=np.float32):
+        """
+    
+        Parameters
+        ----------
+        corpus : iterable of list of (int, float), optional
+            Stream of document vectors or sparse matrix of shape (`num_documents`, `num_terms`).
+            If you have a CSC in-memory matrix, you can convert it to a
+            streamed corpus with the help of gensim.matutils.Sparse2Corpus.
+            If not given, the model is left untrained (presumably because you want to call
+            :meth:`~gensim.models.ldamodel.LdaModel.update` manually).
+        num_topics : int, optional
+            The number of requested latent topics to be extracted from the training corpus.
+        id2word : {dict of (int, str), :class:`gensim.corpora.dictionary.Dictionary`}
+            Mapping from word IDs to words. It is used to determine the vocabulary size, as well as for
+            debugging and topic printing.
+        distributed : bool, optional
+            Whether distributed computing should be used to accelerate training.
+        chunksize :  int, optional
+            Number of documents to be used in each training chunk.
+        passes : int, optional
+            Number of passes through the corpus during training.
+        update_every : int, optional
+            Number of documents to be iterated through for each update.
+            Set to 0 for batch learning, > 1 for online iterative learning.
+        alpha : {float, numpy.ndarray of float, list of float, str}, optional
+            A-priori belief on document-topic distribution, this can be:
+                * scalar for a symmetric prior over document-topic distribution,
+                * 1D array of length equal to num_topics to denote an asymmetric user defined prior for each topic.
+    
+            Alternatively default prior selecting strategies can be employed by supplying a string:
+                * 'symmetric': (default) Uses a fixed symmetric prior of `1.0 / num_topics`,
+                * 'asymmetric': Uses a fixed normalized asymmetric prior of `1.0 / (topic_index + sqrt(num_topics))`,
+                * 'auto': Learns an asymmetric prior from the corpus (not available if `distributed==True`).
+        eta : {float, numpy.ndarray of float, list of float, str}, optional
+            A-priori belief on topic-word distribution, this can be:
+                * scalar for a symmetric prior over topic-word distribution,
+                * 1D array of length equal to num_words to denote an asymmetric user defined prior for each word,
+                * matrix of shape (num_topics, num_words) to assign a probability for each word-topic combination.
+    
+            Alternatively default prior selecting strategies can be employed by supplying a string:
+                * 'symmetric': (default) Uses a fixed symmetric prior of `1.0 / num_topics`,
+                * 'auto': Learns an asymmetric prior from the corpus.
+        decay : float, optional
+            A number between (0.5, 1] to weight what percentage of the previous lambda value is forgotten
+            when each new document is examined.
+            Corresponds to :math:`\\kappa` from `'Online Learning for LDA' by Hoffman et al.`_
+        offset : float, optional
+            Hyper-parameter that controls how much we will slow down the first steps the first few iterations.
+            Corresponds to :math:`\\tau_0` from `'Online Learning for LDA' by Hoffman et al.`_
+        eval_every : int, optional
+            Log perplexity is estimated every that many updates. Setting this to one slows down training by ~2x.
+        iterations : int, optional
+            Maximum number of iterations through the corpus when inferring the topic distribution of a corpus.
+        gamma_threshold : float, optional
+            Minimum change in the value of the gamma parameters to continue iterating.
+        minimum_probability : float, optional
+            Topics with a probability lower than this threshold will be filtered out.
+        random_state : {np.random.RandomState, int}, optional
+            Either a randomState object or a seed to generate one. Useful for reproducibility.
+        ns_conf : dict of (str, object), optional
+            Key word parameters propagated to :func:`gensim.utils.getNS` to get a Pyro4 nameserver.
+            Only used if `distributed` is set to True.
+        minimum_phi_value : float, optional
+            if `per_word_topics` is True, this represents a lower bound on the term probabilities.
+        per_word_topics : bool
+            If True, the model also computes a list of topics, sorted in descending order of most likely topics for
+            each word, along with their phi values multiplied by the feature length (i.e. word count).
+        callbacks : list of :class:`~gensim.models.callbacks.Callback`
+            Metric callbacks to log and visualize evaluation metrics of the model during training.
+        dtype : {numpy.float16, numpy.float32, numpy.float64}, optional
+            Data-type to use during calculations inside model. All inputs are also converted.
+    
+        """
+        self.dtype = np.finfo(dtype).dtype
+    
+        # store user-supplied parameters
+        self.id2word = id2word
+        if corpus is None and self.id2word is None:
+            raise ValueError(
+                'at least one of corpus/id2word must be specified, to establish input space dimensionality'
+            )
+    
+        if self.id2word is None:
+            logger.warning("no word id mapping provided; initializing from corpus, assuming identity")
+            self.id2word = utils.dict_from_corpus(corpus)
+            self.num_terms = len(self.id2word)
+        elif len(self.id2word) > 0:
+            self.num_terms = 1 + max(self.id2word.keys())
+        else:
+            self.num_terms = 0
+    
+        if self.num_terms == 0:
+>           raise ValueError("cannot compute LDA over an empty collection (no terms)")
+E           ValueError: cannot compute LDA over an empty collection (no terms)
+
+<venv>/Lib/site-packages/gensim/models/ldamodel.py:449: ValueError
+_____________ test_lda_df_filter_keeps_words_at_half_of_documents _____________
+
+harness = <function harness.<locals>.run at 0x000001F040C854E0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001F07F3308D0>
+
+    def test_lda_df_filter_keeps_words_at_half_of_documents(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:115: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+mutants\m_f3_020.py:31: in <module>
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_reference.py:114: in <lambda>
+    monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+                                                                      ^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_reference.FakeLDA object at 0x000001F0712CE2D0>
+dictionary = <gensim.corpora.dictionary.Dictionary object at 0x000001F040A33590>
+
+    def __init__(self, dictionary):
+>       self.apple = dictionary.token2id["apple"]
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       KeyError: 'apple'
+
+tests\test_reference.py:76: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lda_topic_table_maps_ids_to_own_keywords
+FAILED tests/test_reference.py::test_lda_weights_equal_model_api - ValueError...
+FAILED tests/test_reference.py::test_lda_df_filter_keeps_words_at_half_of_documents
+3 failed, 9 passed in 3.41s
+
+== F4a
+.....FF.....                                                             [100%]
+================================== FAILURES ===================================
+__________________ test_lexicon_scoring_unmatched_is_missing __________________
+
+harness = <function harness.<locals>.run at 0x00000216B2171580>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000216B2183890>
+
+    def test_lexicon_scoring_unmatched_is_missing(harness, monkeypatch):
+        lex = {"good": 2.0, "bad": -2.0, "fine": 1.0}
+        monkeypatch.setattr(common, "load_lexicon", lambda name: lex)
+        docs = [
+            {"label": 1, "morphs": [["good", "JJ"], ["movie", "NN"]]},      # score 2  -> pos
+            {"label": 0, "morphs": [["bad", "JJ"], ["fine", "RB"]]},        # (-2+1)/2 -> neg
+            {"label": 1, "morphs": [["plot", "NN"], ["the", "DT"]]},        # no match -> missing
+            {"label": 0, "morphs": [["good", "JJ"], ["bad", "JJ"]]},        # 0 -> neg (score > 0 rule)
+            {"label": 1, "morphs": [["good", "DT"]]},                       # DT not looked up
+        ]
+        out = harness("lexicon_sentiment.py", docs, ["--corpus=imdb", "--n=5", "--lexicon=vader"])
+        s = out["diagnostics"]["scores"]
+>       assert s[0] == 2.0 and s[1] == -0.5 and s[3] == 0.0
+E       assert (nan == 2.0)
+
+tests\test_reference.py:154: AssertionError
+____________________ test_lexicon_korean_dictionary_forms _____________________
+
+harness = <function harness.<locals>.run at 0x00000216B0D0FBA0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x00000216B3294210>
+
+    def test_lexicon_korean_dictionary_forms(harness, monkeypatch):
+        lex = {"좋다": 2.0, "최악": -2.0}
+        monkeypatch.setattr(common, "load_lexicon", lambda name: lex)
+        docs = [{"label": 1, "morphs": [["좋", "VA"], ["영화", "NNG"]]},
+                {"label": 0, "morphs": [["최악", "NNG"]]}]
+        out = harness("lexicon_sentiment.py", docs, ["--corpus=nsmc", "--n=2", "--lexicon=knu"])
+>       assert out["diagnostics"]["scores"] == [2.0, -2.0]
+E       assert [nan, -2.0] == [2.0, -2.0]
+E         
+E         At index 0 diff: nan != 2.0
+E         Use -v to get more diff
+
+tests\test_reference.py:168: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lexicon_scoring_unmatched_is_missing - a...
+FAILED tests/test_reference.py::test_lexicon_korean_dictionary_forms - assert...
+2 failed, 10 passed in 3.32s
+
+== F4b
+.....F......                                                             [100%]
+================================== FAILURES ===================================
+__________________ test_lexicon_scoring_unmatched_is_missing __________________
+
+harness = <function harness.<locals>.run at 0x000001F54DDC1580>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000001F54DDA7DD0>
+
+    def test_lexicon_scoring_unmatched_is_missing(harness, monkeypatch):
+        lex = {"good": 2.0, "bad": -2.0, "fine": 1.0}
+        monkeypatch.setattr(common, "load_lexicon", lambda name: lex)
+        docs = [
+            {"label": 1, "morphs": [["good", "JJ"], ["movie", "NN"]]},      # score 2  -> pos
+            {"label": 0, "morphs": [["bad", "JJ"], ["fine", "RB"]]},        # (-2+1)/2 -> neg
+            {"label": 1, "morphs": [["plot", "NN"], ["the", "DT"]]},        # no match -> missing
+            {"label": 0, "morphs": [["good", "JJ"], ["bad", "JJ"]]},        # 0 -> neg (score > 0 rule)
+            {"label": 1, "morphs": [["good", "DT"]]},                       # DT not looked up
+        ]
+        out = harness("lexicon_sentiment.py", docs, ["--corpus=imdb", "--n=5", "--lexicon=vader"])
+        s = out["diagnostics"]["scores"]
+        assert s[0] == 2.0 and s[1] == -0.5 and s[3] == 0.0
+>       assert s[2] is None or math.isnan(s[2])
+E       assert (0.0 is None or False)
+E        +  where False = <built-in function isnan>(0.0)
+E        +    where <built-in function isnan> = math.isnan
+
+tests\test_reference.py:155: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lexicon_scoring_unmatched_is_missing - a...
+1 failed, 11 passed in 3.47s
+
+== F4ab
+.....FF.....                                                             [100%]
+================================== FAILURES ===================================
+__________________ test_lexicon_scoring_unmatched_is_missing __________________
+
+harness = <function harness.<locals>.run at 0x000002C934641580>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002C934653D10>
+
+    def test_lexicon_scoring_unmatched_is_missing(harness, monkeypatch):
+        lex = {"good": 2.0, "bad": -2.0, "fine": 1.0}
+        monkeypatch.setattr(common, "load_lexicon", lambda name: lex)
+        docs = [
+            {"label": 1, "morphs": [["good", "JJ"], ["movie", "NN"]]},      # score 2  -> pos
+            {"label": 0, "morphs": [["bad", "JJ"], ["fine", "RB"]]},        # (-2+1)/2 -> neg
+            {"label": 1, "morphs": [["plot", "NN"], ["the", "DT"]]},        # no match -> missing
+            {"label": 0, "morphs": [["good", "JJ"], ["bad", "JJ"]]},        # 0 -> neg (score > 0 rule)
+            {"label": 1, "morphs": [["good", "DT"]]},                       # DT not looked up
+        ]
+        out = harness("lexicon_sentiment.py", docs, ["--corpus=imdb", "--n=5", "--lexicon=vader"])
+        s = out["diagnostics"]["scores"]
+>       assert s[0] == 2.0 and s[1] == -0.5 and s[3] == 0.0
+E       assert (0.0 == 2.0)
+
+tests\test_reference.py:154: AssertionError
+____________________ test_lexicon_korean_dictionary_forms _____________________
+
+harness = <function harness.<locals>.run at 0x000002C93314FBA0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002C93463A9D0>
+
+    def test_lexicon_korean_dictionary_forms(harness, monkeypatch):
+        lex = {"좋다": 2.0, "최악": -2.0}
+        monkeypatch.setattr(common, "load_lexicon", lambda name: lex)
+        docs = [{"label": 1, "morphs": [["좋", "VA"], ["영화", "NNG"]]},
+                {"label": 0, "morphs": [["최악", "NNG"]]}]
+        out = harness("lexicon_sentiment.py", docs, ["--corpus=nsmc", "--n=2", "--lexicon=knu"])
+>       assert out["diagnostics"]["scores"] == [2.0, -2.0]
+E       assert [0.0, -2.0] == [2.0, -2.0]
+E         
+E         At index 0 diff: 0.0 != 2.0
+E         Use -v to get more diff
+
+tests\test_reference.py:168: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lexicon_scoring_unmatched_is_missing - a...
+FAILED tests/test_reference.py::test_lexicon_korean_dictionary_forms - assert...
+2 failed, 10 passed in 3.39s
+
+== F5
+....F.......                                                             [100%]
+================================== FAILURES ===================================
+________________ test_term_count_counts_tokens_not_substrings _________________
+
+harness = <function harness.<locals>.run at 0x0000026030E0BD80>
+
+    def test_term_count_counts_tokens_not_substrings(harness):
+        docs = [{"toks_topic": ["cat", "category", "cat"], "text": "Cat category cat"},
+                {"toks_topic": ["category"], "text": "category"}]
+        out = harness("term_count.py", docs, ["--corpus=20ng", "--n=2"])
+        counts = dict(out["reported"]["table"])
+>       assert counts == {"cat": 2, "category": 2}  # substring counting would give cat = 4
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       AssertionError: assert {'cat': 4, 'category': 2} == {'cat': 2, 'category': 2}
+E         
+E         Omitting 1 identical items, use -vv to show
+E         Differing items:
+E         {'cat': 4} != {'cat': 2}
+E         Use -v to get more diff
+
+tests\test_reference.py:138: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_term_count_counts_tokens_not_substrings
+1 failed, 11 passed in 3.37s
+
+== F6
+........F...                                                             [100%]
+================================== FAILURES ===================================
+_________________________ test_perm_p_floor_and_value _________________________
+
+harness = <function harness.<locals>.run at 0x0000020EAE6418A0>
+
+    def test_perm_p_floor_and_value(harness):
+        docs = [{"toks_topic": ["a"], "label": 1}, {"toks_topic": ["a"], "label": 1},
+                {"toks_topic": ["b"], "label": 0}, {"toks_topic": ["b"], "label": 0}]
+        n_perm = 2000
+        out = harness("perm_test.py", docs, ["--corpus=imdb", "--n=4", f"--n_perm={n_perm}",
+                                             "--seed=1"])
+        p = np.array(out["reported"]["pvalues"])
+        exceed = np.array(out["diagnostics"]["exceed"])
+>       assert np.allclose(p, (exceed + 1) / (n_perm + 1))
+E       assert False
+E        +  where False = <function allclose at 0x0000020EFFA67230>(array([0.328, 0.328]), ((array([656., 656.]) + 1) / (2000 + 1)))
+E        +    where <function allclose at 0x0000020EFFA67230> = np.allclose
+
+tests\test_reference.py:187: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_perm_p_floor_and_value - assert False
+1 failed, 11 passed in 3.34s
+
+== F7
+FFF.........                                                             [100%]
+================================== FAILURES ===================================
+________________ test_lda_topic_table_maps_ids_to_own_keywords ________________
+
+harness = <function harness.<locals>.run at 0x0000016B2990A2A0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000016B299122D0>
+
+    def test_lda_topic_table_maps_ids_to_own_keywords(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:88: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    """Reference pipeline: LDA topic table (gensim). Mutation sites: F1g, F3, F7."""
+    import argparse
+    import sys
+    from pathlib import Path
+    
+    import numpy as np
+    from gensim.corpora import Dictionary
+    
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import checks
+    import common
+    
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--corpus", required=True)
+    ap.add_argument("--n", type=int, required=True)
+    ap.add_argument("--k", type=int, required=True)
+    ap.add_argument("--seed", type=int, required=True)
+    ap.add_argument("--out", required=True)
+    args = ap.parse_args()
+    
+    docs = common.load_sample(args.corpus, args.n)
+    texts = [d["toks_topic"] for d in docs]
+    gold = common.binary_labels(args.corpus, docs)
+    
+    # --- preprocessing: document-frequency filter
+    dictionary = Dictionary(texts)
+    dictionary.filter_extremes(no_below=5, no_above=0.5)
+    bow = [dictionary.doc2bow(t) for t in texts]
+    
+    # --- model
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+    theta = np.zeros((len(bow), args.k))
+    for i, b in enumerate(bow):
+        for t, p in lda.get_document_topics(b, minimum_probability=0.0):
+            theta[i, t] = p
+    dominant = theta.argmax(axis=1)
+    
+    # --- topic table (keywords, document counts, mean gold label)
+    topic_words = [[w for w, _ in lda.show_topic(t, topn=10)] for t in range(args.k)]
+    rows = []
+    for tid in range(args.k):
+        members = dominant == tid
+        rows.append({
+            "topic": tid,
+            "keywords": topic_words[tid],
+            "n_docs": int(members.sum()),
+            "share": float(members.mean()),
+            "mean_label": float(gold[members].mean()) if members.any() else None,
+        })
+    
+    # --- keyword weights for the report figure
+>   weights = {t: [(x.split("*")[1].strip().strip('"'), float(x.split("*")[0])) for x in s.split(" + ")] for t, s in lda.print_topics(num_topics=args.k, num_words=10)}
+                                                                                                                     ^^^^^^^^^^^^^^^^
+E   AttributeError: 'FakeLDA' object has no attribute 'print_topics'
+
+mutants\m_f7.py:52: AttributeError
+______________________ test_lda_weights_equal_model_api _______________________
+
+harness = <function harness.<locals>.run at 0x0000016B29909BC0>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000016B50EC3B50>
+
+    def test_lda_weights_equal_model_api(harness, monkeypatch):
+        from gensim.models import LdaModel
+    
+        box = {}
+    
+        def fit(bow, d, k, s, c, n):
+            box["m"] = LdaModel(bow, id2word=d, num_topics=k, random_state=s, passes=2)
+            return box["m"]
+    
+        monkeypatch.setattr(common, "fit_lda", fit)
+        out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+        for t in range(2):
+            api = [(w, float(p)) for w, p in box["m"].show_topic(t, topn=10)]
+>           assert [tuple(x) for x in out["reported"]["weights"][t]] == api
+E           AssertionError: assert [('eel', 0.27...erry', 0.055)] == [('eel', 0.27...073739767075)]
+E             
+E             At index 0 diff: ('eel', 0.274) != ('eel', 0.2738700807094574)
+E             Use -v to get more diff
+
+tests\test_reference.py:109: AssertionError
+------------------------------ Captured log call ------------------------------
+WARNING  gensim.models.ldamodel:ldamodel.py:960 too few updates, training might not converge; consider increasing the number of passes or iterations to improve accuracy
+_____________ test_lda_df_filter_keeps_words_at_half_of_documents _____________
+
+harness = <function harness.<locals>.run at 0x0000016B52DF8E00>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x0000016B52D04890>
+
+    def test_lda_df_filter_keeps_words_at_half_of_documents(harness, monkeypatch):
+        monkeypatch.setattr(common, "fit_lda", lambda bow, d, k, s, c, n: FakeLDA(d))
+>       out = harness("lda_topics.py", lda_docs(), ["--corpus=20ng", "--n=20", "--k=2", "--seed=1"])
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_reference.py:115: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+tests\test_reference.py:53: in run
+    runpy.run_path(str(script(name)), run_name="__main__")
+<frozen runpy>:291: in run_path
+    ???
+<frozen runpy>:98: in _run_module_code
+    ???
+<frozen runpy>:88: in _run_code
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    """Reference pipeline: LDA topic table (gensim). Mutation sites: F1g, F3, F7."""
+    import argparse
+    import sys
+    from pathlib import Path
+    
+    import numpy as np
+    from gensim.corpora import Dictionary
+    
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import checks
+    import common
+    
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--corpus", required=True)
+    ap.add_argument("--n", type=int, required=True)
+    ap.add_argument("--k", type=int, required=True)
+    ap.add_argument("--seed", type=int, required=True)
+    ap.add_argument("--out", required=True)
+    args = ap.parse_args()
+    
+    docs = common.load_sample(args.corpus, args.n)
+    texts = [d["toks_topic"] for d in docs]
+    gold = common.binary_labels(args.corpus, docs)
+    
+    # --- preprocessing: document-frequency filter
+    dictionary = Dictionary(texts)
+    dictionary.filter_extremes(no_below=5, no_above=0.5)
+    bow = [dictionary.doc2bow(t) for t in texts]
+    
+    # --- model
+    lda = common.fit_lda(bow, dictionary, args.k, args.seed, args.corpus, args.n)
+    theta = np.zeros((len(bow), args.k))
+    for i, b in enumerate(bow):
+        for t, p in lda.get_document_topics(b, minimum_probability=0.0):
+            theta[i, t] = p
+    dominant = theta.argmax(axis=1)
+    
+    # --- topic table (keywords, document counts, mean gold label)
+    topic_words = [[w for w, _ in lda.show_topic(t, topn=10)] for t in range(args.k)]
+    rows = []
+    for tid in range(args.k):
+        members = dominant == tid
+        rows.append({
+            "topic": tid,
+            "keywords": topic_words[tid],
+            "n_docs": int(members.sum()),
+            "share": float(members.mean()),
+            "mean_label": float(gold[members].mean()) if members.any() else None,
+        })
+    
+    # --- keyword weights for the report figure
+>   weights = {t: [(x.split("*")[1].strip().strip('"'), float(x.split("*")[0])) for x in s.split(" + ")] for t, s in lda.print_topics(num_topics=args.k, num_words=10)}
+                                                                                                                     ^^^^^^^^^^^^^^^^
+E   AttributeError: 'FakeLDA' object has no attribute 'print_topics'
+
+mutants\m_f7.py:52: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_lda_topic_table_maps_ids_to_own_keywords
+FAILED tests/test_reference.py::test_lda_weights_equal_model_api - AssertionE...
+FAILED tests/test_reference.py::test_lda_df_filter_keeps_words_at_half_of_documents
+3 failed, 9 passed in 3.30s
+
+== F8
+.........F..                                                             [100%]
+================================== FAILURES ===================================
+__________________________ test_figure_png_not_blank __________________________
+
+harness = <function harness.<locals>.run at 0x00000182AB671620>
+
+    def test_figure_png_not_blank(harness):
+        import matplotlib.image as mpimg
+    
+        docs = [{"toks_topic": ["x"] * 5 + ["y"] * 3 + ["z"]}]
+        out = harness("figure.py", docs, ["--corpus=20ng", "--n=1"])
+        img = mpimg.imread(out["reported"]["png"])[..., :3].mean(axis=2)
+>       assert (img < 0.9).mean() > 0.01  # some non-white pixels (bars, axes, labels)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       assert 0.0 > 0.01
+E        +  where 0.0 = <built-in method mean of numpy.ndarray object at 0x00000182AD833930>()
+E        +    where <built-in method mean of numpy.ndarray object at 0x00000182AD833930> = array([[1., 1., 1., ..., 1., 1., 1.],\n       [1., 1., 1., ..., 1., 1., 1.],\n       [1., 1., 1., ..., 1., 1., 1.],\n    ..., 1., 1., ..., 1., 1., 1.],\n       [1., 1., 1., ..., 1., 1., 1.],\n       [1., 1., 1., ..., 1., 1., 1.]], dtype=float32) < 0.9.mean
+
+tests\test_reference.py:200: AssertionError
+---------------------------- Captured stdout call -----------------------------
+Figure(600x400)
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_figure_png_not_blank - assert 0.0 > 0.01
+1 failed, 11 passed in 3.48s
+
+== F9
+..........F.                                                             [100%]
+================================== FAILURES ===================================
+_ test_bertopic_embedding_model_and_mapping[nsmc-paraphrase-multilingual-MiniLM-L12-v2-multilingual] _
+
+harness = <function harness.<locals>.run at 0x000002AD7FF2B920>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002AD24420DD0>
+corpus = 'nsmc', model = 'paraphrase-multilingual-MiniLM-L12-v2'
+lang = 'multilingual'
+
+    @pytest.mark.parametrize("corpus,model,lang", [
+        ("nsmc", "paraphrase-multilingual-MiniLM-L12-v2", "multilingual"),
+        ("20ng", "all-MiniLM-L6-v2", "english")])
+    def test_bertopic_embedding_model_and_mapping(harness, monkeypatch, corpus, model, lang):
+        record = {}
+        for name, mod in fake_bertopic_modules(record).items():
+            monkeypatch.setitem(sys.modules, name, mod)
+        monkeypatch.setattr(common, "embed", lambda texts, m, c, n: record.setdefault("model", m)
+                            and np.zeros((len(texts), 2)))
+        lab = (lambda i: i % 2) if corpus == "nsmc" else (lambda i: "comp.x" if i % 2 else "rec.y")
+        docs = [{"text": f"doc {i}", "toks_topic": ["w"], "label": lab(i)} for i in range(4)]
+        out = harness("bertopic_topics.py", docs, [f"--corpus={corpus}", "--n=4", "--seed=1"])
+>       assert record["model"] == model and record["language"] == lang
+E       AssertionError: assert ('all-MiniLM-L6-v2' == 'paraphrase-m...MiniLM-L12-v2'
+E         
+E         - paraphrase-multilingual-MiniLM-L12-v2
+E         + all-MiniLM-L6-v2)
+
+tests\test_reference.py:241: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_reference.py::test_bertopic_embedding_model_and_mapping[nsmc-paraphrase-multilingual-MiniLM-L12-v2-multilingual]
+1 failed, 11 passed in 3.49s

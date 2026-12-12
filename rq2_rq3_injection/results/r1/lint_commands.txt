@@ -1,0 +1,69 @@
+# versions: {"pylint": "pylint 4.2.0\nastroid 4.4.1\nPython 3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]", "ruff": "ruff 0.17.7"}
+# env: PYTHONPATH=<code>, PYLINTHOME=<inject>/data/cache/pylint, cwd=<code>
+# configs: none
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/bertopic_topics.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/bertopic_topics.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/bertopic_topics.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/figure.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/figure.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/figure.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/lda_topics.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/lda_topics.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/lda_topics.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/lexicon_sentiment.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/lexicon_sentiment.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/lexicon_sentiment.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/perm_test.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/perm_test.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/perm_test.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/term_count.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/term_count.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/term_count.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/ref/term_share.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/ref/term_share.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/ref/term_share.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f1g.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f1g.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f1g.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f1b.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f1b.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f1b.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f2.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f2.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f2.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f3_005.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f3_005.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f3_005.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f3_010.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f3_010.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f3_010.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f3_020.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f3_020.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f3_020.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f4a.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f4a.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f4a.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f4b.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f4b.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f4b.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f4ab.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f4ab.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f4ab.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f5.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f5.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f5.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f6.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f6.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f6.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f7.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f7.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f7.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f8.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f8.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f8.py
+exit=16	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/code/mutants/m_f9.py
+exit=0	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/code/mutants/m_f9.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/code/mutants/m_f9.py
+exit=22	<venv>/Scripts/pylint --output-format=json rq2_rq3_injection/results/r1/positive_control/pc_term_count.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json rq2_rq3_injection/results/r1/positive_control/pc_term_count.py
+exit=1	<venv>/Scripts/ruff check --isolated --no-cache --output-format=json --select ALL rq2_rq3_injection/results/r1/positive_control/pc_term_count.py

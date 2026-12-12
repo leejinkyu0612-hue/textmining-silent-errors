@@ -1,0 +1,842 @@
+{
+ "reference": {
+  "bertopic_topics.py": {
+   "pylint": {
+    "n_messages": 2,
+    "messages": [
+     {
+      "line": 13,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import checks\" should be placed at the top of the module"
+     },
+     {
+      "line": 14,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import common\" should be placed at the top of the module"
+     }
+    ]
+   },
+   "ruff_default": {
+    "n_messages": 0,
+    "messages": []
+   },
+   "ruff_all": {
+    "n_messages": 7,
+    "messages": [
+     {
+      "line": 1,
+      "code": "INP001",
+      "msg": "File `ref\\bertopic_topics.py` is part of an implicit namespace package. Add an `__init__.py`."
+     },
+     {
+      "line": 1,
+      "code": "CPY001",
+      "msg": "Missing copyright notice at top of file"
+     },
+     {
+      "line": 30,
+      "code": "E501",
+      "msg": "Line too long (93 > 88)"
+     },
+     {
+      "line": 48,
+      "code": "B905",
+      "msg": "`zip()` without an explicit `strict=` parameter"
+     },
+     {
+      "line": 63,
+      "code": "E501",
+      "msg": "Line too long (94 > 88)"
+     },
+     {
+      "line": 66,
+      "code": "E501",
+      "msg": "Line too long (92 > 88)"
+     },
+     {
+      "line": 72,
+      "code": "B905",
+      "msg": "`zip()` without an explicit `strict=` parameter"
+     }
+    ]
+   }
+  },
+  "figure.py": {
+   "pylint": {
+    "n_messages": 4,
+    "messages": [
+     {
+      "line": 14,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import matplotlib.pyplot as plt\" should be placed at the top of the module"
+     },
+     {
+      "line": 17,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import checks\" should be placed at the top of the module"
+     },
+     {
+      "line": 18,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import common\" should be placed at the top of the module"
+     },
+     {
+      "line": 28,
+      "code": "C0103",
+      "symbol": "invalid-name",
+      "msg": "Constant name \"png\" doesn't conform to UPPER_CASE naming style"
+     }
+    ]
+   },
+   "ruff_default": {
+    "n_messages": 0,
+    "messages": []
+   },
+   "ruff_all": {
+    "n_messages": 3,
+    "messages": [
+     {
+      "line": 1,
+      "code": "INP001",
+      "msg": "File `ref\\figure.py` is part of an implicit namespace package. Add an `__init__.py`."
+     },
+     {
+      "line": 1,
+      "code": "CPY001",
+      "msg": "Missing copyright notice at top of file"
+     },
+     {
+      "line": 11,
+      "code": "ICN001",
+      "msg": "`matplotlib` should be imported as `mpl`"
+     }
+    ]
+   }
+  },
+  "lda_topics.py": {
+   "pylint": {
+    "n_messages": 2,
+    "messages": [
+     {
+      "line": 10,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import checks\" should be placed at the top of the module"
+     },
+     {
+      "line": 11,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import common\" should be placed at the top of the module"
+     }
+    ]
+   },
+   "ruff_default": {
+    "n_messages": 0,
+    "messages": []
+   },
+   "ruff_all": {
+    "n_messages": 4,
+    "messages": [
+     {
+      "line": 1,
+      "code": "INP001",
+      "msg": "File `ref\\lda_topics.py` is part of an implicit namespace package. Add an `__init__.py`."
+     },
+     {
+      "line": 1,
+      "code": "CPY001",
+      "msg": "Missing copyright notice at top of file"
+     },
+     {
+      "line": 52,
+      "code": "E501",
+      "msg": "Line too long (92 > 88)"
+     },
+     {
+      "line": 64,
+      "code": "E501",
+      "msg": "Line too long (93 > 88)"
+     }
+    ]
+   }
+  },
+  "lexicon_sentiment.py": {
+   "pylint": {
+    "n_messages": 2,
+    "messages": [
+     {
+      "line": 9,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import checks\" should be placed at the top of the module"
+     },
+     {
+      "line": 10,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import common\" should be placed at the top of the module"
+     }
+    ]
+   },
+   "ruff_default": {
+    "n_messages": 0,
+    "messages": []
+   },
+   "ruff_all": {
+    "n_messages": 3,
+    "messages": [
+     {
+      "line": 1,
+      "code": "INP001",
+      "msg": "File `ref\\lexicon_sentiment.py` is part of an implicit namespace package. Add an `__init__.py`."
+     },
+     {
+      "line": 1,
+      "code": "CPY001",
+      "msg": "Missing copyright notice at top of file"
+     },
+     {
+      "line": 25,
+      "code": "E501",
+      "msg": "Line too long (94 > 88)"
+     }
+    ]
+   }
+  },
+  "perm_test.py": {
+   "pylint": {
+    "n_messages": 3,
+    "messages": [
+     {
+      "line": 14,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import checks\" should be placed at the top of the module"
+     },
+     {
+      "line": 15,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import common\" should be placed at the top of the module"
+     },
+     {
+      "line": 38,
+      "code": "C0116",
+      "symbol": "missing-function-docstring",
+      "msg": "Missing function or method docstring"
+     }
+    ]
+   },
+   "ruff_default": {
+    "n_messages": 0,
+    "messages": []
+   },
+   "ruff_all": {
+    "n_messages": 6,
+    "messages": [
+     {
+      "line": 1,
+      "code": "INP001",
+      "msg": "File `ref\\perm_test.py` is part of an implicit namespace package. Add an `__init__.py`."
+     },
+     {
+      "line": 1,
+      "code": "CPY001",
+      "msg": "Missing copyright notice at top of file"
+     },
+     {
+      "line": 1,
+      "code": "E501",
+      "msg": "Line too long (93 > 88)"
+     },
+     {
+      "line": 38,
+      "code": "ANN201",
+      "msg": "Missing return type annotation for public function `diff`"
+     },
+     {
+      "line": 38,
+      "code": "D103",
+      "msg": "Missing docstring in public function"
+     },
+     {
+      "line": 38,
+      "code": "ANN001",
+      "msg": "Missing type annotation for function parameter `g`"
+     }
+    ]
+   }
+  },
+  "term_count.py": {
+   "pylint": {
+    "n_messages": 2,
+    "messages": [
+     {
+      "line": 8,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import checks\" should be placed at the top of the module"
+     },
+     {
+      "line": 9,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import common\" should be placed at the top of the module"
+     }
+    ]
+   },
+   "ruff_default": {
+    "n_messages": 0,
+    "messages": []
+   },
+   "ruff_all": {
+    "n_messages": 3,
+    "messages": [
+     {
+      "line": 1,
+      "code": "INP001",
+      "msg": "File `ref\\term_count.py` is part of an implicit namespace package. Add an `__init__.py`."
+     },
+     {
+      "line": 1,
+      "code": "CPY001",
+      "msg": "Missing copyright notice at top of file"
+     },
+     {
+      "line": 21,
+      "code": "E501",
+      "msg": "Line too long (89 > 88)"
+     }
+    ]
+   }
+  },
+  "term_share.py": {
+   "pylint": {
+    "n_messages": 2,
+    "messages": [
+     {
+      "line": 10,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import checks\" should be placed at the top of the module"
+     },
+     {
+      "line": 11,
+      "code": "C0413",
+      "symbol": "wrong-import-position",
+      "msg": "Import \"import common\" should be placed at the top of the module"
+     }
+    ]
+   },
+   "ruff_default": {
+    "n_messages": 0,
+    "messages": []
+   },
+   "ruff_all": {
+    "n_messages": 3,
+    "messages": [
+     {
+      "line": 1,
+      "code": "INP001",
+      "msg": "File `ref\\term_share.py` is part of an implicit namespace package. Add an `__init__.py`."
+     },
+     {
+      "line": 1,
+      "code": "CPY001",
+      "msg": "Missing copyright notice at top of file"
+     },
+     {
+      "line": 16,
+      "code": "E501",
+      "msg": "Line too long (94 > 88)"
+     }
+    ]
+   }
+  }
+ },
+ "mutants": {
+  "F1g": {
+   "script": "lda_topics.py",
+   "lines": [
+    45
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 4,
+     "n_messages_ref": 4,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F1b": {
+   "script": "bertopic_topics.py",
+   "lines": [
+    49
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 7,
+     "n_messages_ref": 7,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F2": {
+   "script": "term_share.py",
+   "lines": [
+    29
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 3,
+     "n_messages_ref": 3,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F3_005": {
+   "script": "lda_topics.py",
+   "lines": [
+    27
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 4,
+     "n_messages_ref": 4,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F3_010": {
+   "script": "lda_topics.py",
+   "lines": [
+    27
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 4,
+     "n_messages_ref": 4,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F3_020": {
+   "script": "lda_topics.py",
+   "lines": [
+    27
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 4,
+     "n_messages_ref": 4,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F4a": {
+   "script": "lexicon_sentiment.py",
+   "lines": [
+    25
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 2,
+     "n_messages_ref": 3,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F4b": {
+   "script": "lexicon_sentiment.py",
+   "lines": [
+    36
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 3,
+     "n_messages_ref": 3,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F4ab": {
+   "script": "lexicon_sentiment.py",
+   "lines": [
+    25,
+    36
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 2,
+     "n_messages_ref": 3,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F5": {
+   "script": "term_count.py",
+   "lines": [
+    24
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 3,
+     "n_messages_ref": 3,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F6": {
+   "script": "perm_test.py",
+   "lines": [
+    47
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 3,
+     "n_messages_ref": 3,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 6,
+     "n_messages_ref": 6,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F7": {
+   "script": "lda_topics.py",
+   "lines": [
+    52
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 3,
+     "n_messages_ref": 2,
+     "hit": true,
+     "new_hit": true,
+     "semantic_new_hit": false,
+     "hits": [
+      {
+       "line": 52,
+       "code": "C0301",
+       "symbol": "line-too-long",
+       "msg": "Line too long (163/100)"
+      }
+     ]
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 4,
+     "n_messages_ref": 4,
+     "hit": true,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": [
+      {
+       "line": 52,
+       "code": "E501",
+       "msg": "Line too long (163 > 88)"
+      }
+     ]
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F8": {
+   "script": "figure.py",
+   "lines": [
+    35,
+    36
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 4,
+     "n_messages_ref": 4,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 3,
+     "n_messages_ref": 3,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  },
+  "F9": {
+   "script": "bertopic_topics.py",
+   "lines": [
+    30
+   ],
+   "tools": {
+    "pylint": {
+     "n_messages": 2,
+     "n_messages_ref": 2,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_default": {
+     "n_messages": 0,
+     "n_messages_ref": 0,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    },
+    "ruff_all": {
+     "n_messages": 6,
+     "n_messages_ref": 7,
+     "hit": false,
+     "new_hit": false,
+     "semantic_new_hit": false,
+     "hits": []
+    }
+   },
+   "any_tool_semantic_new_hit": false
+  }
+ }
+}

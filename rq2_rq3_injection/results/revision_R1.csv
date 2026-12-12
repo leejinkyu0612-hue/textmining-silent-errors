@@ -1,0 +1,218 @@
+section,quantity,value,ci_lo,ci_hi,n,note
+1 manifest,runs bertopic_topics,18,,,,"ref 6, mutant 12"
+1 manifest,runs lda_topics,180,,,,"ref 30, mutant 150"
+1 manifest,runs term_share,24,,,,"ref 12, mutant 12"
+1 manifest,runs term_count,6,,,,"ref 3, mutant 3"
+1 manifest,runs lexicon_sentiment,12,,,,"ref 3, mutant 9"
+1 manifest,runs perm_test,60,,,,"ref 30, mutant 30"
+1 manifest,runs figure,6,,,,"ref 3, mutant 3"
+1 manifest,runs TOTAL,306,,,,"ref 87, mutant 219"
+1 manifest,mutant runs with unchanged output,4,,,219,
+2 F4,IMDB / huliu F4a diff coverage,-0.06999999999999995,-0.0776,-0.06320000000000003,5000,"ref 0.9992, var 0.9292"
+2 F4,IMDB / huliu F4a diff acc_conditional,-0.1317954061915051,-0.14670083281996585,-0.11747183727931237,5000,"ref 0.7447958366693355, var 0.6130004304778304"
+2 F4,IMDB / huliu F4a diff acc_cs,-0.13086526043908742,-0.14563310235175556,-0.11675171653414695,5000,"ref 0.7438656909169178, var 0.6130004304778304"
+2 F4,IMDB / huliu F4a diff acc_cs_scored,-0.13086526043908742,-0.14563310235175556,-0.11675171653414695,5000,"ref 0.7438656909169178, var 0.6130004304778304"
+2 F4,IMDB / huliu F4a diff correct_and_covered,-0.17459999999999998,-0.18940500000000002,-0.16059999999999997,5000,"ref 0.7442, var 0.5696"
+2 F4,IMDB / huliu F4a diff d_cs,-0.6959508854355413,-0.7574357509816617,-0.6383286819054766,5000,"ref 1.2431457852605845, var 0.5471948998250432"
+2 F4,IMDB / huliu F4a diff d_cs_scored,-0.6959508854355413,-0.7574357509816617,-0.6383286819054766,5000,"ref 1.2431457852605845, var 0.5471948998250432"
+2 F4,IMDB / huliu F4b diff coverage,0.0,0.0,0.0,5000,"ref 0.9992, var 0.9992"
+2 F4,IMDB / huliu F4b diff acc_conditional,-0.0003958366693355142,-0.001001274038461522,5.205041008204958e-05,5000,"ref 0.7447958366693355, var 0.7444"
+2 F4,IMDB / huliu F4b diff acc_cs,0.0,0.0,0.0,5000,"ref 0.7447958366693355, var 0.7447958366693355"
+2 F4,IMDB / huliu F4b diff acc_cs_scored,0.0,0.0,0.0,5000,"ref 0.7447958366693355, var 0.7447958366693355"
+2 F4,IMDB / huliu F4b diff correct_and_covered,0.0,0.0,0.0,5000,"ref 0.7442, var 0.7442"
+2 F4,IMDB / huliu F4b diff d_cs,0.0,0.0,0.0,5000,"ref 1.2365117630133724, var 1.2365117630133724"
+2 F4,IMDB / huliu F4b diff d_cs_scored,0.0,0.0,0.0,5000,"ref 1.2365117630133724, var 1.2365117630133724"
+2 F4,IMDB / huliu F4ab diff coverage,-0.06999999999999995,-0.0776,-0.06320000000000003,5000,"ref 0.9992, var 0.9292"
+2 F4,IMDB / huliu F4ab diff acc_conditional,-0.14799583666933547,-0.16259555663761777,-0.133984948739748,5000,"ref 0.7447958366693355, var 0.5968"
+2 F4,IMDB / huliu F4ab diff acc_cs,-0.13086526043908742,-0.14563310235175556,-0.11675171653414695,5000,"ref 0.7438656909169178, var 0.6130004304778304"
+2 F4,IMDB / huliu F4ab diff acc_cs_scored,-0.14771817453963165,-0.16233148914005055,-0.13345238335718904,5000,"ref 0.7447958366693355, var 0.5970776621297038"
+2 F4,IMDB / huliu F4ab diff correct_and_covered,-0.17459999999999998,-0.18940500000000002,-0.16059999999999997,5000,"ref 0.7442, var 0.5696"
+2 F4,IMDB / huliu F4ab diff d_cs,-0.6959508854355413,-0.7574357509816617,-0.6383286819054766,5000,"ref 1.2431457852605845, var 0.5471948998250432"
+2 F4,IMDB / huliu F4ab diff d_cs_scored,-0.6994402051344888,-0.7613069810114009,-0.6428163643328445,5000,"ref 1.2365117630133724, var 0.5370715578788836"
+2 F4,IMDB / vader F4a diff coverage,-0.045599999999999974,-0.05159999999999998,-0.04039999999999999,5000,"ref 0.9998, var 0.9542"
+2 F4,IMDB / vader F4a diff acc_conditional,-0.09847783851467429,-0.11283729493200735,-0.08548210855742482,5000,"ref 0.6805361072214443, var 0.58205826870677"
+2 F4,IMDB / vader F4a diff acc_cs,-0.0976734437224901,-0.11219012605042021,-0.08466778453154476,5000,"ref 0.6797317124292601, var 0.58205826870677"
+2 F4,IMDB / vader F4a diff acc_cs_scored,-0.0976734437224901,-0.11219012605042021,-0.08466778453154476,5000,"ref 0.6797317124292601, var 0.58205826870677"
+2 F4,IMDB / vader F4a diff correct_and_covered,-0.125,-0.13921,-0.111995,5000,"ref 0.6804, var 0.5554"
+2 F4,IMDB / vader F4a diff d_cs,-0.7547769199946321,-0.810097976510522,-0.702772929071404,5000,"ref 1.1196745149789025, var 0.3648975949842703"
+2 F4,IMDB / vader F4a diff d_cs_scored,-0.7547769199946321,-0.810097976510522,-0.702772929071404,5000,"ref 1.1196745149789025, var 0.3648975949842703"
+2 F4,IMDB / vader F4b diff coverage,0.0,0.0,0.0,5000,"ref 0.9998, var 0.9998"
+2 F4,IMDB / vader F4b diff acc_conditional,-0.00013610722144430376,-0.000411372823694181,0.0,5000,"ref 0.6805361072214443, var 0.6804"
+2 F4,IMDB / vader F4b diff acc_cs,0.0,0.0,0.0,5000,"ref 0.6805361072214443, var 0.6805361072214443"
+2 F4,IMDB / vader F4b diff acc_cs_scored,0.0,0.0,0.0,5000,"ref 0.6805361072214443, var 0.6805361072214443"
+2 F4,IMDB / vader F4b diff correct_and_covered,0.0,0.0,0.0,5000,"ref 0.6804, var 0.6804"
+2 F4,IMDB / vader F4b diff d_cs,0.0,0.0,0.0,5000,"ref 1.125041538066214, var 1.125041538066214"
+2 F4,IMDB / vader F4b diff d_cs_scored,0.0,0.0,0.0,5000,"ref 1.125041538066214, var 1.125041538066214"
+2 F4,IMDB / vader F4ab diff coverage,-0.045599999999999974,-0.05159999999999998,-0.04039999999999999,5000,"ref 0.9998, var 0.9542"
+2 F4,IMDB / vader F4ab diff acc_conditional,-0.10313610722144428,-0.11734035707141433,-0.08912938887777558,5000,"ref 0.6805361072214443, var 0.5774"
+2 F4,IMDB / vader F4ab diff acc_cs,-0.0976734437224901,-0.11219012605042021,-0.08466778453154476,5000,"ref 0.6797317124292601, var 0.58205826870677"
+2 F4,IMDB / vader F4ab diff acc_cs_scored,-0.10302060412082414,-0.117224031040702,-0.08901280256051206,5000,"ref 0.6805361072214443, var 0.5775155031006202"
+2 F4,IMDB / vader F4ab diff correct_and_covered,-0.125,-0.13921,-0.111995,5000,"ref 0.6804, var 0.5554"
+2 F4,IMDB / vader F4ab diff d_cs,-0.7547769199946321,-0.810097976510522,-0.702772929071404,5000,"ref 1.1196745149789025, var 0.3648975949842703"
+2 F4,IMDB / vader F4ab diff d_cs_scored,-0.7692514897182037,-0.8252701238980342,-0.7183639640407522,5000,"ref 1.125041538066214, var 0.35579004834801037"
+2 F4,NSMC / knu F4a diff coverage,-0.3508,-0.36520499999999995,-0.336985,5000,"ref 0.657, var 0.3062"
+2 F4,NSMC / knu F4a diff acc_conditional,-0.04062405864791274,-0.06056395245801014,-0.0197387156962999,5000,"ref 0.7022831050228311, var 0.6616590463749183"
+2 F4,NSMC / knu F4a diff acc_cs,-0.03788373612018292,-0.0537373891310311,-0.02137924512674436,5000,"ref 0.6995427824951013, var 0.6616590463749183"
+2 F4,NSMC / knu F4a diff acc_cs_scored,-0.03788373612018292,-0.0537373891310311,-0.02137924512674436,5000,"ref 0.6995427824951013, var 0.6616590463749183"
+2 F4,NSMC / knu F4a diff correct_and_covered,-0.2588,-0.2724,-0.24599499999999996,5000,"ref 0.4614, var 0.2026"
+2 F4,NSMC / knu F4a diff d_cs,-0.20256291412616878,-0.26859692600268176,-0.13950127055805736,5000,"ref 0.9440267539556612, var 0.7414638398294924"
+2 F4,NSMC / knu F4a diff d_cs_scored,-0.20256291412616878,-0.26859692600268176,-0.13950127055805736,5000,"ref 0.9440267539556612, var 0.7414638398294924"
+2 F4,NSMC / knu F4b diff coverage,0.0,0.0,0.0,5000,"ref 0.657, var 0.657"
+2 F4,NSMC / knu F4b diff acc_conditional,-0.06668310502283104,-0.07714192670911815,-0.05673084254832365,5000,"ref 0.7022831050228311, var 0.6356"
+2 F4,NSMC / knu F4b diff acc_cs,0.0,0.0,0.0,5000,"ref 0.7022831050228311, var 0.7022831050228311"
+2 F4,NSMC / knu F4b diff acc_cs_scored,0.0,0.0,0.0,5000,"ref 0.7022831050228311, var 0.7022831050228311"
+2 F4,NSMC / knu F4b diff correct_and_covered,0.0,0.0,0.0,5000,"ref 0.4614, var 0.4614"
+2 F4,NSMC / knu F4b diff d_cs,0.0,0.0,0.0,5000,"ref 0.9552378199220739, var 0.9552378199220739"
+2 F4,NSMC / knu F4b diff d_cs_scored,0.0,0.0,0.0,5000,"ref 0.9552378199220739, var 0.9552378199220739"
+2 F4,NSMC / knu F4ab diff coverage,-0.3508,-0.36520499999999995,-0.336985,5000,"ref 0.657, var 0.3062"
+2 F4,NSMC / knu F4ab diff acc_conditional,-0.1476831050228311,-0.16606016615255959,-0.13112060037693446,5000,"ref 0.7022831050228311, var 0.5546"
+2 F4,NSMC / knu F4ab diff acc_cs,-0.03788373612018292,-0.0537373891310311,-0.02137924512674436,5000,"ref 0.6995427824951013, var 0.6616590463749183"
+2 F4,NSMC / knu F4ab diff acc_cs_scored,-0.12328767123287676,-0.14264254377411592,-0.10566368696395982,5000,"ref 0.7022831050228311, var 0.5789954337899543"
+2 F4,NSMC / knu F4ab diff correct_and_covered,-0.2588,-0.2724,-0.24599499999999996,5000,"ref 0.4614, var 0.2026"
+2 F4,NSMC / knu F4ab diff d_cs,-0.20256291412616878,-0.26859692600268176,-0.13950127055805736,5000,"ref 0.9440267539556612, var 0.7414638398294924"
+2 F4,NSMC / knu F4ab diff d_cs_scored,-0.46237817894873395,-0.5338658463029184,-0.38878865701059595,5000,"ref 0.9552378199220739, var 0.49285964097333995"
+3 unit tests,mutant F1g failed tests,2,,,12,
+3 unit tests,mutant F1b failed tests,2,,,12,
+3 unit tests,mutant F2 failed tests,1,,,12,
+3 unit tests,mutant F3_005 failed tests,3,,,12,
+3 unit tests,mutant F3_010 failed tests,3,,,12,
+3 unit tests,mutant F3_020 failed tests,3,,,12,
+3 unit tests,mutant F4a failed tests,2,,,12,
+3 unit tests,mutant F4b failed tests,1,,,12,
+3 unit tests,mutant F4ab failed tests,2,,,12,
+3 unit tests,mutant F5 failed tests,1,,,12,
+3 unit tests,mutant F6 failed tests,1,,,12,
+3 unit tests,mutant F7 failed tests,3,,,12,
+3 unit tests,mutant F8 failed tests,1,,,12,
+3 unit tests,mutant F9 failed tests,1,,,12,
+3 unit tests,reference passed,12,,,12,
+4 lint,F1g new messages (all tools),0,,,,
+4 lint,F1b new messages (all tools),0,,,,
+4 lint,F2 new messages (all tools),0,,,,
+4 lint,F3_005 new messages (all tools),0,,,,
+4 lint,F3_010 new messages (all tools),0,,,,
+4 lint,F3_020 new messages (all tools),0,,,,
+4 lint,F4a new messages (all tools),0,,,,
+4 lint,F4b new messages (all tools),0,,,,
+4 lint,F4ab new messages (all tools),0,,,,
+4 lint,F5 new messages (all tools),0,,,,
+4 lint,F6 new messages (all tools),0,,,,
+4 lint,F7 new messages (all tools),2,,,,
+4 lint,F8 new messages (all tools),0,,,,
+4 lint,F9 new messages (all tools),0,,,,
+4 lint,positive control pylint detected both,1,,,,
+4 lint,positive control ruff_default detected both,1,,,,
+4 lint,positive control ruff_all detected both,1,,,,
+5 checks,false alarms primary,0,0.0,0.04228750758302656,87,Wilson 95%
+5 checks,run-level detection primary all,0.6666666666666666,0.6018336012468801,0.7257535558578752,219,146/219
+5 checks,run-level detection primary output-changed,0.6790697674418604,0.613995754515166,0.7378571365851732,215,146/215
+5 checks,run-level detection sensitive all,0.7671232876712328,0.7068337930605866,0.818203157367583,219,168/219
+5 checks,run-level detection sensitive output-changed,0.7813953488372093,0.721475403836001,0.8314362821788177,215,168/215
+5 checks,fault types with >=1 run detected (primary),8,,,9,
+5 checks,fault types with all changed runs detected (primary),7,,,9,
+5 checks,fault types with >=1 run detected (sensitive),9,,,9,
+5 checks,fault types with all changed runs detected (sensitive),7,,,9,
+5 I4a/I4b,imdb/huliu F4a I4a ratio,0.27388541666666666,,,,"I4a True, I4b False"
+5 I4a/I4b,imdb/huliu F4ab I4a ratio,0.27388541666666666,,,,"I4a True, I4b True"
+5 I4a/I4b,imdb/huliu F4b I4a ratio,0.9572291666666667,,,,"I4a False, I4b True"
+5 I4a/I4b,imdb/huliu REF I4a ratio,0.9572291666666667,,,,"I4a False, I4b False"
+5 I4a/I4b,imdb/vader F4a I4a ratio,0.2926961432061678,,,,"I4a True, I4b False"
+5 I4a/I4b,imdb/vader F4ab I4a ratio,0.2926961432061678,,,,"I4a True, I4b True"
+5 I4a/I4b,imdb/vader F4b I4a ratio,0.935697920924794,,,,"I4a False, I4b True"
+5 I4a/I4b,imdb/vader REF I4a ratio,0.935697920924794,,,,"I4a False, I4b False"
+5 I4a/I4b,nsmc/knu F4a I4a ratio,0.29338418659234267,,,,"I4a True, I4b False"
+5 I4a/I4b,nsmc/knu F4ab I4a ratio,0.29338418659234267,,,,"I4a True, I4b True"
+5 I4a/I4b,nsmc/knu F4b I4a ratio,0.9146252017016283,,,,"I4a False, I4b True"
+5 I4a/I4b,nsmc/knu REF I4a ratio,0.9146252017016283,,,,"I4a False, I4b False"
+6 SP variants,F1_v1_modulo detected,1,,,,I1=1.0
+6 SP variants,F1_v2_sorted_position detected,1,,,,I1=0.9
+6 SP variants,F2_v1_invocab_loop detected,1,,,,I2=0.14164310448899195
+6 SP variants,F2_v2_l1_normalize detected,1,,,,I2=0.14164310448899195
+6 SP variants,F5_v1_split detected,1,,,,I5=1.624563021946009
+6 SP variants,F5_v2_joined_text detected,1,,,,I5=1.624563021946009
+7 rounding,F5 aggregate overcount 20NG,1.62,,,,raw 1.624563021946009; was 1.63
+7 rounding,F5 aggregate overcount IMDB,1.49,,,,raw 1.4888432000967526; was 1.49
+7 rounding,F5 aggregate overcount NSMC,1.08,,,,raw 1.0817013463892289; was 1.08
+7 rounding,"F7 rank positions changed, English min",39%,,,,raw 0.385; was 38%
+7 rounding,"F7 rank positions changed, English max",58%,,,,raw 0.58; was 58%
+7 rounding,"F7 rank positions changed, NSMC min",5%,,,,raw 0.05; was 5%
+7 rounding,"F7 rank positions changed, NSMC max",8%,,,,raw 0.08; was 8%
+7 rounding,"F3 top-10 words removed, no_above 0.05, k=10, 20ng",36.3%,,,,raw 0.3625; was 36.2%
+7 rounding,"F3 top-10 words removed, no_above 0.05, k=10, imdb",60.6%,,,,raw 0.6056338028169014; was 60.6%
+7 rounding,"F3 top-10 words removed, no_above 0.05, k=10, nsmc",1.1%,,,,raw 0.01098901098901099; was 1.1%
+7 rounding,F2 inflation m=100 20ng,7.06,,,,raw 7.059997757093193; was 7.06
+7 rounding,F2 inflation m=100 20ng CI low,6.74,,,,raw 6.742335160084694; was 6.74
+7 rounding,F2 inflation m=100 20ng CI high,7.43,,,,raw 7.4296670229343835; was 7.43
+7 rounding,F2 inflation m=100 imdb,4.41,,,,raw 4.413400881917149; was 4.41
+7 rounding,F2 inflation m=100 imdb CI low,4.36,,,,raw 4.35926631854672; was 4.36
+7 rounding,F2 inflation m=100 imdb CI high,4.46,,,,raw 4.462401475843789; was 4.46
+7 rounding,F2 inflation m=100 nsmc,2.30,,,,raw 2.304079871810674; was 2.30
+7 rounding,F2 inflation m=100 nsmc CI low,2.26,,,,raw 2.2582680580776575; was 2.26
+7 rounding,F2 inflation m=100 nsmc CI high,2.35,,,,raw 2.3504066532364982; was 2.35
+7 rounding,F2 inflation m=5000 English min,1.23,,,,raw 1.2258945360537645; was 1.23
+7 rounding,F2 inflation m=5000 English max,1.34,,,,raw 1.3402411763811377; was 1.34
+7 rounding,F1 LDA share error min,0.037,,,,raw 0.037239999999999995; was 0.037
+7 rounding,F1 LDA share error max,0.140,,,,raw 0.13956; was 0.140
+7 rounding,F1 BERTopic share error min,0.005,,,,raw 0.0046500000000000005; was 0.005
+7 rounding,F1 BERTopic share error max,0.006,,,,raw 0.006219999999999999; was 0.006
+7 rounding,"F6 share of p = 0, min",35%,,,,raw 0.35; was 35%
+7 rounding,"F6 share of p = 0, max",60%,,,,raw 0.6; was 60%
+7 rounding,F3 NSMC matched Jaccard k=10,0.15,,,,raw 0.15196078431372548; was 0.15
+7 rounding,F3 NSMC noise floor median k=10,0.16,,,,raw 0.16245270037839699; was 0.16
+7 rounding,F3 NSMC matched Jaccard k=20,0.11,,,,raw 0.10956312349501204; was 0.11
+7 rounding,F3 NSMC noise floor median k=20,0.13,,,,raw 0.1291279669762642; was 0.13
+7 rounding,"F9 NSMC NPMI faulty, max",-0.33,,,,raw -0.3290775618571674; was -0.33
+7 rounding,"F9 NSMC NPMI faulty, min",-0.34,,,,raw -0.341104935390368; was -0.34
+7 rounding,"F9 NSMC NPMI reference, max",-0.27,,,,raw -0.27367644353698756; was -0.27
+7 rounding,"F9 NSMC NPMI reference, min",-0.29,,,,raw -0.29374706655774013; was -0.29
+7 rounding,F4 imdb/huliu F4a conditional accuracy diff,-0.132,,,,raw -0.1317954061915051; was 
+7 rounding,F4 imdb/huliu F4a common-support accuracy diff,-0.131,,,,raw -0.13086526043908742; was 
+7 rounding,F4 imdb/huliu F4a correct-and-covered diff,-0.175,,,,raw -0.17459999999999998; was 
+7 rounding,F4 imdb/huliu F4a Cohen d diff (common support),-0.70,,,,raw -0.6959508854355413; was 
+7 rounding,F4 imdb/huliu F4b conditional accuracy diff,-0.000,,,,raw -0.0003958366693355142; was 
+7 rounding,F4 imdb/huliu F4b common-support accuracy diff,0.000,,,,raw 0.0; was 
+7 rounding,F4 imdb/huliu F4b correct-and-covered diff,0.000,,,,raw 0.0; was 
+7 rounding,F4 imdb/huliu F4b Cohen d diff (common support),0.00,,,,raw 0.0; was 
+7 rounding,F4 imdb/huliu F4ab conditional accuracy diff,-0.148,,,,raw -0.14799583666933547; was 
+7 rounding,F4 imdb/huliu F4ab common-support accuracy diff,-0.131,,,,raw -0.13086526043908742; was 
+7 rounding,F4 imdb/huliu F4ab correct-and-covered diff,-0.175,,,,raw -0.17459999999999998; was 
+7 rounding,F4 imdb/huliu F4ab Cohen d diff (common support),-0.70,,,,raw -0.6959508854355413; was 
+7 rounding,F4 imdb/vader F4a conditional accuracy diff,-0.098,,,,raw -0.09847783851467429; was 
+7 rounding,F4 imdb/vader F4a common-support accuracy diff,-0.098,,,,raw -0.0976734437224901; was 
+7 rounding,F4 imdb/vader F4a correct-and-covered diff,-0.125,,,,raw -0.125; was 
+7 rounding,F4 imdb/vader F4a Cohen d diff (common support),-0.75,,,,raw -0.7547769199946321; was 
+7 rounding,F4 imdb/vader F4b conditional accuracy diff,-0.000,,,,raw -0.00013610722144430376; was 
+7 rounding,F4 imdb/vader F4b common-support accuracy diff,0.000,,,,raw 0.0; was 
+7 rounding,F4 imdb/vader F4b correct-and-covered diff,0.000,,,,raw 0.0; was 
+7 rounding,F4 imdb/vader F4b Cohen d diff (common support),0.00,,,,raw 0.0; was 
+7 rounding,F4 imdb/vader F4ab conditional accuracy diff,-0.103,,,,raw -0.10313610722144428; was 
+7 rounding,F4 imdb/vader F4ab common-support accuracy diff,-0.098,,,,raw -0.0976734437224901; was 
+7 rounding,F4 imdb/vader F4ab correct-and-covered diff,-0.125,,,,raw -0.125; was 
+7 rounding,F4 imdb/vader F4ab Cohen d diff (common support),-0.75,,,,raw -0.7547769199946321; was 
+7 rounding,F4 nsmc/knu F4a conditional accuracy diff,-0.041,,,,raw -0.04062405864791274; was 
+7 rounding,F4 nsmc/knu F4a common-support accuracy diff,-0.038,,,,raw -0.03788373612018292; was 
+7 rounding,F4 nsmc/knu F4a correct-and-covered diff,-0.259,,,,raw -0.2588; was 
+7 rounding,F4 nsmc/knu F4a Cohen d diff (common support),-0.20,,,,raw -0.20256291412616878; was 
+7 rounding,F4 nsmc/knu F4b conditional accuracy diff,-0.067,,,,raw -0.06668310502283104; was 
+7 rounding,F4 nsmc/knu F4b common-support accuracy diff,0.000,,,,raw 0.0; was 
+7 rounding,F4 nsmc/knu F4b correct-and-covered diff,0.000,,,,raw 0.0; was 
+7 rounding,F4 nsmc/knu F4b Cohen d diff (common support),0.00,,,,raw 0.0; was 
+7 rounding,F4 nsmc/knu F4ab conditional accuracy diff,-0.148,,,,raw -0.1476831050228311; was 
+7 rounding,F4 nsmc/knu F4ab common-support accuracy diff,-0.038,,,,raw -0.03788373612018292; was 
+7 rounding,F4 nsmc/knu F4ab correct-and-covered diff,-0.259,,,,raw -0.2588; was 
+7 rounding,F4 nsmc/knu F4ab Cohen d diff (common support),-0.20,,,,raw -0.20256291412616878; was 
+7 rounding,"F4 imdb/huliu F4a Cohen d diff (all scored, as in v1)",-0.69,,,,raw -0.6893168631883292; was 
+7 rounding,"F4 imdb/vader F4a Cohen d diff (all scored, as in v1)",-0.76,,,,raw -0.7601439430819437; was 
+7 rounding,"F4 nsmc/knu F4a Cohen d diff (all scored, as in v1)",-0.21,,,,raw -0.21377398009258153; was 
+7 rounding,"F4 imdb/huliu F4b Cohen d diff (all scored, as in v1)",-0.00,,,,raw -0.0007505407722721014; was 
+7 rounding,"F4 imdb/vader F4b Cohen d diff (all scored, as in v1)",-0.00,,,,raw -0.0004516062392332376; was 
+7 rounding,"F4 nsmc/knu F4b Cohen d diff (all scored, as in v1)",-0.21,,,,raw -0.20985084857023495; was 
+7 rounding,"F4 imdb/huliu F4ab Cohen d diff (all scored, as in v1)",-0.70,,,,raw -0.6993827361515448; was 
+7 rounding,"F4 imdb/vader F4ab Cohen d diff (all scored, as in v1)",-0.77,,,,raw -0.7693288229612619; was 
+7 rounding,"F4 nsmc/knu F4ab Cohen d diff (all scored, as in v1)",-0.56,,,,raw -0.5584878818928627; was 
+7 rounding,"Wilson 95% upper bound, 0/87 false alarms",0.042,,,,raw 0.04228750758302656; was 0.04
+7 rounding,"Wilson 95% upper bound, 0/87 (percent)",4.2%,,,,raw 0.04228750758302656; was 
+7 rounding,RQ1 D5 share flagged (178/3130),5.7%,,,,raw 0.05686900958466454; was 5.7%
+7 rounding,RQ1 D10 share flagged (130/3130),4.2%,,,,raw 0.04153354632587859; was 4.2%
+7 rounding,RQ1 D3 share flagged (88/3130),2.8%,,,,raw 0.028115015974440896; was 2.8%
+7 rounding,RQ1 D5 precision-adjusted share,3.6%,,,,raw 0.03554313099041534; was 2.8%

@@ -1,0 +1,46 @@
+mutant,tool,n_ref,n_mut,n_new,n_disappeared,new_codes,exit_ref,exit_mut
+F1g,pylint,2,2,0,0,,16,16
+F1g,ruff_default,0,0,0,0,,0,0
+F1g,ruff_all,4,4,0,0,,1,1
+F1b,pylint,2,2,0,0,,16,16
+F1b,ruff_default,0,0,0,0,,0,0
+F1b,ruff_all,7,7,0,0,,1,1
+F2,pylint,2,2,0,0,,16,16
+F2,ruff_default,0,0,0,0,,0,0
+F2,ruff_all,3,3,0,0,,1,1
+F3_005,pylint,2,2,0,0,,16,16
+F3_005,ruff_default,0,0,0,0,,0,0
+F3_005,ruff_all,4,4,0,0,,1,1
+F3_010,pylint,2,2,0,0,,16,16
+F3_010,ruff_default,0,0,0,0,,0,0
+F3_010,ruff_all,4,4,0,0,,1,1
+F3_020,pylint,2,2,0,0,,16,16
+F3_020,ruff_default,0,0,0,0,,0,0
+F3_020,ruff_all,4,4,0,0,,1,1
+F4a,pylint,2,2,0,0,,16,16
+F4a,ruff_default,0,0,0,0,,0,0
+F4a,ruff_all,3,2,0,1,,1,1
+F4b,pylint,2,2,0,0,,16,16
+F4b,ruff_default,0,0,0,0,,0,0
+F4b,ruff_all,3,3,0,0,,1,1
+F4ab,pylint,2,2,0,0,,16,16
+F4ab,ruff_default,0,0,0,0,,0,0
+F4ab,ruff_all,3,2,0,1,,1,1
+F5,pylint,2,2,0,0,,16,16
+F5,ruff_default,0,0,0,0,,0,0
+F5,ruff_all,3,3,0,0,,1,1
+F6,pylint,3,3,0,0,,16,16
+F6,ruff_default,0,0,0,0,,0,0
+F6,ruff_all,6,6,0,0,,1,1
+F7,pylint,2,3,1,0,C0301@52 (unrelated (layout/style)),16,16
+F7,ruff_default,0,0,0,0,,0,0
+F7,ruff_all,4,4,1,1,E501@52 (unrelated (layout/style)),1,1
+F8,pylint,4,4,0,0,,16,16
+F8,ruff_default,0,0,0,0,,0,0
+F8,ruff_all,3,3,0,0,,1,1
+F9,pylint,2,2,0,0,,16,16
+F9,ruff_default,0,0,0,0,,0,0
+F9,ruff_all,7,6,0,1,,1,1
+POSITIVE_CONTROL,pylint,2,4,2,,E0602@32; W0611@6,16,22
+POSITIVE_CONTROL,ruff_default,0,3,3,,I001@2; F401@6; F821@32,0,1
+POSITIVE_CONTROL,ruff_all,3,7,4,,I001@2; F401@6; T201@32; F821@32,1,1

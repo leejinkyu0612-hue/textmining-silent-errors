@@ -1,0 +1,158 @@
+instance_id,detector,label,confidence,rationale
+96dd907d6f2c,D2,FP,high,"The denominator is the total of a confusion-matrix row, not the number of tokens retained by a vectorizer."
+75ddb60ddaad,D2,FP,high,Validation predictions are divided by the sum of the weights of the same experts used in the weighted numerator.
+d7cc88dc24fd,D2,FP,medium,"Each smoothed class vector is normalized over the modeled features to form a classification log ratio, not reported as a share of all corpus tokens."
+1741aa70fe55,D2,FP,high,The division normalizes document-topic scores over topics rather than computing word frequencies over a restricted vocabulary.
+f413bd0122d9,D2,FP,high,"The country prevalence denominator is the number of document rows for that country, regardless of how category flags were generated."
+44435552873c,D2,FP,high,"Per-author accuracy uses the number of actual test cases for the author, obtained from a confusion-matrix row."
+96ce50e35b98,D2,FP,medium,"The signed term matrix is used to build smoothed class distributions over the classifier's modeled features, not full-vocabulary corpus frequencies."
+9d5fe699bca3,D2,FP,medium,"The log ratio compares class-normalized binary feature counts on the modeled feature space, so a full-token denominator is not called for."
+6244fd5a2e39,D2,FP,high,"The denominator is a theoretical maximum test score derived from theme annotations, not a vectorizer token total."
+7c76d89724ab,D2,FP,high,"The operation is a row normalization of TF-IDF weights, for which the sum of the weights in the represented vector is the intended denominator."
+66d383847763,D2,FP,high,"Held-out isotonic class scores are renormalized across classes, not divided by a retained term count."
+654517a12000,D2,FP,high,"The result is explicitly labeled within_top_words_weight, so the sum over only the selected topic words is intentional."
+0b1e729fc749,D2,FP,high,"The denominator counts unmasked sequence positions for transformer embedding pooling, not terms in a capped vectorizer vocabulary."
+9d409a6260ab,D2,FP,high,"The flagged denominator is the count of each individual term across topic documents in the stated c-TF-IDF formula, not the total count of retained terms."
+8163ed175644,D2,FP,high,"Evaluation predictions are divided by the sum of the included ensemble weights, which is the appropriate divisor for that weighted average."
+298c4be131e0,D2,FP,high,"The return value is explicitly a row-normalized TF-IDF feature vector, not an estimate of the fraction of all input tokens."
+fcc8e0311add,D2,FP,high,"The row sum converts topic scores into a distribution over topics, not a distribution over corpus terms."
+2f5a23c353cc,D2,FP,high,"Weighted topic masses are normalized over the represented topics in each group, without using a token-count denominator."
+c91490403f57,D2,FP,high,"The sum is over ordinal class probabilities after clipping, not over retained vocabulary terms."
+77befcc667f7,D2,FP,high,"The row-wise denominator is a count of actual test labels in a confusion matrix, not a text-feature total."
+55923ff7e58f,D2,FP,high,The division averages hidden states across active attention-mask positions and does not calculate corpus term frequencies.
+358a92484c7a,D2,FP,high,"Each row is normalized by its total weighted topic mass across sentiment categories, as the comment specifies."
+5fce5e8327c3,D2,FP,high,"The explicitly named topic probabilities are computed by normalizing topic scores, not word counts."
+ebb04ef12e78,D2,FP,high,"The UMass denominator counts documents containing a particular retained word, which is unaffected by excluding other words from the vocabulary."
+8b21839cd5de,D2,FP,high,"The divisor is the number of documents with a positive TF-IDF value for each individual term, not the total of a truncated vocabulary."
+f6d7acb04fe9,D2,FP,high,"The yearly percentage divides category document counts by the number of documents in the year, not the number of modeled tokens."
+515b9e8ea3fb,D2,FP,high,"The denominator is assembled from document-based marginal probabilities for individual retained terms, with the number of documents as the reference."
+35e303cb9c64,D2,FP,medium,"The retained-term share only supplies a common rescaling in the displayed distinctiveness rankings, so a different total would not change the selected terms."
+39bb5d3386df,D2,FP,high,"Confusion-matrix rows are normalized by their true-class example totals, independent of the token vocabulary."
+b00f67b2d137,D2,FP,high,"The accepted-subset denominator is the weighted topic mass over sentiment categories, not a truncated term total."
+3e0627341871,D3,FP,high,The optional exercise explicitly calls for removing words found in more than 10 percent of documents and the code implements that cutoff.
+854b8d47043e,D3,FP,medium,The inline Japanese comment explicitly identifies the 0.1 upper cutoff as the intended high-document-frequency exclusion in the TF-IDF experiment.
+cf5e91206a6c,D3,FP,high,"The exercise states the 10 percent upper threshold verbatim, so using it is deliberate rather than an accidental loss of terms."
+f584451e6d6a,D3,FP,high,The LDA pipeline explicitly documents excluding terms appearing in more than 10 percent of reviews before taking up to 5000 features.
+a5923e143ef9,D3,IND,medium,The cell documents what the parameter means but does not establish whether ordinary topic terms above 20 percent were expected to survive.
+0f5c728521ea,D3,FP,medium,The cell announces an outlier-pruning step before building the bag of words and does not indicate a requirement to retain terms above its selected cutoff.
+2a6eba650433,D3,IND,medium,"The text-training matrix uses a 15 percent cutoff, but the comment about trying ten topics does not explain or validate that pruning choice."
+480c8d60471e,D3,IND,medium,The review vectorizer uses a 10 percent cutoff without stating which terms should survive or whether that cutoff was intended.
+987a18b5a993,D3,IND,medium,"The dictionary-to-corpus workflow uses a 20 percent ceiling, but neither the desired vocabulary nor the resulting losses are supplied."
+c9475634c656,D3,IND,medium,"A 5 percent ceiling feeds the coherence experiment, but the cell supplies neither an intended cutoff nor evidence of which useful review terms it drops."
+32665aceb398,D3,FP,high,The vectorizer comment explicitly instructs ignoring tokens present in more than 20 percent of the already-tokenized documents.
+d239c419c9dd,D3,IND,medium,The comment discusses the lower frequency bound but gives no evidence that the separate 10 percent upper cutoff was intended or harmless.
+7b31f8274f7e,D3,FP,high,The Chinese comment explicitly chooses 10 percent to exclude terms considered likely unrelated to the topics.
+6eb6e5d9f503,D3,FP,high,The vectorization recipe explicitly calls for discarding terms present in more than 20 percent of newsgroup documents before corpus conversion.
+c33511166a9c,D3,FP,high,The review topic-modeling cell explicitly specifies removing words above 20 percent before fitting LDA.
+72bd0e3f924f,D3,IND,medium,The dictionary is filtered at 20 percent without a stated target or any view of the terms removed.
+a2b0a3877099,D3,FP,high,The Ukrainian comment expressly calls for ignoring terms found in more than 5 percent of documents.
+1d95327032de,D3,FP,medium,The custom term-frequency vectorizer explicitly uses the upper bound to discard frequent terms as part of a defined weighting setup.
+2b4fdfc61b5f,D3,FP,high,"The exercise specifies removal above 10 percent, matching the implemented dictionary cutoff."
+30b1bb9666a8,D3,IND,medium,The one-line filter supplies a 10 percent cutoff but no context to decide whether it removes terms the analysis should retain.
+151f4c4309b9,D3,FP,high,The optional step explicitly sets the intended upper bound at 10 percent and the dictionary call matches it.
+8b0d7d417023,D3,TP,medium,"The comment describes dropping the top 20 percent of words, but max_df=0.1 removes every term appearing in over 10 percent of documents before LDA."
+fd9e5b1ff5f3,D3,FP,medium,The filter is part of an explicit experimental attempt to reduce an oversized n-gram vocabulary rather than a promise to preserve common phrases.
+c3c612b9567f,D3,IND,medium,"The 10 percent ceiling is applied before LDA on movie reviews, but the cell does not say whether that limit is wanted or which topic words it excludes."
+e0f33566ad5a,D3,IND,medium,The cell constructs a review matrix with a 10 percent ceiling but provides no intent or outcome for the pruning decision.
+5076c978526b,D3,FP,high,The count-vectorization specification explicitly makes terms in more than 10 percent of documents ineligible.
+e8ac05d3bb1f,D3,FP,medium,"The 10 percent cap is specific to the character n-gram arm of a cross-validated prediction pipeline, while the parallel word arm remains uncapped above."
+918d2eac5a68,D3,FP,high,The newsgroup preprocessing instructions explicitly require removing terms used in more than 20 percent of documents.
+5697338cc614,D3,FP,high,The comments define the 20 percent maximum as part of the deliberate sparse-corpus construction recipe.
+6f195cad8cce,D3,FP,high,The cell explicitly asks the vectorizer to exclude tokens present in more than 20 percent of newsgroup documents.
+3ec365a31dbd,D4,FP,medium,"For the stated additive AFINN score, unmatched tokens add nothing and the cell does not claim that a zero sum proves a neutral review."
+ceccbc1ebeb5,D4,FP,medium,"The anger feature is an additive total of matched lexicon weights, so an unmatched token contributes nothing rather than diluting an average."
+3eb0ac57e562,D4,FP,medium,"The sadness feature accumulates lexicon evidence, and adding zero for a miss is equivalent to skipping that token in the shown calculation."
+ebee38d5e124,D4,FP,medium,"The joy feature is a sum of positive evidence from its dictionary, not a neutral sentiment assignment for an unmatched token."
+2d9bacdff4e8,D4,FP,high,"The default zero is used on an evaluation response's true-positive count, not a sentiment lexicon lookup."
+2bedf7bc2454,D4,TP,high,An entirely unmatched phrase sums to zero and is then silently returned as negative because the neutral branch is unreachable.
+875871e46b9c,D4,TP,high,A phrase with no polarity-dictionary matches receives the same zero sum as a balanced phrase and is classified as negative.
+d4501dd5b930,D4,TP,high,Missing lexicon evidence produces zero and the formatted classification presents it as negative with no coverage warning.
+3bc0aaeb2498,D4,IND,medium,"The function returns only the formatted sum, so the cell does not establish whether a zero is interpreted as neutrality or merely no net lexicon evidence."
+5929a4114d78,D4,IND,medium,"The news score column receives zero for uncovered headlines, but the cell does not show whether downstream analysis treats zero as neutral or as an additive evidence score."
+e10554bd30aa,D4,IND,medium,"The copied news frame keeps the raw SentiLex sum, but the visible code does not tell whether zero-coverage headlines are meant to be excluded or scored additively."
+d4b35780d6d2,D4,FP,medium,"The flagged disgust lookup adds zero to a cumulative emotion feature, which does not itself label an uncovered review neutral."
+35808491ab39,D4,FP,high,This lookup updates an evaluation false-negative counter from JSON and is unrelated to lexicon scoring.
+e93ecd33bd5f,D4,TP,high,Any text with no lexicon match keeps its initial zero score and is silently classified POS by the nonnegative test.
+1b4cf542825c,D4,FP,high,"The cell traces lookups on a single hard-coded sentence as a demonstration of an additive score, not a neutral classification of uncovered text."
+80b85a9b0785,D4,FP,high,"The default is applied to a JSON false-positive evaluation count, not a word polarity dictionary."
+8521c6c8683f,D4,FP,medium,"The five-entry example prints an intentionally additive lexicon-evidence score, with no neutral class assigned to reviews whose total is zero."
+41abea84e320,D4,FP,medium,"The fear total is a sum of matched weights, with zero acting as the additive identity rather than as a document sentiment label."
+97fadf10e975,D4,TP,high,"A phrase with no SentiLex coverage is assigned the same neutral class zero as a canceled score, which is included in the reported F1 calculations."
+280ae3fe72b3,D5,TP,high,"A theme's extracted keyword can match inside another word, incorrectly adding a document to the occurrence sets used for Jaccard similarity."
+cb8bf7c9e619,D5,FP,medium,The parser deliberately removes spaces to recognize a judgment heading as a structural marker rather than count the word judgment in prose.
+ff59398f225d,D5,FP,high,"The code checks grammatical tag codes inside a string representation of an analyzer tag, not words inside document text."
+45521773b583,D5,IND,medium,"Outcome patterns drive the frequency table, but their definitions are absent so the cell cannot show whether they are bounded or intentionally broad."
+519b5f895995,D5,TP,medium,Unbounded theme-word matches can assign a sentence's sentiment to a theme even if only a longer unrelated word contains the keyword.
+a5d72d8da99b,D5,TP,medium,The unbounded right side of the case-marker test can match a longer sequence beginning with vs and include a sentence as a legal precedent.
+13abcce122f9,D5,TP,high,The reported overlap of keyword lists can credit the seed care inside a different keyword such as scare without the seed itself appearing.
+c9a69395fcb9,D5,FP,high,The URL feature deliberately looks for lexical fragments inside raw URLs where suspicious material can be embedded in a host or path component.
+5ed4dc7bb0a4,D5,TP,high,The function joins a list of topic terms and can wrongly select Network Paths from a term such as empathy that merely contains path.
+619ba824e8d4,D5,TP,high,The negative keyword count can treat part of a longer token such as hateful or hateless as a match for hate and drive the review classification.
+8c8c23e8baa3,D5,FP,medium,"The comparison is an exact tag-membership test in the structured symptom-tag field, consistent with the other tag collections in the cell."
+e9f864dc2818,D5,TP,high,Counting each LDA term with raw string count can inflate per-category term totals with occurrences inside other terms.
+d563f5ea6e62,D5,IND,high,"The aggregation uses supplied patterns whose definitions are not visible, so the presence of word boundaries cannot be determined from this cell."
+2077db31a959,D5,FP,high,All question-mention patterns are explicitly surrounded by regex word boundaries.
+cf612776ccb9,D5,IND,medium,"The source column of normalized stems is external to the cell, so the membership test could operate on a string or on a pretokenized sequence."
+5cf758854d78,D5,TP,medium,"The least-enjoyed response frequency is documented as a word frequency but passes the word directly to contains, admitting embedded matches for ordinary unbounded inputs."
+9aeea7ff6bca,D5,FP,high,"The substring neg is used to normalize an API sentiment label, not to count a word in review text."
+19203adf266b,D5,IND,medium,"The cell does not define the contents of items or the construction of the sentence collection, so the intended match unit is unclear."
+bd87db3004ff,D5,FP,medium,"Space stripping and matching judgment here is a heading-recognition step used to identify the judge name, not term-frequency matching."
+448a52c45f1f,D5,FP,high,"The cell incorrectly uses a literal string method for a character-class pattern, which is a regex-versus-literal error rather than an embedded term match."
+3ecf2614086e,D5,TP,high,The candidate-name filter can admit posts containing unrelated terms such as trumpet merely because they contain trump.
+49160606fe70,D5,FP,medium,"The court substring is used as a state-dependent header marker in a legal-document parser, not as a word-frequency measurement."
+c2f418860a0f,D5,FP,medium,"The movie check is one of several deliberately literal binary metadata cues alongside URL and Japanese string cues, not an exact word count."
+83d470e78a76,D5,TP,high,"The review classifier can match negative vocabulary inside unrelated words, for instance late inside chocolate, and assign the wrong sentiment."
+fe2d9bde0541,D5,TP,high,The topic-option generator can include a topic on the strength of a topic word appearing only inside a longer word in a document.
+9aad4388be3c,D5,IND,medium,"The actual regexes come from topwords defined outside the cell, so their boundary behavior cannot be established despite the stated noun-frequency purpose."
+ae37a5b8b6b6,D5,TP,high,"Candidate attribution uses unbounded name fragments and can, for instance, assign a document containing trumpet to the Republican candidate."
+2f9c86c64027,D5,FP,medium,"This metadata feature is a binary substring cue for movie-related strings, with no requirement to identify or count the standalone token movie."
+a41704c6e5dd,D5,TP,high,The space-only substring workaround for whole-word matching misses valid mentions at review edges or beside punctuation and can report a theme as unreferenced.
+bbd214822a8e,D5,FP,high,The regexes supplied by mentions_super all use explicit word boundaries before their counts are summed.
+d8c06bf6d40e,D7,TP,high,"The returned weight field stores floating-point values parsed from print_topic strings, permanently substituting rounded weights for numerical downstream use."
+85c8e74c4885,D7,FP,high,The float conversion merely reformats already displayed topic weights to three decimal places for a printed keyword list.
+5769f56fd9fa,D7,FP,medium,"The only operation on the parsed weights is conversion to percentages for display, not subsequent numerical interpretation by the code."
+1f596b79ac85,D7,FP,medium,"The conversion is part of an unassigned exploratory cell display, with no computation beyond presenting weight-word pairs."
+a5f61861f36c,D7,FP,medium,The parsed weight is converted to a percentage solely to reformat printed topic output and is neither saved nor reused numerically.
+b2f0d1a5b024,D7,FP,medium,"The rounded topic string is converted only to print each contribution as a percentage, not as input to a numerical analysis."
+10b60aec9687,D7,TP,high,"The code sorts pooled topic terms by parsed, rounded weights, so different true weights rounded to the same value can be misordered."
+730380fa757c,D7,FP,medium,"The conversion changes printed formatting only, and the independent pyLDAvis visualization receives the actual model rather than the parsed weights."
+c9de150f5810,D7,FP,high,"Parsed weights are used only in the display helper, whereas the actual coherence and perplexity calls receive the model directly."
+c73e3d2d6627,D8,TP,medium,"Under normal inline notebook behavior, show closes the cluster plot before the active pyplot save call, which can write an empty figure."
+2e9e34c67996,D8,TP,medium,"The coherence and perplexity figure is shown and then saved through the implicit current figure, which is normally closed by show in an inline notebook."
+97ec15c67965,D8,TP,medium,"The distribution is displayed before the implicit save, so the named PNG can receive a blank figure when show closes it."
+506a058fba67,D8,FP,high,"The show and save calls are in mutually exclusive branches, so the function never shows that plot before saving it."
+3c775d5a1983,D8,TP,medium,"The accuracy plot is saved via pyplot only after show, which normally clears the current figure in the inline notebook setting."
+83e8bcb6035a,D8,TP,medium,"The implicit save for metrics runs after show with no intervening figure creation, risking an empty export under normal inline behavior."
+86908c292bd9,D8,TP,medium,"Both independent options can be true, in which case the implicit save runs after show has closed the silhouette plot under normal inline behavior."
+c6abfcd11b1d,D9,IND,high,"The model does embed sampled comments, but the cell provides no evidence that the scored-only sample contains Korean text."
+a007848ecfb5,D9,IND,high,"The model embeds sampled negative comments, but no comment examples or language filter establish that Korean text reaches it."
+964a0474e26e,D10,FP,medium,"The failed operation is documented as a final column rearrangement, and the data frame still returns the computed sentiment scores if that rearrangement is unavailable."
+77e13aea912e,D10,FP,high,"The cell explicitly documents label and score as an optional pair, so failing to drop an absent pair is expected for a valid input format."
+8fede297b78f,D10,FP,high,"The handler is for picking a preferred Plotly renderer, with default rendering as a fallback rather than a lost data result."
+5c0ec9947fd5,D10,TP,high,"Failed indexing or formatting of required top-word rows is hidden, so a truncated topic report can appear complete."
+42b2da94a63b,D10,TP,high,A file read or token preprocessing failure silently omits that document from the returned corpus without recording the lost path.
+93955370b41c,D10,TP,high,"If the existing checkpoint cannot be read, the empty ID set triggers reprocessing and append mode can silently duplicate reviews."
+8f45fd7f5743,D10,TP,high,"Even a valid English tweet is silently discarded when it lacks the assumed colon-space separator, biasing the corpus."
+47fdf7996eef,D10,IND,medium,The cell does not show whether failing to click the collapse button is benign or leaves some article text unavailable.
+ab591e64a75e,D10,FP,high,"An unnamed Unicode character cannot satisfy a name-based script check, so moving to the next character is a reasonable fallback."
+66e723813e01,D10,FP,high,A missing shortest path to a doubting word is explicitly supported by the graph-search design and should leave the minimum unchanged.
+12606645a379,D10,TP,high,An NLP failure returns empty or partial entity lists indistinguishable from successful extraction of few or no entities.
+cb80d38d5df3,D10,TP,high,Early stopping can return a seemingly saved model while suppressing a failure to persist the associated tokenizer needed for reuse.
+8ad58ef52e6c,D10,TP,high,"A rating conversion or other parse error silently discards the entire review, even if its text was successfully extracted."
+29fada99c0e0,D10,FP,medium,"The handler lets execution continue if optional Matplotlib display and styling preferences cannot be applied, without dropping analytical records."
+f25a5800a4c8,D10,TP,high,An unreadable or malformed stopword file can leave a partial set that is returned as if the configured directory was successfully loaded.
+8298f0ec11c7,D10,TP,medium,"A failure parsing a found date is silently treated like no date and replaced by today, so a true date error can distort the downstream time join."
+b8a2460296c5,D10,TP,high,A missing movie Title omits that movie from the ostensibly complete data frame after already marking it as seen.
+9792ffc58472,D10,IND,medium,"A failed fact extraction is swallowed, but the immediately following access may raise rather than silently misreport depending on the span's preexisting fact."
+27ebaf2e0510,D10,TP,high,"Errors in producing a requested brand plot are ignored, allowing the loop to finish with missing brand visualizations and no failure message."
+24cfc170bdbf,D10,IND,medium,The cell does not show whether a missing sadness key legitimately means zero in a sparse emotion vector or is an unexpected loss of data.
+35d9484b043a,D10,FP,medium,"The nested enumeration attempts to collect one example for each available essay-set and score combination, so an empty combination has no example to add."
+d68b0e6b098a,D10,TP,medium,"A malformed English review missing rating or comment fields is silently omitted after language selection, without distinguishing failed records from non-English ones."
+9c7bec7c54c6,D10,FP,medium,"The handler surrounds removal of a value taken from the same token list, and an already absent value requires no further removal for the intended stopword filter."
+1fd90057cf88,D10,IND,medium,"Non-string elements would be silently skipped, but the cell does not establish whether such elements are expected placeholders or records that should be preserved."
+3c419fff41a1,D10,TP,medium,"An unexpected collection deletion failure can be hidden before the rebuild reuses the same collection name, potentially leaving stale vectors in a store reported ready."
+de791138a1b4,D10,FP,high,The comment explicitly skips nonnumeric columns that cannot contain numeric infinities when checking a heterogeneous frame.
+56dc8dab08be,D10,TP,medium,Malformed test records without the expected label separator disappear silently from the evaluation labels and texts instead of being counted or reported as parse failures.
+f7455d91bf37,D10,TP,medium,The unbounded retry masks persistent prediction or configuration errors and can leave the evaluation stuck with no diagnostic instead of producing predictions.
+286b6d56d50e,D10,TP,high,"After both fetches fail, parsing can reuse link_page from an earlier article and assign its sentiment to the wrong date."
+04ae806c16d6,D10,FP,high,"The optional removal targets a single literal in a list of strings, and a missing literal means there is nothing to remove."
